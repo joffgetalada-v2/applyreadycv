@@ -11,7 +11,7 @@
 
 **Product type:** Web application and informational career tool.
 
-**Business model:** Free MVP. No ads, accounts, payments, affiliate links, or paid products are currently included.
+**Business model:** Free public checker. No ads, accounts, payments, affiliate links, or paid products are currently included.
 
 ## Target Audience
 **Target companies:** Not B2B-focused today. The audience is individual job seekers.
@@ -64,7 +64,7 @@
 ## Differentiation
 **Key differentiators:**
 - Privacy-first local browser analysis.
-- Free MVP with no account, ads, payments, or database.
+- Free public checker with no account, ads, payments, or database.
 - Honest limitations: no guaranteed interviews, job offers, recruiter decisions, or ATS approval.
 - Mode-specific feedback for remote, freelance, and local job applications.
 - Transparent guidance on ATS readability, keywords, achievements, completeness, and role fit.

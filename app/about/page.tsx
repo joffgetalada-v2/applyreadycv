@@ -48,7 +48,7 @@ export default function AboutPage() {
           },
           {
             title: "Privacy-first philosophy",
-            body: "The MVP keeps analysis local in the browser and avoids accounts, databases, ad scripts, and third-party resume APIs. That keeps the current product simple and privacy-conscious.",
+            body: "The current free checker keeps analysis local in the browser and avoids accounts, databases, ad scripts, and third-party resume APIs. That keeps the product simple and privacy-conscious.",
           },
           {
             title: "No fake company story",

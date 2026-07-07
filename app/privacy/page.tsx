@@ -34,7 +34,7 @@ export default function PrivacyPage() {
       <SimplePageLayout
         eyebrow="Privacy-first"
         title="Privacy at ApplyReadyCV"
-        intro="ApplyReadyCV is designed as a local-first resume checker. The MVP avoids accounts, databases, payment systems, ads, and server-side resume storage."
+        intro="ApplyReadyCV is designed as a local-first resume checker. The current free checker avoids accounts, databases, payment systems, ads, and server-side resume storage."
         sections={[
           {
             title: "Resumes are not stored",
@@ -61,11 +61,11 @@ export default function PrivacyPage() {
           },
           {
             title: "Analytics and personal data",
-            body: "ApplyReadyCV uses Vercel Analytics to understand site traffic and basic usage patterns. The checker is still designed so resume text and uploaded files are not sent to a resume analysis API or stored in a database by this MVP.",
+            body: "ApplyReadyCV uses Vercel Analytics to understand site traffic and basic usage patterns. The checker is still designed so resume text and uploaded files are not sent to a resume analysis API or stored in a database by the current free checker.",
           },
           {
             title: "Current limitations",
-            body: "This privacy page describes the current MVP implementation. Future features may require an updated privacy policy before launch.",
+            body: "This privacy page describes the current free checker implementation. Future features may require an updated privacy policy before launch.",
             items: [
               "No backend contact form is currently provided.",
               "Vercel Analytics is included for lightweight site analytics.",

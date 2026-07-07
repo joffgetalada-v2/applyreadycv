@@ -1,0 +1,26 @@
+import type { Metadata } from "next";
+import { SeoLandingPageLayout } from "@/components/content/seo-landing-page-layout";
+import { JsonLd } from "@/components/seo/json-ld";
+import {
+  seoLandingPageSchemas,
+  seoLandingPages,
+} from "@/lib/seo-landing-pages";
+import { createPageMetadata } from "@/lib/seo/metadata";
+
+const page = seoLandingPages.atsScoreChecker;
+
+export const metadata: Metadata = createPageMetadata({
+  title: page.metadataTitle,
+  description: page.metaDescription,
+  path: page.path,
+  keywords: page.seoKeywords,
+});
+
+export default function AtsScoreCheckerPage() {
+  return (
+    <>
+      <JsonLd data={seoLandingPageSchemas(page)} />
+      <SeoLandingPageLayout page={page} />
+    </>
+  );
+}

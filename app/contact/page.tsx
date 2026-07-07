@@ -37,7 +37,7 @@ export default function ContactPage() {
       <SimplePageLayout
         eyebrow="Contact"
         title="Contact ApplyReadyCV"
-        intro="For now, contact is intentionally simple. There is no backend form submission, account system, or support database in this MVP."
+        intro="For now, contact is intentionally simple. There is no backend form submission, account system, or support database in the current free checker."
         sections={[
           {
             title: "Email",
@@ -49,7 +49,7 @@ export default function ContactPage() {
           },
           {
             title: "Simple and safe for now",
-            body: "A mailto link avoids storing contact submissions in a database during the MVP stage.",
+            body: "A mailto link avoids storing contact submissions in a database while the contact workflow stays intentionally simple.",
           },
         ]}
         cta={{ label: "Use the checker", href: "/#checker" }}

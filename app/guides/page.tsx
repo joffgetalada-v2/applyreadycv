@@ -1,14 +1,131 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, CheckCircle2 } from "lucide-react";
+import { ArrowRight, BookOpen, CheckCircle2, FileSearch } from "lucide-react";
 import { JsonLd } from "@/components/seo/json-ld";
 import { guidePages, guidesIndex } from "@/lib/guides";
+import { seoLandingPageList } from "@/lib/seo-landing-pages";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import {
   breadcrumbSchema,
   itemListSchema,
   webPageSchema,
 } from "@/lib/seo/schema";
+import { contentPages } from "@/lib/site";
+
+const guideCategories = [
+  {
+    title: "Resume checker basics",
+    description:
+      "Start here for scoring, summaries, skills, no-experience CVs, tailoring, common mistakes, and no-sign-up review.",
+    slugs: [
+      "resume-score-checker-guide",
+      "how-to-tailor-resume-to-job-description",
+      "resume-summary-examples",
+      "resume-skills-section-guide",
+      "no-experience-cv-guide",
+      "fresh-graduate-cv-checker-guide",
+      "common-cv-mistakes",
+      "free-resume-checker-no-email-no-sign-up",
+    ],
+  },
+  {
+    title: "ATS and formatting",
+    description:
+      "Understand ATS-style checks, formatting risks, score limits, and how software review differs from human review.",
+    slugs: [
+      "ats-resume-checker-guide",
+      "ats-resume-formatting-tips",
+      "how-to-check-if-resume-is-ats-friendly",
+      "ats-vs-human-resume-review",
+    ],
+  },
+  {
+    title: "Resume keywords",
+    description:
+      "Use role keywords from job descriptions without stuffing or adding unsupported claims.",
+    slugs: [
+      "resume-keywords-guide",
+      "resume-keywords-for-bpo-jobs",
+      "resume-keywords-for-virtual-assistant-jobs",
+      "resume-keywords-for-customer-service-jobs",
+    ],
+  },
+  {
+    title: "Remote job CVs",
+    description:
+      "Show async communication, distributed tools, ownership, documentation, and remote-ready structure.",
+    slugs: [
+      "remote-job-cv-guide",
+      "remote-resume-keywords",
+      "remote-cv-template-structure",
+    ],
+  },
+  {
+    title: "Freelance CVs",
+    description:
+      "Build a client-ready profile with service focus, portfolio proof, selected projects, and outcomes.",
+    slugs: [
+      "freelance-cv-checklist",
+      "freelance-cv-vs-traditional-resume",
+      "freelance-cv-examples",
+    ],
+  },
+  {
+    title: "Philippines and local applications",
+    description:
+      "Improve local job, BPO, support, admin, fresh graduate, and Philippine application signals.",
+    slugs: [
+      "local-job-cv-philippines",
+      "resume-keywords-for-bpo-jobs",
+      "fresh-graduate-cv-checker-guide",
+      "no-experience-cv-guide",
+    ],
+  },
+  {
+    title: "Examples and case studies",
+    description:
+      "Learn from before-and-after examples and concrete editing decisions.",
+    slugs: [
+      "cv-case-study-fix-weak-resume",
+      "freelance-cv-examples",
+      "resume-summary-examples",
+      "resume-skills-section-guide",
+    ],
+  },
+];
+
+const checkerLinks = [
+  ...seoLandingPageList.map((page) => ({
+    label: page.title,
+    href: page.path,
+    description: page.metaDescription,
+  })),
+  {
+    label: contentPages.ats.title,
+    href: contentPages.ats.path,
+    description: contentPages.ats.metaDescription,
+  },
+  {
+    label: contentPages.keywords.title,
+    href: contentPages.keywords.path,
+    description: contentPages.keywords.metaDescription,
+  },
+  {
+    label: contentPages.remote.title,
+    href: contentPages.remote.path,
+    description: contentPages.remote.metaDescription,
+  },
+  {
+    label: contentPages.freelance.title,
+    href: contentPages.freelance.path,
+    description: contentPages.freelance.metaDescription,
+  },
+  {
+    label: contentPages.local.title,
+    href: contentPages.local.path,
+    description: contentPages.local.metaDescription,
+  },
+];
 
 export const metadata: Metadata = createPageMetadata({
   title: guidesIndex.metadataTitle,
@@ -18,6 +135,8 @@ export const metadata: Metadata = createPageMetadata({
 });
 
 export default function GuidesIndexPage() {
+  const guideBySlug = new Map(guidePages.map((guide) => [guide.slug, guide]));
+
   return (
     <>
       <JsonLd
@@ -86,32 +205,98 @@ export default function GuidesIndexPage() {
             ))}
           </div>
 
-          <div className="mt-10 grid gap-5 lg:grid-cols-3">
-            {guidePages.map((guide) => (
-              <Link
-                key={guide.slug}
-                href={guide.path}
-                className="rounded-lg border border-slate-200 bg-white p-6 transition hover:border-indigo-200 hover:bg-indigo-50/30"
-              >
-                <BookOpen className="h-5 w-5 text-indigo-700" aria-hidden="true" />
-                <p className="mt-4 text-sm font-semibold uppercase text-indigo-700">
-                  {guide.eyebrow}
-                </p>
-                <h2 className="mt-2 text-2xl font-semibold leading-8 text-slate-950">
-                  {guide.title}
-                </h2>
-                <p className="mt-3 text-sm leading-6 text-slate-600">
-                  {guide.metaDescription}
-                </p>
-                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-indigo-700">
-                  Read guide
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </span>
-              </Link>
+          <section className="mt-10">
+            <div className="mb-5 flex items-center gap-3">
+              <FileSearch className="h-5 w-5 text-indigo-700" aria-hidden="true" />
+              <h2 className="text-2xl font-semibold text-slate-950">
+                Start with the right checker page
+              </h2>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+              {checkerLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="rounded-lg border border-slate-200 bg-white p-5 transition hover:border-indigo-200 hover:bg-indigo-50/30"
+                >
+                  <span className="font-semibold text-slate-950">
+                    {link.label}
+                  </span>
+                  <span className="mt-2 block text-sm leading-6 text-slate-600">
+                    {link.description}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          <section className="mt-12 space-y-8">
+            {guideCategories.map((category) => (
+              <div key={category.title}>
+                <div className="mb-4 max-w-3xl">
+                  <h2 className="text-2xl font-semibold text-slate-950">
+                    {category.title}
+                  </h2>
+                  <p className="mt-2 text-sm leading-6 text-slate-600">
+                    {category.description}
+                  </p>
+                </div>
+                <div className="grid gap-5 lg:grid-cols-3">
+                  {category.slugs
+                    .map((slug) => guideBySlug.get(slug))
+                    .filter((guide): guide is (typeof guidePages)[number] =>
+                      Boolean(guide),
+                    )
+                    .map((guide) => (
+                      <GuideCard key={`${category.title}-${guide.slug}`} guide={guide} />
+                    ))}
+                </div>
+              </div>
             ))}
-          </div>
+          </section>
+
+          <section className="mt-12">
+            <div className="mb-5 max-w-3xl">
+              <h2 className="text-2xl font-semibold text-slate-950">
+                All resume and CV guides
+              </h2>
+              <p className="mt-2 text-sm leading-6 text-slate-600">
+                Every published guide is listed here so no article is orphaned
+                from the hub.
+              </p>
+            </div>
+            <div className="grid gap-5 lg:grid-cols-3">
+              {guidePages.map((guide) => (
+                <GuideCard key={guide.slug} guide={guide} />
+              ))}
+            </div>
+          </section>
         </section>
       </main>
     </>
+  );
+}
+
+function GuideCard({ guide }: { guide: (typeof guidePages)[number] }) {
+  return (
+    <Link
+      href={guide.path}
+      className="rounded-lg border border-slate-200 bg-white p-6 transition hover:border-indigo-200 hover:bg-indigo-50/30"
+    >
+      <BookOpen className="h-5 w-5 text-indigo-700" aria-hidden="true" />
+      <p className="mt-4 text-sm font-semibold uppercase text-indigo-700">
+        {guide.eyebrow}
+      </p>
+      <h3 className="mt-2 text-xl font-semibold leading-7 text-slate-950">
+        {guide.title}
+      </h3>
+      <p className="mt-3 text-sm leading-6 text-slate-600">
+        {guide.metaDescription}
+      </p>
+      <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-indigo-700">
+        Read guide
+        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+      </span>
+    </Link>
   );
 }

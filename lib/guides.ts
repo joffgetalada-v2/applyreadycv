@@ -57,7 +57,7 @@ export const guidesIndex = {
   title: "Resume & CV Guides",
   metadataTitle: "Resume & CV Guides | ApplyReadyCV",
   metaDescription:
-    "Read practical resume and CV guides for resume summaries, skills sections, no-experience CVs, ATS readiness, keywords, remote jobs, freelance profiles, and better applications.",
+    "Read practical resume and CV guides for free checker basics, ATS formatting, keywords, remote jobs, freelance profiles, Philippines applications, and no-sign-up review.",
   seoKeywords: [
     "resume guides",
     "CV guides",
@@ -80,6 +80,11 @@ export const guidesIndex = {
     "common CV mistakes",
     "remote job CV guide",
     "job application guide",
+    "resume keywords for BPO jobs",
+    "virtual assistant resume keywords",
+    "customer service resume keywords",
+    "fresh graduate CV checker",
+    "free resume checker no email",
   ],
 };
 
@@ -1983,6 +1988,942 @@ export const guidePages: GuidePage[] = [
         question: "Can a resume checker guarantee interviews?",
         answer:
           "No. A checker can provide editing guidance, but interviews depend on the role, competition, employer needs, timing, and many other factors.",
+      },
+    ],
+  },
+  {
+    slug: "resume-keywords-for-bpo-jobs",
+    path: "/guides/resume-keywords-for-bpo-jobs",
+    title: "Resume Keywords for BPO Jobs",
+    metadataTitle: "Resume Keywords for BPO Jobs | ApplyReadyCV",
+    metaDescription:
+      "Find BPO resume keywords for customer support, chat, email, call handling, CRM, ticketing, QA, escalation, and Philippine local applications.",
+    seoKeywords: [
+      "resume keywords for BPO jobs",
+      "BPO resume keywords",
+      "BPO CV Philippines",
+      "customer support resume keywords",
+      "call center resume keywords",
+      "resume checker Philippines",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "BPO resume keywords",
+    intro:
+      "BPO resume keywords should show the exact support work you can prove: channels, tools, quality standards, escalation handling, customer volume, and communication habits. Use them naturally, not as a hidden keyword list.",
+    summary: [
+      "The best BPO keywords come from the job post and your real support experience.",
+      "Customer support, chat, email, CRM, ticketing, QA, and escalation terms work best with evidence.",
+      "ApplyReadyCV can compare your resume with a BPO job description before you apply.",
+    ],
+    sections: [
+      {
+        title: "High-value BPO keyword groups",
+        body: [
+          "Start with the channels and tools named in the job post. A voice account may emphasize call handling, empathy, scripts, and escalation. A non-voice role may emphasize chat, email, ticketing, documentation, and typing accuracy.",
+          "Tools and metrics are useful when they are true. Mention CRM, Zendesk, Freshdesk, Salesforce, QA score, CSAT, first response time, resolution time, or escalation only when you can explain them.",
+        ],
+        bullets: [
+          "Channels: voice support, chat support, email support, blended support",
+          "Tools: CRM, ticketing system, knowledge base, Excel, Google Workspace",
+          "Workflows: escalation, documentation, call handling, account verification",
+          "Quality: QA score, CSAT, first response time, resolution time",
+        ],
+      },
+      {
+        title: "Where BPO keywords belong",
+        body: [
+          "Use the strongest terms in your summary, skills section, and experience bullets. A keyword in a bullet is stronger than a keyword floating alone because it shows context.",
+          "For example, do not only list 'chat support.' A stronger bullet could say, 'Resolved daily chat and email inquiries using Zendesk, documented account updates, and escalated billing issues to the support lead.'",
+        ],
+        bullets: [
+          "Summary: role direction and strongest supported channels",
+          "Skills: tools, languages, and support workflows",
+          "Experience: volume, channel, tool, escalation, and quality context",
+          "Projects or training: certifications and simulated support work if entry-level",
+        ],
+      },
+      {
+        title: "BPO keywords for fresh graduates",
+        body: [
+          "If you are applying for a first BPO role, use truthful evidence from school, training, volunteer work, or part-time jobs. Communication, documentation, customer handling, typing, Excel, and English proficiency should still be backed by examples.",
+          "Avoid pretending to have call center experience if you do not. Instead, show transferable proof such as handling event inquiries, answering customer questions, preparing reports, or completing customer service training.",
+        ],
+        bullets: [
+          "Customer-facing part-time work",
+          "School organization inquiry handling",
+          "Customer service or English communication training",
+          "Typing, reporting, spreadsheet, or documentation projects",
+        ],
+      },
+      {
+        title: "Check before applying",
+        body: [
+          "Paste the BPO job post into ApplyReadyCV and run local mode or general mode. Review missing terms, but add only the ones that accurately describe your skills, training, tools, projects, or experience.",
+          "A strong BPO resume still needs readable sections, clear contact details, and concise bullets. Keywords help only when the rest of the resume is easy to scan.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check BPO resume keywords",
+      href: "/resume-checker-philippines",
+      mode: "local",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Checker Philippines",
+        href: "/resume-checker-philippines",
+        description: "Check BPO, support, admin, and local job resume signals.",
+      },
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description: "Compare your resume with a specific BPO job post.",
+      },
+      {
+        label: "Local Job CV Philippines",
+        href: "/guides/local-job-cv-philippines",
+        description: "Review practical local application details.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should I add every BPO keyword from the job post?",
+        answer:
+          "No. Add only terms that truthfully match your experience, training, tools, school projects, or transferable work.",
+      },
+      {
+        question: "Can fresh graduates use BPO keywords?",
+        answer:
+          "Yes, but they should connect keywords to training, projects, volunteer work, or customer-facing experience instead of inventing work history.",
+      },
+      {
+        question: "Are call center and BPO keywords the same?",
+        answer:
+          "They overlap, but read the job post. Some roles are voice, some are non-voice, and some blend chat, email, call handling, CRM, and back-office work.",
+      },
+    ],
+  },
+  {
+    slug: "resume-keywords-for-virtual-assistant-jobs",
+    path: "/guides/resume-keywords-for-virtual-assistant-jobs",
+    title: "Resume Keywords for Virtual Assistant Jobs",
+    metadataTitle: "Resume Keywords for Virtual Assistant Jobs | ApplyReadyCV",
+    metaDescription:
+      "Use virtual assistant resume keywords for inbox management, calendar coordination, lead research, CRM updates, reporting, and client communication without stuffing.",
+    seoKeywords: [
+      "resume keywords for virtual assistant jobs",
+      "virtual assistant resume keywords",
+      "VA resume keywords",
+      "freelance CV checker",
+      "remote resume keywords",
+      "resume keyword checker",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "Virtual assistant keywords",
+    intro:
+      "Virtual assistant resume keywords should show what you can take off a client's plate: inbox, calendar, research, reporting, CRM, documentation, and follow-up work. The strongest keywords appear with proof.",
+    summary: [
+      "VA keywords work best when they name deliverables, tools, and communication habits.",
+      "Remote and freelance proof matters because clients need trust before delegating work.",
+      "Use the job post or client brief as the keyword source, then add only supported terms.",
+    ],
+    sections: [
+      {
+        title: "Core VA keyword groups",
+        body: [
+          "Most virtual assistant postings name a mix of admin tasks, communication work, tools, and reliability signals. Group keywords so your skills section is easy to scan.",
+          "Use terms such as inbox management, calendar coordination, travel booking, lead research, CRM updates, data entry, reporting, SOP documentation, client communication, and task tracking when they match your real work.",
+        ],
+        bullets: [
+          "Admin: calendar, inbox, scheduling, travel, data entry",
+          "Client work: follow-ups, lead research, CRM updates, reporting",
+          "Tools: Google Workspace, Microsoft 365, Notion, Trello, Asana, Slack",
+          "Remote habits: async updates, documentation, timezone coordination",
+        ],
+      },
+      {
+        title: "How to prove VA keywords",
+        body: [
+          "A VA resume or freelance profile should show what changed because of your support. A client does not only want to know that you used a calendar. They want to know you reduced missed meetings, cleaned an inbox, organized leads, or kept projects moving.",
+          "Use simple proof: volume, frequency, tool, audience, turnaround time, or outcome. If numbers are not available, explain the workflow clearly.",
+        ],
+        bullets: [
+          "Managed a shared inbox and tagged urgent client messages daily.",
+          "Built a weekly lead research tracker in Google Sheets.",
+          "Prepared client update summaries from Trello and Slack notes.",
+          "Documented recurring admin steps into a short SOP.",
+        ],
+      },
+      {
+        title: "Freelance profile placement",
+        body: [
+          "Put the strongest VA keywords in your headline or summary, then support them in selected projects. A marketplace profile, LinkedIn page, or proposal intro should make your service focus obvious.",
+          "Avoid listing every possible VA task. A sharper profile for inbox cleanup and weekly reporting is often more credible than a generic profile claiming to do everything.",
+        ],
+      },
+      {
+        title: "Check for missing terms",
+        body: [
+          "Paste the client brief or VA job description into ApplyReadyCV. Review missing terms and decide which ones belong in the summary, skills, or experience sections.",
+          "Do not add tools or tasks you cannot support. A client may ask about every claim during an interview or discovery call.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check VA resume keywords",
+      href: "/resume-keyword-checker",
+      mode: "freelance",
+    },
+    relatedLinks: [
+      {
+        label: "Freelance CV Checker",
+        href: "/freelance-cv-checker",
+        description: "Review service positioning, portfolio proof, and client outcomes.",
+      },
+      {
+        label: "Remote Resume Keywords",
+        href: "/guides/remote-resume-keywords",
+        description: "Add remote work terms with real evidence.",
+      },
+      {
+        label: "Freelance CV Checklist",
+        href: "/guides/freelance-cv-checklist",
+        description: "Build a client-ready freelance CV.",
+      },
+    ],
+    faq: [
+      {
+        question: "What are the best virtual assistant resume keywords?",
+        answer:
+          "The best keywords depend on the role, but common ones include inbox management, calendar coordination, CRM, reporting, lead research, documentation, and client communication.",
+      },
+      {
+        question: "Should a VA resume include tools?",
+        answer:
+          "Yes, when you can use them. Tools such as Google Workspace, Notion, Trello, Asana, Slack, CRM systems, and spreadsheets help clients understand your workflow.",
+      },
+      {
+        question: "Can I use this guide for freelance marketplaces?",
+        answer:
+          "Yes. The same keyword logic works for Upwork, LinkedIn, portfolio profiles, and direct client proposals.",
+      },
+    ],
+  },
+  {
+    slug: "resume-keywords-for-customer-service-jobs",
+    path: "/guides/resume-keywords-for-customer-service-jobs",
+    title: "Resume Keywords for Customer Service Jobs",
+    metadataTitle: "Resume Keywords for Customer Service Jobs | ApplyReadyCV",
+    metaDescription:
+      "Find customer service resume keywords for support channels, CRM, ticketing, escalation, QA, empathy, documentation, and measurable service outcomes.",
+    seoKeywords: [
+      "resume keywords for customer service jobs",
+      "customer service resume keywords",
+      "customer support resume keywords",
+      "resume keyword checker",
+      "BPO resume keywords",
+      "resume checker Philippines",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "Customer service keywords",
+    intro:
+      "Customer service resume keywords should make your support channels, tools, issue types, escalation habits, and service outcomes easy to find. They should also sound human, not stuffed.",
+    summary: [
+      "Use job-description language for channels, tools, workflows, and service standards.",
+      "Soft skills such as empathy and communication are stronger when paired with examples.",
+      "A customer service resume still needs readable sections and specific bullets.",
+    ],
+    sections: [
+      {
+        title: "Keyword groups to review",
+        body: [
+          "Start by separating channels, tools, workflows, and outcomes. This keeps your skills section organized and prevents a random keyword dump.",
+          "Common terms include customer inquiries, phone support, chat support, email support, CRM, ticketing system, refunds, order tracking, escalation, documentation, QA, CSAT, and first response time.",
+        ],
+        bullets: [
+          "Channels: phone, chat, email, social, in-person support",
+          "Tools: CRM, Zendesk, Freshdesk, Salesforce, ticketing system",
+          "Workflows: escalation, refunds, account updates, troubleshooting",
+          "Outcomes: CSAT, QA score, response time, resolution time",
+        ],
+      },
+      {
+        title: "Turn soft skills into proof",
+        body: [
+          "Soft skills matter in service roles, but words like empathy, patience, and communication are stronger when a bullet shows what you did.",
+          "Instead of saying 'excellent communicator,' show the communication channel, customer problem, action, and result. If you trained teammates or wrote help content, include that too.",
+        ],
+        bullets: [
+          "Explained billing policy changes to customers by email and documented repeat questions for the team lead.",
+          "Handled refund escalations and updated CRM notes for follow-up.",
+          "Created canned response drafts for common order status questions.",
+        ],
+      },
+      {
+        title: "Entry-level customer service keywords",
+        body: [
+          "If you have limited support experience, use retail, volunteer, school, or part-time examples. Customer service proof can come from answering questions, handling records, coordinating events, or supporting classmates and staff.",
+          "Avoid copying keywords that do not describe your experience. Transferable proof is better than inflated claims.",
+        ],
+      },
+      {
+        title: "Check with the job description",
+        body: [
+          "Paste the job post into ApplyReadyCV's resume keyword checker. Review missing terms, then add only the ones that reflect real tools, duties, or training.",
+          "After keyword edits, read the resume as a recruiter would. It should still be concise and believable.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Find missing support keywords",
+      href: "/resume-keyword-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description: "Compare a customer service resume with a job post.",
+      },
+      {
+        label: "Resume Keywords for BPO Jobs",
+        href: "/guides/resume-keywords-for-bpo-jobs",
+        description: "Use BPO-specific channel, CRM, and QA keywords.",
+      },
+      {
+        label: "Resume Skills Section Guide",
+        href: "/guides/resume-skills-section-guide",
+        description: "Organize skills without creating a keyword dump.",
+      },
+    ],
+    faq: [
+      {
+        question: "What customer service keywords should I use?",
+        answer:
+          "Use terms from the job post that match your real work, such as CRM, ticketing, chat support, email support, escalation, refunds, QA, CSAT, or documentation.",
+      },
+      {
+        question: "Are empathy and communication good keywords?",
+        answer:
+          "They can be, but they are stronger when backed by examples of customer handling, written updates, training, or escalation work.",
+      },
+      {
+        question: "Can retail experience support a customer service resume?",
+        answer:
+          "Yes. Retail can show customer handling, POS, product questions, issue resolution, teamwork, and shift reliability when described clearly.",
+      },
+    ],
+  },
+  {
+    slug: "remote-cv-template-structure",
+    path: "/guides/remote-cv-template-structure",
+    title: "Remote CV Template and Structure",
+    metadataTitle: "Remote CV Template and Structure | ApplyReadyCV",
+    metaDescription:
+      "Build a remote CV structure with summary, skills, tools, remote-ready bullets, projects, and a final checker review before applying.",
+    seoKeywords: [
+      "remote CV template",
+      "remote CV structure",
+      "remote job CV",
+      "remote resume template",
+      "remote CV checker",
+      "remote resume keywords",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "Remote CV structure",
+    intro:
+      "A remote CV template should make distributed work habits visible quickly: clear writing, tools, ownership, documentation, async updates, and measurable outcomes.",
+    summary: [
+      "Start with a focused remote-ready summary, not a generic objective.",
+      "Organize tools and skills so remote reviewers can scan them quickly.",
+      "Use bullets that prove how you work without constant in-person supervision.",
+    ],
+    sections: [
+      {
+        title: "Recommended remote CV order",
+        body: [
+          "Use a simple structure that works for both ATS parsing and human review. The order may change by experience level, but the important point is that remote signals are easy to find.",
+          "For most applicants, start with contact details, a short summary, key skills and tools, work experience, projects, education, and certifications.",
+        ],
+        bullets: [
+          "Contact details and professional links",
+          "Remote-ready summary",
+          "Skills and collaboration tools",
+          "Experience bullets with async and ownership proof",
+          "Projects, education, certifications, and portfolio links",
+        ],
+      },
+      {
+        title: "Remote-ready summary example",
+        body: [
+          "A remote summary should name the role direction and the strongest supported remote signals. Keep it short and avoid overclaiming.",
+          "Example: 'Customer support specialist with chat and email support experience, Zendesk ticket documentation, weekly reporting, and async handoff habits for distributed teams.'",
+        ],
+      },
+      {
+        title: "Remote bullet examples",
+        body: [
+          "Remote bullets should show how work moved forward across tools, time zones, or written communication. A bullet can mention documentation, handoffs, status updates, project ownership, or self-managed delivery.",
+          "Use exact tools only when you used them. A tool name without context is weaker than a tool name tied to a real workflow.",
+        ],
+        bullets: [
+          "Documented support handoffs in Notion for a distributed support team.",
+          "Coordinated Jira tickets and Slack updates for weekly release tasks.",
+          "Prepared Loom walkthroughs and written QA notes for async review.",
+        ],
+      },
+      {
+        title: "Final remote CV check",
+        body: [
+          "Run the remote CV checker after drafting. Look for missing remote keywords, weak ownership signals, vague tool lists, or bullets that do not show distributed collaboration.",
+          "A remote CV should still be truthful and concise. Do not add remote terms if you cannot support them in an interview.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check remote CV structure",
+      href: "/remote-cv-checker",
+      mode: "remote",
+    },
+    relatedLinks: [
+      {
+        label: "Remote CV Checker",
+        href: "/remote-cv-checker",
+        description: "Review async communication, tools, ownership, and remote fit.",
+      },
+      {
+        label: "Remote Resume Keywords",
+        href: "/guides/remote-resume-keywords",
+        description: "Choose remote terms and place them naturally.",
+      },
+      {
+        label: "ATS Resume Formatting Tips",
+        href: "/guides/ats-resume-formatting-tips",
+        description: "Keep the remote CV easy to parse and scan.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should remote tools be in the skills section?",
+        answer:
+          "Yes, when they are relevant, but the experience section should also show how you used those tools to coordinate work or deliver results.",
+      },
+      {
+        question: "Do I need previous remote jobs to apply remotely?",
+        answer:
+          "Not always. You can show transferable evidence such as documentation, async updates, self-management, client communication, or distributed projects.",
+      },
+      {
+        question: "Should I use a special remote resume design?",
+        answer:
+          "No special design is required. Clear sections, readable bullets, and proof of remote-ready habits matter more.",
+      },
+    ],
+  },
+  {
+    slug: "freelance-cv-examples",
+    path: "/guides/freelance-cv-examples",
+    title: "Freelance CV Examples for Client-Ready Profiles",
+    metadataTitle: "Freelance CV Examples | ApplyReadyCV",
+    metaDescription:
+      "Use freelance CV examples for service positioning, project proof, portfolio links, client outcomes, and proposal-ready profile copy.",
+    seoKeywords: [
+      "freelance CV examples",
+      "freelancer CV examples",
+      "freelance resume examples",
+      "freelance CV checker",
+      "freelance profile examples",
+      "client-ready CV",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "Freelance CV examples",
+    intro:
+      "A freelance CV should help a client understand what you do, what proof you have, and what result or deliverable they can expect. These examples show how to make that evidence clearer.",
+    summary: [
+      "Freelance CVs should lead with services and client outcomes.",
+      "Selected projects are often more persuasive than a long employment timeline.",
+      "A client-ready CV still needs truthful, specific, easy-to-scan evidence.",
+    ],
+    sections: [
+      {
+        title: "Example 1: virtual assistant",
+        body: [
+          "Weak summary: 'Hardworking virtual assistant who can do many tasks.' Stronger summary: 'Virtual assistant focused on inbox cleanup, calendar coordination, lead research, and weekly client reporting for small teams.'",
+          "The stronger version tells a client what can be delegated. It also sets up the skills and project sections to prove those services.",
+        ],
+        bullets: [
+          "Organized a client inbox with labels, response templates, and weekly follow-up reminders.",
+          "Built a lead research tracker in Google Sheets and updated CRM records after each outreach batch.",
+        ],
+      },
+      {
+        title: "Example 2: freelance designer",
+        body: [
+          "A designer's freelance CV should not only list tools. It should show project type, deliverable, audience, and outcome where possible.",
+          "Example bullet: 'Designed a five-page service website in Figma, prepared desktop and mobile layouts, and handed off annotated assets to the developer.'",
+        ],
+      },
+      {
+        title: "Example 3: freelance writer or marketer",
+        body: [
+          "For writing and marketing work, show the asset type, audience, goal, and published or shipped output. Do not invent performance metrics if you do not have them.",
+          "Example bullet: 'Wrote four SEO service pages for a local clinic, organized headings around patient questions, and prepared meta descriptions for each page.'",
+        ],
+      },
+      {
+        title: "Check the profile before pitching",
+        body: [
+          "Paste your freelance CV or profile into ApplyReadyCV's freelance mode. Review whether the service focus, portfolio proof, project examples, tools, and client outcomes are visible.",
+          "Then edit for the specific client brief. A strong freelance CV is reusable, but it should still match the opportunity.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check freelance CV",
+      href: "/freelance-cv-checker",
+      mode: "freelance",
+    },
+    relatedLinks: [
+      {
+        label: "Freelance CV Checker",
+        href: "/freelance-cv-checker",
+        description: "Review project proof, service focus, and client outcomes.",
+      },
+      {
+        label: "Freelance CV Checklist",
+        href: "/guides/freelance-cv-checklist",
+        description: "Use a step-by-step profile checklist.",
+      },
+      {
+        label: "Freelance CV vs Traditional Resume",
+        href: "/guides/freelance-cv-vs-traditional-resume",
+        description: "Learn what to change for client-facing applications.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should a freelance CV include all work history?",
+        answer:
+          "Usually no. Include enough background for credibility, but emphasize selected projects, services, portfolio proof, and client outcomes.",
+      },
+      {
+        question: "What if I do not have client results?",
+        answer:
+          "Use truthful context such as deliverables, tools, turnaround time, audience, project scope, or process improvements.",
+      },
+      {
+        question: "Can I use these examples as copy?",
+        answer:
+          "Use them as structure, not as claims. Your CV should describe your real services, tools, projects, and outcomes.",
+      },
+    ],
+  },
+  {
+    slug: "fresh-graduate-cv-checker-guide",
+    path: "/guides/fresh-graduate-cv-checker-guide",
+    title: "Fresh Graduate CV Checker Guide",
+    metadataTitle: "Fresh Graduate CV Checker Guide | ApplyReadyCV",
+    metaDescription:
+      "Check a fresh graduate CV with honest evidence from school projects, internships, volunteer work, certifications, tools, and entry-level keywords.",
+    seoKeywords: [
+      "fresh graduate CV checker",
+      "fresh graduate CV Philippines",
+      "entry level CV checker",
+      "no experience CV",
+      "resume checker Philippines",
+      "CV checker Philippines",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "Fresh graduate CV",
+    intro:
+      "A fresh graduate CV can be strong without pretending to have full-time experience. The key is to organize school, internship, volunteer, project, certification, and tool evidence around the role you want.",
+    summary: [
+      "Fresh graduate CVs need direction, evidence, and clean structure.",
+      "Projects, internships, training, and volunteer work can support entry-level keywords.",
+      "ApplyReadyCV can help check completeness, local fit, and missing terms before applying.",
+    ],
+    sections: [
+      {
+        title: "What a fresh graduate CV should include",
+        body: [
+          "Start with contact details, a focused role direction, education, relevant projects, internships, skills, certifications, volunteer work, and part-time jobs if they support the target role.",
+          "Do not apologize for limited experience. Make your best evidence easy to find and connect it to the job post.",
+        ],
+        bullets: [
+          "Target role or short summary",
+          "Education, thesis, capstone, or project work",
+          "Internships, volunteer work, student leadership, part-time jobs",
+          "Tools, certifications, training, and relevant coursework",
+        ],
+      },
+      {
+        title: "Entry-level bullet examples",
+        body: [
+          "A weak bullet says, 'Helped with project.' A stronger bullet says, 'Prepared survey results in Google Sheets and presented findings to a five-person project group.'",
+          "Use action, tool, context, and outcome when possible. If numbers are not available, add audience, frequency, deliverable, or tool context.",
+        ],
+      },
+      {
+        title: "Fresh graduate keywords",
+        body: [
+          "Use job-posting terms only when they match real evidence. For BPO, customer service, admin, retail, IT support, and marketing roles, transferable keywords often come from projects and internships.",
+          "Examples include customer service, data entry, Excel, Google Workspace, documentation, research, reports, chat support training, inventory, POS, troubleshooting, or social media content.",
+        ],
+      },
+      {
+        title: "Run a final checker review",
+        body: [
+          "Use local mode for Philippine local jobs or general mode for broader applications. Paste the job post to compare keywords, then review missing sections and weak bullets.",
+          "The checker cannot guarantee interviews, but it can help you catch avoidable gaps before applying.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check fresh graduate CV",
+      href: "/cv-checker-philippines",
+      mode: "local",
+    },
+    relatedLinks: [
+      {
+        label: "CV Checker Philippines",
+        href: "/cv-checker-philippines",
+        description: "Review local CV details and fresh graduate proof.",
+      },
+      {
+        label: "No-Experience CV Guide",
+        href: "/guides/no-experience-cv-guide",
+        description: "Find evidence when formal work history is limited.",
+      },
+      {
+        label: "Resume Summary Examples",
+        href: "/guides/resume-summary-examples",
+        description: "Write a focused opening for entry-level applications.",
+      },
+    ],
+    faq: [
+      {
+        question: "What should a fresh graduate put on a CV?",
+        answer:
+          "Include education, projects, internships, certifications, tools, volunteer work, student leadership, and part-time jobs that support the target role.",
+      },
+      {
+        question: "Should fresh graduates include a summary?",
+        answer:
+          "Yes, if it clarifies the target role and strongest evidence. Keep it short and specific.",
+      },
+      {
+        question: "Can ApplyReadyCV guarantee a first job?",
+        answer:
+          "No. It can help improve common CV issues, but hiring depends on employer needs, competition, timing, and other factors.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-tailor-resume-to-job-description",
+    path: "/guides/how-to-tailor-resume-to-job-description",
+    title: "How to Tailor a Resume to a Job Description",
+    metadataTitle: "How to Tailor a Resume to a Job Description | ApplyReadyCV",
+    metaDescription:
+      "Tailor a resume to a job description by mapping requirements, choosing truthful keywords, rewriting bullets, and checking the final resume before applying.",
+    seoKeywords: [
+      "how to tailor a resume to a job description",
+      "tailor resume to job description",
+      "resume keyword checker",
+      "job description keyword match",
+      "resume checker",
+      "ATS resume checker",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "Resume tailoring",
+    intro:
+      "Tailoring a resume does not mean rewriting your background from scratch or copying the job post. It means making your truthful, relevant evidence easier to find for that specific role.",
+    summary: [
+      "Start by identifying must-have skills, tools, responsibilities, and qualifications.",
+      "Add keywords only where they match real experience, training, projects, or education.",
+      "Use ApplyReadyCV to compare your resume with the job description before applying.",
+    ],
+    sections: [
+      {
+        title: "Map the job description",
+        body: [
+          "Read the posting and separate requirements into hard skills, tools, responsibilities, soft skills, credentials, and nice-to-have details.",
+          "Highlight repeated or specific terms. A tool, certification, or workflow named more than once is usually worth reviewing in your resume.",
+        ],
+        bullets: [
+          "Hard skills and tools",
+          "Responsibilities and workflows",
+          "Required qualifications or certifications",
+          "Soft skills that need proof",
+        ],
+      },
+      {
+        title: "Match only what is true",
+        body: [
+          "If the posting asks for Excel reporting and you have prepared Excel reports, that term belongs in the resume. If the posting asks for Salesforce and you have never used it, do not add it.",
+          "A truthful near match can still be useful. For example, if you used Zendesk and the job asks for ticketing systems, mention Zendesk and ticketing context.",
+        ],
+      },
+      {
+        title: "Rewrite bullets around evidence",
+        body: [
+          "The best tailoring happens inside experience bullets. A keyword in a bullet should show action, context, and result.",
+          "Weak: 'Responsible for reports.' Stronger: 'Prepared weekly Excel reports from customer ticket data and shared summary notes with the support lead.'",
+        ],
+      },
+      {
+        title: "Check the tailored version",
+        body: [
+          "Paste the resume and job description into ApplyReadyCV. Review matched and missing terms, then decide which edits are accurate and useful.",
+          "The final resume should still sound natural to a human reviewer. Remove repeated keywords or claims you cannot support.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Compare resume to job post",
+      href: "/resume-keyword-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description: "Find matched and missing terms from a real job post.",
+      },
+      {
+        label: "Resume Keywords Guide",
+        href: "/guides/resume-keywords-guide",
+        description: "Learn where role keywords belong.",
+      },
+      {
+        label: "ATS Resume Checker",
+        href: "/ats-resume-checker",
+        description: "Check readability and formatting before applying.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should I tailor my resume for every job?",
+        answer:
+          "For important applications, yes. You do not need to rewrite everything, but you should align keywords, summary, skills, and bullets with the role.",
+      },
+      {
+        question: "Is copying the job description a good shortcut?",
+        answer:
+          "No. Copying can make the resume sound unnatural and unsupported. Use job language only where it matches real evidence.",
+      },
+      {
+        question: "How many keywords should I add?",
+        answer:
+          "There is no fixed number. Add the high-value terms that accurately describe your skills, tools, experience, education, or projects.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-if-resume-is-ats-friendly",
+    path: "/guides/how-to-check-if-resume-is-ats-friendly",
+    title: "How to Check if Your Resume Is ATS Friendly",
+    metadataTitle: "How to Check if Your Resume Is ATS Friendly | ApplyReadyCV",
+    metaDescription:
+      "Check if a resume is ATS friendly by reviewing text extraction, headings, formatting, keywords, file type, and common ATS readability issues.",
+    seoKeywords: [
+      "how to check if resume is ATS friendly",
+      "ATS friendly resume",
+      "ATS resume checker",
+      "ATS score checker",
+      "resume formatting checker",
+      "ATS resume formatting tips",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "ATS friendly resume",
+    intro:
+      "An ATS-friendly resume is one that remains readable when software extracts the text and still gives human reviewers clear evidence. It is not a guaranteed pass through every employer system.",
+    summary: [
+      "Check whether the text extracts cleanly and sections are easy to identify.",
+      "Use standard headings, readable bullets, and supported role keywords.",
+      "A clean ATS check does not replace human review or employer-specific requirements.",
+    ],
+    sections: [
+      {
+        title: "Step 1: inspect extracted text",
+        body: [
+          "Copy the resume text into a plain text editor or paste it into ApplyReadyCV. If important information disappears, appears out of order, or looks scrambled, the file may create parsing friction.",
+          "Pay attention to contact details, headings, job titles, dates, skills, and education. Those details should still make sense without the original design.",
+        ],
+      },
+      {
+        title: "Step 2: review formatting risks",
+        body: [
+          "Complex columns, images, text boxes, icons used as labels, hidden headers, and unusual symbols can make parsing less reliable. Some designs work fine, but the safest version keeps important details as normal text.",
+          "Use standard headings such as Experience, Skills, Education, Projects, and Certifications.",
+        ],
+        bullets: [
+          "Clear section headings",
+          "Consistent dates and job titles",
+          "Simple bullets",
+          "Readable file export",
+        ],
+      },
+      {
+        title: "Step 3: compare keywords with the job post",
+        body: [
+          "ATS-friendly does not only mean simple formatting. The resume should also show relevant job-description language where it truthfully matches your background.",
+          "Use keywords in the summary, skills, and experience bullets, but avoid stuffing or unsupported claims.",
+        ],
+      },
+      {
+        title: "Step 4: run an ATS check",
+        body: [
+          "Use ApplyReadyCV's ATS checker or ATS score checker to review common readability, keyword, clarity, and completeness signals. The report gives editing guidance, not a promise.",
+          "After editing, run another check and review the resume as a human recruiter would.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check ATS friendliness",
+      href: "/ats-score-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "ATS Score Checker",
+        href: "/ats-score-checker",
+        description: "Review ATS score guidance and formatting risks.",
+      },
+      {
+        label: "ATS Resume Formatting Tips",
+        href: "/guides/ats-resume-formatting-tips",
+        description: "Reduce common parsing problems.",
+      },
+      {
+        label: "ATS vs Human Resume Review",
+        href: "/guides/ats-vs-human-resume-review",
+        description: "Understand the difference between software and human review.",
+      },
+    ],
+    faq: [
+      {
+        question: "Can I know for sure if my resume will pass an ATS?",
+        answer:
+          "No. You can reduce common risks, but employers use different systems and settings.",
+      },
+      {
+        question: "Is PDF or DOCX better for ATS?",
+        answer:
+          "Follow the employer's instructions. If either is accepted, test whether the text extracts cleanly from your chosen file.",
+      },
+      {
+        question: "Does an ATS-friendly resume need to be plain?",
+        answer:
+          "Not always. The important information should remain readable, extractable, and easy for humans to scan.",
+      },
+    ],
+  },
+  {
+    slug: "free-resume-checker-no-email-no-sign-up",
+    path: "/guides/free-resume-checker-no-email-no-sign-up",
+    title: "Free Resume Checker With No Email or Sign-Up",
+    metadataTitle: "Free Resume Checker With No Email or Sign-Up | ApplyReadyCV",
+    metaDescription:
+      "Use a free resume checker with no email or sign-up, understand privacy tradeoffs, and review resume feedback without a registration wall.",
+    seoKeywords: [
+      "free resume checker no email",
+      "free resume checker no sign up",
+      "resume checker no sign up",
+      "resume checker no account",
+      "private resume checker",
+      "resume checker no email",
+    ],
+    publishedAt: "2026-07-07",
+    updatedAt: "2026-07-07",
+    eyebrow: "No sign-up resume review",
+    intro:
+      "A no-sign-up resume checker should give useful feedback without forcing account creation, email capture, or a saved resume workspace. That matters because resume text can be sensitive.",
+    summary: [
+      "ApplyReadyCV shows checker feedback without requiring an account or email.",
+      "Resume text is checked in the browser session and is not stored in a resume database.",
+      "No-sign-up feedback is still guidance, not a guarantee of hiring outcomes.",
+    ],
+    sections: [
+      {
+        title: "What no sign-up means here",
+        body: [
+          "ApplyReadyCV does not require a login or email field to run the checker. You can paste resume text, add a job description, and review the report in the current browser session.",
+          "Because there is no account, the tool also does not provide saved resume history. Keep your own copy of edits outside the checker.",
+        ],
+      },
+      {
+        title: "What the checker reviews",
+        body: [
+          "The no-sign-up checker still reviews the same practical categories: ATS readability, keyword match, achievements, completeness, mode fit, strengths, warnings, and top fixes.",
+          "For best results, paste the job description too. That makes missing keyword feedback more relevant.",
+        ],
+        bullets: [
+          "ATS readability and section structure",
+          "Matched and missing job-description keywords",
+          "Action verbs, measurable details, and generic wording",
+          "Remote, freelance, or local application signals",
+        ],
+      },
+      {
+        title: "Privacy tradeoffs to understand",
+        body: [
+          "No sign-up reduces friction and avoids account-linked resume history. Standard web hosting and privacy-friendly analytics may still measure page visits and basic interactions.",
+          "Do not paste private details you are uncomfortable handling online. You can remove addresses, phone numbers, or names if they are not needed for your self-review.",
+        ],
+      },
+      {
+        title: "Run a careful review",
+        body: [
+          "Use the checker output as an edit list. Add keywords only when they are true, improve vague bullets with evidence, and keep the final resume readable for people.",
+          "No resume checker can guarantee interviews, job offers, or ATS approval.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check resume without sign-up",
+      href: "/resume-checker-no-sign-up",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Checker No Sign-Up",
+        href: "/resume-checker-no-sign-up",
+        description: "Use the no-account resume checker page.",
+      },
+      {
+        label: "ATS Resume Checker No Sign-Up",
+        href: "/ats-resume-checker-no-sign-up",
+        description: "Review ATS readability without a registration wall.",
+      },
+      {
+        label: "Privacy",
+        href: "/privacy",
+        description: "Read how ApplyReadyCV handles resume text and analytics.",
+      },
+    ],
+    faq: [
+      {
+        question: "Do I need an email to use ApplyReadyCV?",
+        answer:
+          "No. The current checker does not require email capture to show the report.",
+      },
+      {
+        question: "Does no sign-up mean my resume is saved?",
+        answer:
+          "No. There is no account-linked resume history or resume database.",
+      },
+      {
+        question: "Can a no-sign-up checker be as useful as a paid review?",
+        answer:
+          "It can help with common readability, keyword, and completeness issues, but it is not a substitute for professional judgment or employer-specific advice.",
       },
     ],
   },

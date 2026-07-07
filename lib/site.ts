@@ -4,9 +4,9 @@ import type { AnalysisMode } from "@/lib/analyzer/types";
 export const SITE_NAME = "ApplyReadyCV";
 export const SITE_HOST = "applyreadycv.com";
 export const SITE_URL = `https://${SITE_HOST}`;
-export const SITE_LAST_UPDATED = "2026-06-25";
+export const SITE_LAST_UPDATED = "2026-07-07";
 export const SITE_TAGLINE =
-  "Free CV feedback for remote, freelance, and local applications.";
+  "Free, privacy-first resume and CV feedback before you apply.";
 export const SITE_CONTACT_EMAIL = "hello@applyreadycv.com";
 export const SUPPORT_WALLET_ADDRESS =
   "0x07DFCF64faB9C793Ea7d3Dd939A82cF6708d4F8E";
@@ -39,6 +39,13 @@ export const baseSeoKeywords = [
   "CV before and after",
   "resume checker Philippines",
   "private resume feedback",
+  "resume checker no sign up",
+  "ATS resume checker no sign up",
+  "CV checker Philippines",
+  "resume checker Philippines",
+  "resume keywords for BPO jobs",
+  "resume keywords for virtual assistant jobs",
+  "resume keywords for customer service jobs",
 ];
 
 export type NavItem = {
@@ -82,6 +89,12 @@ export type ContentPage = {
   mistakes: ContentCard[];
   evaluationTitle: string;
   evaluation: ContentCard[];
+  useCasesTitle?: string;
+  useCases?: ContentCard[];
+  examplesTitle?: string;
+  examples?: ContentCard[];
+  afterAnalysis?: string[];
+  privacyNote?: string;
   faq: FaqItem[];
 };
 
@@ -110,10 +123,18 @@ export const primaryNav: NavItem[] = [
 
 export const footerNav: NavItem[] = [
   { href: "/", label: "Home" },
+  { href: "/resume-checker", label: "Free Resume Checker" },
+  { href: "/cv-checker", label: "Free CV Checker" },
+  { href: "/resume-score-checker", label: "Resume Score Checker" },
+  { href: "/ats-score-checker", label: "ATS Score Checker" },
   { href: "/remote-cv-checker", label: "Remote CV Checker" },
   { href: "/freelance-cv-checker", label: "Freelance CV Checker" },
   { href: "/local-job-cv-checker", label: "Local Job CV Checker" },
   { href: "/ats-resume-checker", label: "ATS Resume Checker" },
+  { href: "/resume-checker-no-sign-up", label: "No Sign-Up Resume Checker" },
+  { href: "/ats-resume-checker-no-sign-up", label: "No Sign-Up ATS Checker" },
+  { href: "/cv-checker-philippines", label: "CV Checker Philippines" },
+  { href: "/resume-checker-philippines", label: "Resume Checker Philippines" },
   { href: "/resume-keyword-checker", label: "Resume Keyword Checker" },
   { href: "/guides", label: "Resume & CV Guides" },
   { href: "/support", label: "Support ApplyReadyCV" },
@@ -222,6 +243,42 @@ export const contentPages = {
         body: "The score also considers contact details, skills, experience, education, action verbs, and measurable achievements.",
       },
     ],
+    useCasesTitle: "Remote CV use cases",
+    useCases: [
+      {
+        title: "Remote customer support",
+        body: "Show chat, email, help desk, CRM, ticketing, escalation, QA, and written handoff experience when it is real.",
+      },
+      {
+        title: "Distributed operations or admin",
+        body: "Mention documentation, async status updates, scheduling across time zones, reporting, and shared workspaces.",
+      },
+      {
+        title: "Remote technical or creative work",
+        body: "Connect tools such as GitHub, Jira, Figma, Notion, Slack, or Loom to shipped work and collaboration habits.",
+      },
+    ],
+    examplesTitle: "Remote resume examples",
+    examples: [
+      {
+        title: "Async communication bullet",
+        body: "Documented daily support handoffs in Notion and Slack so the next shift could resolve pending customer issues without repeat questions.",
+      },
+      {
+        title: "Distributed tool example",
+        body: "Coordinated design revisions in Figma and Trello with a three-person remote team across two time zones.",
+      },
+      {
+        title: "Remote keyword placement",
+        body: "Use terms like async updates, documentation, Slack, Jira, timezone coordination, and remote support only where the CV proves them.",
+      },
+    ],
+    afterAnalysis: [
+      "You will see remote fit signals, keyword match, readability warnings, top fixes, and missing proof for the target role.",
+      "Use the report to add supported remote evidence, not generic remote-friendly claims.",
+    ],
+    privacyNote:
+      "Resume and job description text are reviewed in the browser session. ApplyReadyCV does not provide a resume database or server-side resume storage.",
     faq: [
       {
         question: "Can this prove I am ready for a remote job?",
@@ -314,6 +371,42 @@ export const contentPages = {
         body: "If a gig post is pasted, the tool highlights missing and matched terms so you can tailor honestly without keyword stuffing.",
       },
     ],
+    useCasesTitle: "Freelance CV use cases",
+    useCases: [
+      {
+        title: "Virtual assistant profiles",
+        body: "Review inbox, calendar, research, CRM, reporting, documentation, and client communication proof.",
+      },
+      {
+        title: "Creative or marketing freelancers",
+        body: "Show selected projects, deliverables, portfolio links, campaign context, tools, and client outcomes.",
+      },
+      {
+        title: "Technical freelancers",
+        body: "Connect services to shipped features, support tickets, platforms, QA, integrations, and project scope.",
+      },
+    ],
+    examplesTitle: "Freelance CV examples",
+    examples: [
+      {
+        title: "Service positioning",
+        body: "Weak: General freelancer. Stronger: Virtual assistant for inbox cleanup, calendar coordination, lead research, and weekly client reporting.",
+      },
+      {
+        title: "Project proof",
+        body: "Built a five-page WordPress site, configured contact forms, and trained the client to update service pages.",
+      },
+      {
+        title: "Client outcome bullet",
+        body: "Reduced missed follow-ups by organizing a client CRM pipeline and adding weekly status reminders.",
+      },
+    ],
+    afterAnalysis: [
+      "You will see service-positioning gaps, portfolio signals, project proof, matched keywords, missing terms, and top edits.",
+      "Use the report to make client value visible while keeping every claim truthful and supported.",
+    ],
+    privacyNote:
+      "You can paste CV text, profile copy, or project summaries without creating an account. Avoid pasting confidential client details.",
     faq: [
       {
         question: "Is this only for traditional resumes?",
@@ -407,6 +500,42 @@ export const contentPages = {
         body: "It flags missing measurable achievements, generic phrasing, and possible formatting extraction issues.",
       },
     ],
+    useCasesTitle: "Local and Philippine job use cases",
+    useCases: [
+      {
+        title: "BPO and customer support",
+        body: "Review phone, chat, email, CRM, ticketing, escalation, QA, and customer-handling keywords.",
+      },
+      {
+        title: "Admin, retail, and healthcare",
+        body: "Check scheduling, data entry, POS, inventory, patient support, records, certificates, and availability details.",
+      },
+      {
+        title: "Fresh graduate or entry-level roles",
+        body: "Use internships, school projects, volunteer work, certifications, and part-time work as truthful evidence.",
+      },
+    ],
+    examplesTitle: "Local CV examples",
+    examples: [
+      {
+        title: "Availability guidance",
+        body: "Mention immediate availability, shift flexibility, or preferred work location only when it helps the job post and is accurate.",
+      },
+      {
+        title: "BPO keyword example",
+        body: "Use email support, chat support, call handling, CRM, ticketing, QA score, escalation, and first response time where proven.",
+      },
+      {
+        title: "Fresh graduate proof",
+        body: "Include capstone projects, internship tasks, tool training, volunteer roles, and certifications that match the target role.",
+      },
+    ],
+    afterAnalysis: [
+      "Local mode shows practical hiring gaps, role keywords, completeness issues, readability warnings, and top fixes.",
+      "Review whether the CV shares enough contact and qualification detail without oversharing unnecessary private information.",
+    ],
+    privacyNote:
+      "ApplyReadyCV is designed for local browser-based review and does not store uploaded files or resume text in a resume database.",
     faq: [
       {
         question: "Should I include my full address?",
@@ -507,6 +636,42 @@ export const contentPages = {
         body: "It flags possible extraction issues such as unusual characters, very long lines, or very short extracted text.",
       },
     ],
+    useCasesTitle: "ATS checker use cases",
+    useCases: [
+      {
+        title: "Before online applications",
+        body: "Use the checker before uploading a resume into an employer portal or applicant tracking system.",
+      },
+      {
+        title: "After changing formatting",
+        body: "Review whether a new template still keeps important text extractable and easy to scan.",
+      },
+      {
+        title: "Before keyword edits",
+        body: "Compare the resume with the target job post before adding terms that need supporting evidence.",
+      },
+    ],
+    examplesTitle: "ATS score and formatting examples",
+    examples: [
+      {
+        title: "Supported file types",
+        body: "TXT, PDF, and DOCX files can be parsed locally in the browser. Older DOC files and Google Docs should be exported first.",
+      },
+      {
+        title: "What the score means",
+        body: "The score summarizes common readability, keyword, clarity, fit, and completeness signals. It is not an ATS pass certificate.",
+      },
+      {
+        title: "Keyword matching explanation",
+        body: "A missing keyword is a review prompt. Add it only where it accurately describes your skills, tools, projects, education, or experience.",
+      },
+    ],
+    afterAnalysis: [
+      "You will see an overall score, ATS readability signals, formatting warnings, matched keywords, missing terms, and top fixes.",
+      "Use the result to improve structure and evidence, then check the employer's instructions before submitting.",
+    ],
+    privacyNote:
+      "Resume text is analyzed in the current browser session. ApplyReadyCV does not guarantee ATS approval and does not store a resume database.",
     faq: [
       {
         question: "Can ApplyReadyCV guarantee ATS approval?",
@@ -599,6 +764,42 @@ export const contentPages = {
         body: "Keyword matching is one category. The total score also includes readability, clarity, mode fit, and completeness.",
       },
     ],
+    useCasesTitle: "Resume keyword use cases",
+    useCases: [
+      {
+        title: "BPO and customer support",
+        body: "Review customer inquiries, chat support, email support, call handling, CRM, ticketing, escalation, and QA terms.",
+      },
+      {
+        title: "Virtual assistant roles",
+        body: "Check calendar management, inbox management, lead research, data entry, CRM updates, reporting, and documentation.",
+      },
+      {
+        title: "Admin, IT, marketing, and accounting",
+        body: "Look for tools, certifications, methods, systems, and responsibilities from the job post that your resume can truthfully support.",
+      },
+    ],
+    examplesTitle: "Keyword placement examples",
+    examples: [
+      {
+        title: "Hard skills vs soft skills",
+        body: "Hard skills are tools or methods such as Excel, bookkeeping, CRM, Figma, or JavaScript. Soft skills need proof, such as written updates or client training.",
+      },
+      {
+        title: "Weak vs improved bullet",
+        body: "Weak: Helped customers. Improved: Resolved 30+ daily chat and email inquiries using Zendesk and escalated billing issues to the support lead.",
+      },
+      {
+        title: "Avoid keyword stuffing",
+        body: "Do not repeat a keyword in every section. Place it where it helps explain real work, training, projects, or certifications.",
+      },
+    ],
+    afterAnalysis: [
+      "The checker shows matched terms, missing terms to review, category scores, and warnings about clarity or completeness.",
+      "Use missing keywords as a judgment list, not a mandate. Every added keyword should be true and defensible.",
+    ],
+    privacyNote:
+      "Job descriptions and resume text are checked in the browser session. Do not paste confidential employer information unless you are comfortable using it for self-review.",
     faq: [
       {
         question: "Should every missing keyword be added?",

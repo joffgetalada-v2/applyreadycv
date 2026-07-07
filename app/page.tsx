@@ -17,7 +17,7 @@ const homepageFaq = [
   {
     question: "Is ApplyReadyCV free?",
     answer:
-      "Yes. The current MVP is free to use and does not include ads, payments, accounts, or paid products.",
+      "Yes. The current free checker does not include ads, payments, accounts, or paid products.",
   },
   {
     question: "Does the checker upload my resume?",
@@ -37,6 +37,26 @@ const homepageFaq = [
 ];
 
 const intentLinks = [
+  {
+    title: "Free resume checker",
+    href: "/resume-checker",
+    body: "Review ATS readability, keywords, achievements, completeness, and job fit before applying.",
+  },
+  {
+    title: "Free CV checker",
+    href: "/cv-checker",
+    body: "Check CV structure, clarity, job-description match, and practical application readiness.",
+  },
+  {
+    title: "Resume score checker",
+    href: "/resume-score-checker",
+    body: "Understand your resume score categories and decide which fixes matter most.",
+  },
+  {
+    title: "ATS score checker",
+    href: "/ats-score-checker",
+    body: "Review ATS readability, formatting risks, keyword match, and score limits.",
+  },
   {
     title: "ATS resume checker",
     href: "/ats-resume-checker",
@@ -61,6 +81,26 @@ const intentLinks = [
     title: "Local job CV checker",
     href: "/local-job-cv-checker",
     body: "Check contact details, availability, qualifications, and local role fit.",
+  },
+  {
+    title: "Resume checker no sign-up",
+    href: "/resume-checker-no-sign-up",
+    body: "Get resume feedback without account creation, email capture, or resume storage.",
+  },
+  {
+    title: "ATS checker no sign-up",
+    href: "/ats-resume-checker-no-sign-up",
+    body: "Review ATS readability without a registration wall or ATS pass guarantee.",
+  },
+  {
+    title: "CV checker Philippines",
+    href: "/cv-checker-philippines",
+    body: "Review local CV details, BPO/admin/support keywords, and fresh graduate proof.",
+  },
+  {
+    title: "Resume checker Philippines",
+    href: "/resume-checker-philippines",
+    body: "Check Philippine local job resume signals, role keywords, and truthful evidence.",
   },
 ];
 
@@ -153,7 +193,7 @@ export default function Home() {
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
-              <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-5">
+              <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
                 {intentLinks.map((item) => (
                   <Link
                     key={item.href}
@@ -222,10 +262,11 @@ export default function Home() {
                 Helpful pages around the free tool.
               </h2>
               <p className="mt-4 text-sm leading-6 text-slate-600">
-                The site now has useful, original guidance pages for remote,
-                freelance, local, ATS, resume score, keyword review, and CV
-                case study topics, including resume summaries, skills sections,
-                and no-experience CVs.
+                The site has useful, original guidance pages for free resume
+                checking, CV checking, ATS readability, resume keywords, remote
+                CVs, freelance profiles, local applications, no-sign-up review,
+                Philippines job searches, resume summaries, skills sections,
+                and no-experience examples.
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">

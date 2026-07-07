@@ -1,175 +1,220 @@
 # LinkedIn Post Drafts
 
-Last updated: 2026-06-25
+Last updated: 2026-07-07
 
-Use these as company-page or founder-profile drafts. Keep external links out of the first line when testing reach. If posting into a group, check group rules first.
+Use links in comments if reach drops. Do not claim hiring outcomes. Do not use fake metrics.
 
-## 1. ATS Resume Checker Guide
+## 1. Resume Keywords for BPO Jobs
 
-Variation 1: A useful ATS resume check is not about "beating" software. It is about making real experience easier to parse and easier to read. Clear headings, extractable text, truthful keywords, and evidence-rich bullets help both systems and recruiters. Guide: [link]
+Post A:
+BPO resume keywords are not a magic list.
 
-Variation 2: No resume checker can guarantee ATS approval. What it can do is help applicants find common risks before they apply: missing sections, keyword gaps, weak achievements, or formatting that does not extract cleanly. I wrote a practical guide here: [link]
+They work when they prove the actual support work:
+- phone, chat, or email support
+- CRM or ticketing systems
+- escalation handling
+- QA or CSAT context
+- documentation and handoffs
 
-CTA: Check ATS readiness before the next application: [link]
+The mistake is copying the job post. The better move is matching only what you can defend in an interview.
 
-No-link version: ATS readability starts with clear structure. Use standard headings, simple bullets, and job-posting terms only when they match real skills or experience.
+Guide: `/guides/resume-keywords-for-bpo-jobs`
 
-## 2. Free Resume Score Checker Guide
+Post B:
+A weak BPO resume bullet:
+"Handled customers."
 
-Variation 1: A resume score is only useful if it becomes an editing priority list. Instead of chasing 100, applicants should fix missing sections, unclear keywords, weak achievements, and readability issues first. Guide: [link]
+A stronger version:
+"Resolved daily chat and email inquiries using Zendesk and escalated billing issues to the support lead."
 
-Variation 2: Resume scores can create false confidence if they are treated as hiring predictions. A better framing: the score is a triage tool for what to improve before applying. [link]
+Same experience, clearer proof.
 
-CTA: Learn what your resume score means: [link]
+Check the resume against the job post before applying: `/resume-checker-philippines`
 
-No-link version: Use a resume score to decide what to fix next, not to predict employer decisions.
+## 2. Free Resume Checker With No Email or Sign-Up
 
-## 3. Resume Keywords Guide
+Post A:
+Resume tools ask for too much trust too early.
 
-Variation 1: Resume keywords should come from the job description and your real experience. They work best when connected to proof, not repeated as a list. Guide: [link]
+Before a job seeker gets basic feedback, they are often asked for:
+- email
+- account creation
+- file upload
+- paid upsell
 
-Variation 2: Keyword matching can help applicants tailor a resume, but keyword stuffing weakens trust. The better question is: can this term be supported by a real bullet, project, tool, certification, or responsibility? [link]
+For a sensitive document, that is a lot.
 
-CTA: Review resume keyword fit: [link]
+ApplyReadyCV keeps the first check no-sign-up and privacy-first: `/resume-checker-no-sign-up`
 
-No-link version: A keyword without evidence is weak. A keyword inside a truthful achievement is useful.
+Post B:
+No-sign-up resume feedback is not about avoiding responsibility.
 
-## 4. Resume Summary Examples
+It is about reducing friction for a private first pass:
+- check readability
+- compare job keywords
+- find weak bullets
+- review completeness
+- keep the final decision with the applicant
 
-Variation 1: A resume summary should answer "what role is this person aiming for, and why are they relevant?" Generic traits are less useful than role direction, tools, experience, and proof. Examples: [link]
+Guide: `/guides/free-resume-checker-no-email-no-sign-up`
 
-Variation 2: Stronger resume openings are usually specific, not louder. Replace broad claims like "hardworking team player" with the target role and relevant evidence. [link]
+## 3. How to Check if Your Resume Is ATS Friendly
 
-CTA: Improve the first lines of a resume: [link]
+Post A:
+The simplest ATS-friendly resume test:
 
-No-link version: A good summary is short, specific, and supported by the rest of the resume.
+Copy the resume into plain text.
 
-## 5. Resume Skills Section Guide
+Can you still understand:
+- name and contact
+- section headings
+- job titles
+- dates
+- skills
+- education
+- bullets
 
-Variation 1: The skills section should be filtered by the role. A long list of unsupported skills does less than a focused set of tools, methods, and qualifications backed up in the work history. Guide: [link]
+If not, the design may be fighting readability.
 
-Variation 2: If a job post repeats a skill and the applicant genuinely has it, it should appear in the skills section and in a real example. That combination helps software and humans. [link]
+Guide: `/guides/how-to-check-if-resume-is-ats-friendly`
 
-CTA: Clean up the resume skills section: [link]
+Post B:
+An ATS score is not a hiring prediction.
 
-No-link version: Keep skills specific, truthful, and connected to evidence.
+It is a way to review common friction:
+- unreadable structure
+- missing sections
+- weak keyword alignment
+- vague achievements
+- formatting extraction issues
 
-## 6. No-Experience CV Guide
+Use it to edit. Do not treat it as a pass certificate.
 
-Variation 1: Entry-level applicants often have more evidence than they think: school projects, internships, volunteer work, training, part-time roles, and tools. The key is making that evidence relevant to the target role. Guide: [link]
+Checker: `/ats-score-checker`
 
-Variation 2: "No experience" should not mean vague filler. It should mean the CV uses projects, coursework, certifications, and practical responsibilities as proof. [link]
+## 4. Resume Keywords for Virtual Assistant Jobs
 
-CTA: Build a stronger no-experience CV: [link]
+Post A:
+Virtual assistant resumes get stronger when they stop saying "admin support" and start naming deliverables:
 
-No-link version: Entry-level CVs need clear role direction and honest proof from projects, training, volunteer work, or part-time work.
+- inbox cleanup
+- calendar coordination
+- CRM updates
+- lead research
+- weekly reporting
+- SOP documentation
 
-## 7. Remote Job CV Guide
+Specific services are easier to buy than vague availability.
 
-Variation 1: Remote hiring teams need trust signals. A remote CV should show clear communication, documentation, ownership, collaboration tools, and independent follow-through when those are true. Guide: [link]
+Guide: `/guides/resume-keywords-for-virtual-assistant-jobs`
 
-Variation 2: "Remote-ready" is not enough by itself. Show how you communicate, coordinate, document, and deliver work when people are not in the same room. [link]
+Post B:
+VA profile test:
 
-CTA: Review remote CV readiness: [link]
+Can a client tell what they can delegate to you in 5 seconds?
 
-No-link version: Remote CVs are stronger when they show work habits, not just remote buzzwords.
+If the answer is no, rewrite the top section around services, tools, and proof.
 
-## 8. Remote Resume Keywords
+Example: "Virtual assistant focused on inbox cleanup, calendar coordination, lead research, and weekly client reporting."
 
-Variation 1: Remote resume keywords are most useful when they describe real behavior: async updates, documentation, distributed collaboration, ownership, and specific tools. Guide: [link]
+## 5. Fresh Graduate CV Checker Guide
 
-Variation 2: A remote keyword list should not be pasted into a resume. The terms need examples that prove how the applicant worked. [link]
+Post A:
+Fresh graduate CVs do not need inflated experience.
 
-CTA: Check remote resume keywords: [link]
+They need organized proof:
+- school projects
+- internships
+- certifications
+- volunteer work
+- student leadership
+- part-time jobs
+- tools used
 
-No-link version: Remote keywords need context. Tool names alone are not enough.
+Limited experience is not the same as no evidence.
 
-## 9. ATS Resume Formatting Tips
+Guide: `/guides/fresh-graduate-cv-checker-guide`
 
-Variation 1: ATS-friendly formatting is mainly about extractable, scannable text. The important information should still make sense when copied out of the file. Guide: [link]
+Post B:
+Weak fresh graduate bullet:
+"Helped with project."
 
-Variation 2: Design can be polished without hiding content. The risk is when contact details, job history, or skills depend on images, shapes, or complex layout. [link]
+Stronger:
+"Prepared survey results in Google Sheets and presented findings to a five-person project group."
 
-CTA: Reduce formatting friction: [link]
+The second version gives action, tool, audience, and context.
 
-No-link version: Clear headings, simple bullets, and readable spacing help both software and recruiters.
+## 6. Remote CV Template and Structure
 
-## 10. Freelance CV Checklist
+Post A:
+Remote CVs should prove how work moves forward when nobody is in the same room.
 
-Variation 1: A freelance CV should help a client understand the service, proof, process, and outcomes quickly. It is not just an employment resume with a new title. Checklist: [link]
+Look for:
+- async updates
+- documentation
+- handoffs
+- tool use
+- ownership
+- timezone coordination
 
-Variation 2: Freelance profiles convert better when they lead with a clear service focus and support it with selected projects or portfolio proof. [link]
+"Remote-friendly" is a claim. A bullet with workflow proof is evidence.
 
-CTA: Review a freelance CV before pitching: [link]
+Guide: `/guides/remote-cv-template-structure`
 
-No-link version: Freelance CVs should make services and proof easy to inspect.
+Post B:
+Remote-ready bullet example:
+"Documented support handoffs in Notion for a distributed support team."
 
-## 11. Freelance CV vs Traditional Resume
+That is stronger than just listing Notion under skills because it shows how the tool was used.
 
-Variation 1: Traditional resumes often lead with chronology. Freelance CVs often need to lead with client problem, service, deliverable, and proof. Comparison guide: [link]
+Checker: `/remote-cv-checker`
 
-Variation 2: Moving into freelance work requires repositioning. Keep relevant employment experience, but translate it into projects, outcomes, and client-ready capabilities. [link]
+## 7. Freelance CV Examples
 
-CTA: Adapt a resume for freelance work: [link]
+Post A:
+Freelance CVs are not just employee resumes with a different title.
 
-No-link version: A freelance CV should make the buying decision easier for the client.
+A client wants to know:
+- what service you provide
+- what projects prove it
+- what deliverables you can ship
+- where your portfolio is
+- what outcome or context you can support
 
-## 12. Common CV Mistakes
+Examples: `/guides/freelance-cv-examples`
 
-Variation 1: Common CV problems are usually practical: vague summaries, missing achievements, unsupported keywords, unclear work history, or formatting that makes the document harder to review. Guide: [link]
+Post B:
+Freelance profile rewrite:
 
-Variation 2: The goal of a CV is not perfection. It is reducing friction so a reviewer can understand fit quickly and accurately. [link]
+Weak:
+"General freelancer who can do many tasks."
 
-CTA: Review common CV mistakes: [link]
+Stronger:
+"Virtual assistant for inbox cleanup, calendar coordination, lead research, and weekly client reporting."
 
-No-link version: If relevant proof is hard to find, the CV needs editing.
+Specificity makes the profile easier to evaluate.
 
-## 13. Local Job CV for Philippine Applicants
+## 8. Resume Keywords for Customer Service Jobs
 
-Variation 1: Local job CVs in the Philippines often need practical clarity: contact details, location, availability, qualifications, and role-specific proof. Guide: [link]
+Post A:
+Customer service keywords should not be a random list.
 
-Variation 2: Fresh graduates can still show useful evidence through internships, projects, training, volunteer roles, tools, and part-time work. [link]
+Group them:
+- channels: phone, chat, email
+- tools: CRM, ticketing system
+- workflows: refunds, escalation, documentation
+- outcomes: QA, CSAT, response time
 
-CTA: Check local job CV readiness: [link]
+Then prove the important ones in bullets.
 
-No-link version: Local job CVs should answer practical recruiter questions quickly.
+Guide: `/guides/resume-keywords-for-customer-service-jobs`
 
-## 14. CV Case Study
+Post B:
+Soft skills need receipts.
 
-Variation 1: Before-and-after CV editing works best when each change solves a specific problem: unclear target role, vague bullets, hidden tools, or missing keywords. Case study: [link]
+"Strong communicator" is easy to ignore.
 
-Variation 2: "Handled customers" is weaker than a truthful bullet that shows channel, volume, responsibility, and outcome. The details make the work easier to evaluate. [link]
+Better:
+"Explained billing policy changes to customers by email and documented repeat questions for the team lead."
 
-CTA: See a before-and-after CV example: [link]
-
-No-link version: Improve weak bullets by adding tool, scope, frequency, audience, or result.
-
-## 15. ATS vs Human Resume Review
-
-Variation 1: A strong resume works for both software and people. ATS-style checks look for readable structure and terms. Human reviewers still judge relevance, proof, and clarity. Guide: [link]
-
-Variation 2: Optimizing only for ATS can backfire if the resume becomes unnatural. The final document still needs to persuade a human reviewer. [link]
-
-CTA: Balance ATS and human resume review: [link]
-
-No-link version: Software can parse terms, but humans decide whether the story makes sense.
-
-## 16. Conditional: Free Resume Checker Guide
-
-Variation 1: A resume checker should not be treated as a hiring predictor. Its value is helping applicants find what to edit next: structure, keywords, achievements, completeness, and readability. Draft guide: [link]
-
-Variation 2: The best resume checker workflow starts with a real job description, a truthful resume draft, and a willingness to fix the biggest issue first rather than chase a perfect score. [link]
-
-CTA: Learn how to use checker feedback safely: [link]
-
-No-link version: Resume checker feedback is useful when it becomes a clear editing priority.
-
-## 17. Conditional: Free CV Checker Guide
-
-Variation 1: CV feedback should change by application context. Remote, freelance, and local applications need different proof signals, even when the same person is applying. Draft guide: [link]
-
-Variation 2: A free CV checker can help applicants spot missing basics, weak role keywords, and unclear evidence. It should not promise recruiter decisions or job outcomes. [link]
-
-CTA: Review a CV before applying: [link]
-
-No-link version: A CV score should guide revision, not replace judgment.
+Same skill. More evidence.

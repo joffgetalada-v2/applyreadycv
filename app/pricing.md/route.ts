@@ -14,7 +14,7 @@ Last updated: ${SITE_LAST_UPDATED}
 - Account required: no
 - Ads: no
 - Affiliate links: no
-- Resume storage: no resume database in the current MVP
+- Resume storage: no resume database or server-side resume storage in the current free checker
 - Primary URL: ${SITE_URL}/#checker
 
 ## Included
@@ -39,7 +39,7 @@ Last updated: ${SITE_LAST_UPDATED}
 
 ## Paid plans
 
-There are no paid plans in the current MVP.
+There are no paid plans in the current free version.
 `;
 
   return new Response(text, {

@@ -54,7 +54,7 @@ export default function TermsPage() {
           },
           {
             title: "Current availability",
-            body: "This MVP is provided for Vercel Hobby development and testing. It may change, break, or be expanded over time.",
+            body: "ApplyReadyCV is provided as a public free web tool. Features and availability may change as the product improves.",
           },
         ]}
         cta={{ label: "Use the checker", href: "/#checker" }}

@@ -18,8 +18,19 @@ function formatGuideDate(value?: string) {
   }).format(new Date(`${value}T00:00:00Z`));
 }
 
+function sectionId(title: string) {
+  return title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
 export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
   const updatedAt = formatGuideDate(guide.updatedAt);
+  const sectionLinks = guide.sections.map((section) => ({
+    title: section.title,
+    id: sectionId(section.title),
+  }));
 
   return (
     <main>
@@ -94,8 +105,30 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
             ))}
           </div>
 
+          <nav
+            aria-label="Guide table of contents"
+            className="rounded-lg border border-slate-200 bg-white p-6"
+          >
+            <h2 className="text-2xl font-semibold text-slate-950">
+              Table of contents
+            </h2>
+            <ol className="mt-4 grid gap-2 text-sm leading-6 text-slate-700 sm:grid-cols-2">
+              {sectionLinks.map((section, index) => (
+                <li key={section.id}>
+                  <a
+                    href={`#${section.id}`}
+                    className="inline-flex gap-2 font-medium text-indigo-700 transition hover:text-indigo-900"
+                  >
+                    <span>{index + 1}.</span>
+                    <span>{section.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+
           {guide.sections.map((section) => (
-            <section key={section.title}>
+            <section key={section.title} id={sectionId(section.title)}>
               <div className="mb-4 flex items-center gap-3">
                 <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700">
                   <ListChecks className="h-5 w-5" aria-hidden="true" />

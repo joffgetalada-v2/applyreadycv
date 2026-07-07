@@ -26,7 +26,7 @@ export function SiteSidebar() {
         <div className="rounded-lg border border-indigo-100 bg-indigo-50/70 p-4">
           <div className="flex items-center gap-2 text-sm font-semibold text-indigo-900">
             <LockKeyhole className="h-4 w-4" aria-hidden="true" />
-            Privacy-first MVP
+            Privacy-first resume checker
           </div>
           <p className="mt-2 text-sm leading-6 text-indigo-900/75">
             Resume text is checked locally in the browser. No account, database,

@@ -1,4 +1,5 @@
 import { guidePages } from "@/lib/guides";
+import { seoLandingPageList } from "@/lib/seo-landing-pages";
 import {
   SITE_LAST_UPDATED,
   SITE_NAME,
@@ -12,6 +13,7 @@ export const dynamic = "force-static";
 export function GET() {
   const keyPages = [
     ["/", "Free resume and CV checker"],
+    ...seoLandingPageList.map((page) => [page.path, page.title]),
     [contentPages.ats.path, contentPages.ats.title],
     [contentPages.keywords.path, contentPages.keywords.title],
     [contentPages.remote.path, contentPages.remote.title],
@@ -33,7 +35,7 @@ ApplyReadyCV is a free, privacy-first resume and CV checker for job seekers. It 
 Important limitations:
 - ApplyReadyCV is informational only.
 - It does not guarantee interviews, job offers, recruiter decisions, rankings, or ATS approval.
-- Resume text is analyzed locally in the browser session. The current MVP does not use accounts, ads, payments, affiliate links, a resume database, or a third-party resume API.
+- Resume text is analyzed locally in the browser session. The current free checker does not use accounts, ads, payments, affiliate links, a resume database, or a third-party resume API.
 - Keyword suggestions should only be used when they truthfully match the user's skills, tools, education, projects, or experience.
 
 Primary conversion:

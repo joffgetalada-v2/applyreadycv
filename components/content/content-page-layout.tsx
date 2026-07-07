@@ -1,12 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { LucideIcon } from "lucide-react";
 import {
   ArrowRight,
   CheckCircle2,
   ClipboardCheck,
   FileText,
   HelpCircle,
+  LockKeyhole,
   ShieldAlert,
+  Sparkles,
 } from "lucide-react";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
 import { checkerHrefForMode, contentPages } from "@/lib/site";
@@ -34,14 +37,19 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
       description: "Find remote job terms and place them with real evidence.",
     },
     {
-      label: "Remote Job CV Guide",
-      href: "/guides/remote-job-cv-guide",
-      description: "Learn how to show remote readiness and distributed tools.",
+      label: "Remote CV Template and Structure",
+      href: "/guides/remote-cv-template-structure",
+      description: "Use a clear remote CV structure with tools and async proof.",
     },
     {
       label: "Resume Keywords Guide",
       href: "/guides/resume-keywords-guide",
       description: "Place job-description keywords naturally in your CV.",
+    },
+    {
+      label: "Remote Job CV Guide",
+      href: "/guides/remote-job-cv-guide",
+      description: "Learn how to show remote readiness and distributed tools.",
     },
     {
       label: "ATS Resume Formatting Tips",
@@ -50,6 +58,11 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
     },
   ],
   [contentPages.freelance.path]: [
+    {
+      label: "Freelance CV Examples",
+      href: "/guides/freelance-cv-examples",
+      description: "See client-ready examples for service positioning and projects.",
+    },
     {
       label: "Freelance CV vs Traditional Resume",
       href: "/guides/freelance-cv-vs-traditional-resume",
@@ -73,6 +86,11 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
   ],
   [contentPages.local.path]: [
     {
+      label: "Fresh Graduate CV Checker Guide",
+      href: "/guides/fresh-graduate-cv-checker-guide",
+      description: "Show projects, internships, training, and entry-level proof.",
+    },
+    {
       label: "No-Experience CV Guide",
       href: "/guides/no-experience-cv-guide",
       description: "Use school, projects, training, and volunteer work as proof.",
@@ -93,6 +111,11 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
       description: "Avoid unclear contact details and weak work-history signals.",
     },
     {
+      label: "Resume Keywords for BPO Jobs",
+      href: "/guides/resume-keywords-for-bpo-jobs",
+      description: "Use BPO, support, CRM, and QA keywords with evidence.",
+    },
+    {
       label: "ATS Resume Formatting Tips",
       href: "/guides/ats-resume-formatting-tips",
       description: "Use clean sections and readable bullets for local applications.",
@@ -104,6 +127,11 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
     },
   ],
   [contentPages.ats.path]: [
+    {
+      label: "How to Check if Your Resume Is ATS Friendly",
+      href: "/guides/how-to-check-if-resume-is-ats-friendly",
+      description: "Check extraction, headings, formatting, and keyword alignment.",
+    },
     {
       label: "Resume Skills Section Guide",
       href: "/guides/resume-skills-section-guide",
@@ -118,6 +146,11 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
       label: "ATS vs Human Resume Review",
       href: "/guides/ats-vs-human-resume-review",
       description: "Understand what checkers flag and what recruiters still judge.",
+    },
+    {
+      label: "ATS Score Checker",
+      href: "/ats-score-checker",
+      description: "Review score meaning without treating it as an ATS pass.",
     },
     {
       label: "ATS Resume Checker Guide",
@@ -136,6 +169,16 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
     },
   ],
   [contentPages.keywords.path]: [
+    {
+      label: "Resume Keywords for Customer Service Jobs",
+      href: "/guides/resume-keywords-for-customer-service-jobs",
+      description: "Use service, support, CRM, and escalation terms naturally.",
+    },
+    {
+      label: "Resume Keywords for Virtual Assistant Jobs",
+      href: "/guides/resume-keywords-for-virtual-assistant-jobs",
+      description: "Find VA keywords for inbox, calendar, CRM, and reporting work.",
+    },
     {
       label: "Resume Skills Section Guide",
       href: "/guides/resume-skills-section-guide",
@@ -265,6 +308,26 @@ export function ContentPageLayout({ page }: { page: ContentPage }) {
               {page.title}
             </h1>
             <p className="mt-5 text-lg leading-8 text-slate-600">{page.intro}</p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <TrackedCheckerLink
+                href={checkerHref}
+                sourceType="landing_page"
+                sourcePath={page.path}
+                ctaLocation="hero"
+                targetMode={page.analysisMode ?? "general"}
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-indigo-800 focus:outline-none focus:ring-2 focus:ring-indigo-700 focus:ring-offset-2"
+              >
+                {checkerCta.button}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </TrackedCheckerLink>
+              <Link
+                href="/guides"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-slate-900 focus:ring-offset-2"
+              >
+                Browse related guides
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
 
           <div className="mt-8 grid gap-4 md:grid-cols-3">
@@ -317,6 +380,58 @@ export function ContentPageLayout({ page }: { page: ContentPage }) {
               title={page.evaluationTitle}
               cards={page.evaluation}
             />
+            {page.useCases && (
+              <ContentSection
+                icon={CheckCircle2}
+                title={page.useCasesTitle ?? "Supported use cases"}
+                cards={page.useCases}
+              />
+            )}
+            {page.examples && (
+              <ContentSection
+                icon={Sparkles}
+                title={page.examplesTitle ?? "Examples"}
+                cards={page.examples}
+              />
+            )}
+            {page.afterAnalysis && (
+              <section className="rounded-lg border border-indigo-100 bg-indigo-50/50 p-6">
+                <h2 className="text-2xl font-semibold text-slate-950">
+                  What happens after analysis
+                </h2>
+                <div className="mt-4 grid gap-3 text-sm leading-6 text-slate-700">
+                  {page.afterAnalysis.map((item) => (
+                    <p key={item}>{item}</p>
+                  ))}
+                </div>
+                <TrackedCheckerLink
+                  href={checkerHref}
+                  sourceType="landing_page"
+                  sourcePath={page.path}
+                  ctaLocation="article"
+                  targetMode={page.analysisMode ?? "general"}
+                  className="mt-5 inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-800 focus:outline-none focus:ring-2 focus:ring-indigo-700 focus:ring-offset-2"
+                >
+                  {checkerCta.button}
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </TrackedCheckerLink>
+              </section>
+            )}
+            {page.privacyNote && (
+              <section className="rounded-lg border border-slate-200 bg-white p-6">
+                <div className="mb-3 flex items-center gap-3">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700">
+                    <LockKeyhole className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <h2 className="text-2xl font-semibold text-slate-950">
+                    Privacy-first review
+                  </h2>
+                </div>
+                <p className="text-sm leading-6 text-slate-600">
+                  {page.privacyNote}
+                </p>
+              </section>
+            )}
           </div>
 
           <aside className="space-y-5 lg:sticky lg:top-8 lg:self-start">
@@ -418,7 +533,7 @@ function ContentSection({
   title,
   cards,
 }: {
-  icon: typeof ClipboardCheck;
+  icon: LucideIcon;
   title: string;
   cards: ContentPage["checklist"];
 }) {

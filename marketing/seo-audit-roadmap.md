@@ -80,7 +80,7 @@ Claims to avoid: guaranteed interviews, guaranteed job offers, recruiter decisio
 - Added `.agents/product-marketing.md` as the canonical positioning and messaging source.
 - Added stable site freshness via `SITE_LAST_UPDATED`.
 - Added `/llms.txt` for AI and agent-readable product context.
-- Added `/pricing.md` documenting the free MVP and limitations.
+- Added `/pricing.md` documenting the free public checker and limitations.
 - Added both root text files to the sitemap.
 - Replaced build-time sitemap dates with stable site or guide update dates.
 - Added privacy-safe Vercel Analytics events for checker usage.
