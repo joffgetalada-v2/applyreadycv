@@ -19,6 +19,7 @@ type PageMetadataInput = {
   title: string;
   description: string;
   path: string;
+  canonicalPath?: string;
   keywords?: string[];
   socialImagePath?: string;
   twitterImagePath?: string;
@@ -29,12 +30,13 @@ export function createPageMetadata({
   title,
   description,
   path,
+  canonicalPath,
   keywords,
   socialImagePath,
   twitterImagePath,
   socialImageAlt,
 }: PageMetadataInput): Metadata {
-  const url = absoluteUrl(path);
+  const url = absoluteUrl(canonicalPath ?? path);
   const pageSocialImage = socialImagePath
     ? {
         url: absoluteUrl(socialImagePath),

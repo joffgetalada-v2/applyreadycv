@@ -16,6 +16,7 @@ export type LandingPageLink = {
 export type SeoLandingPage = {
   key: string;
   path: string;
+  canonicalPath?: string;
   title: string;
   metadataTitle: string;
   metaDescription: string;
@@ -41,7 +42,7 @@ export type SeoLandingPage = {
   faq: FaqItem[];
 };
 
-export const seoLandingPages = {
+export const seoLandingPages: Record<string, SeoLandingPage> = {
   resumeChecker: {
     key: "resumeChecker",
     path: "/resume-checker",
@@ -340,6 +341,314 @@ export const seoLandingPages = {
         question: "Does the CV checker replace a professional review?",
         answer:
           "No. It is a self-review tool for common issues. Use your own judgment or professional advice for final decisions.",
+      },
+    ],
+  },
+  freeResumeChecker: {
+    key: "freeResumeChecker",
+    path: "/free-resume-checker",
+    title: "Free Resume Checker With No Sign-Up",
+    metadataTitle: "Free Resume Checker No Sign-Up | ApplyReadyCV",
+    metaDescription:
+      "Use a free resume checker with no sign-up to review ATS readability, keywords, achievements, and completeness without an account or resume database.",
+    seoKeywords: [
+      "free resume checker no sign up",
+      "free resume checker",
+      "resume checker no sign up",
+      "resume checker no account",
+      "resume checker no email",
+      "private resume checker",
+    ],
+    eyebrow: "Free resume checker no sign-up",
+    intro:
+      "Use ApplyReadyCV when you want a quick resume review without creating an account, entering an email, or saving resume text to a resume database.",
+    analysisMode: "general",
+    primaryCta: "Check my resume without sign-up",
+    secondaryCta: {
+      label: "Read the privacy page",
+      href: "/privacy",
+      description: "See how local checking, analytics, and no-storage limits work.",
+    },
+    trustBullets: [
+      "No account or email required",
+      "No resume database",
+      "Resume text is checked in your browser session",
+    ],
+    reviewTitle: "What the free no-sign-up checker reviews",
+    reviewItems: [
+      {
+        title: "ATS readability",
+        body: "Reviews section labels, extractable text, contact details, and formatting signals that can affect online applications.",
+      },
+      {
+        title: "Job-description keywords",
+        body: "Compares your resume with a pasted job post so missing terms become a focused review list.",
+      },
+      {
+        title: "Achievements and action verbs",
+        body: "Finds vague bullets and missing evidence so your experience is easier for a recruiter to understand.",
+      },
+      {
+        title: "Completeness",
+        body: "Checks whether contact details, experience, skills, education, and enough supporting detail are present.",
+      },
+    ],
+    whyTitle: "Why no sign-up matters for resume feedback",
+    whyItems: [
+      {
+        title: "A resume is a sensitive document",
+        body: "It can include contact details, work history, education, and private career plans. A first pass should minimize data friction.",
+      },
+      {
+        title: "Quick edits should stay quick",
+        body: "You can paste the resume, review the score, and decide what to change without account setup or email capture.",
+      },
+      {
+        title: "Privacy claims should be specific",
+        body: "ApplyReadyCV explains that the current checker is free, has no resume database, and cannot guarantee hiring outcomes.",
+      },
+    ],
+    steps: [
+      {
+        title: "Paste or upload",
+        body: "Use resume text directly or a supported TXT, PDF, or DOCX file. If extraction looks incomplete, paste the text manually.",
+      },
+      {
+        title: "Add the job post",
+        body: "A target posting makes keyword and role-fit feedback more useful than a generic review.",
+      },
+      {
+        title: "Use the top fixes",
+        body: "Start with unreadable formatting, missing sections, unsupported keywords, and vague achievements.",
+      },
+    ],
+    useCasesTitle: "Who should use this no-sign-up page",
+    useCases: [
+      {
+        title: "Private first-pass review",
+        body: "Check a resume before sending it to an employer, job board, coach, or friend.",
+      },
+      {
+        title: "Fast job-post tailoring",
+        body: "Paste a job description and review only the keywords that truthfully match your background.",
+      },
+      {
+        title: "Application deadline edits",
+        body: "Get a short edit list when you need practical feedback without creating another account.",
+      },
+    ],
+    examplesTitle: "No-sign-up resume review examples",
+    examples: [
+      {
+        title: "Privacy-aware paste",
+        body: "You can remove street address details before checking if the review does not need them.",
+      },
+      {
+        title: "Keyword review",
+        body: "If a job post mentions Excel reporting, add Excel only where your resume can show real work, training, or projects.",
+      },
+      {
+        title: "Formatting review",
+        body: "If extracted text is missing, use a cleaner text-based resume version for ATS-heavy online applications.",
+      },
+    ],
+    afterAnalysis: [
+      "The report shows a score, category breakdown, top fixes, matched keywords, missing keywords, strengths, and warnings.",
+      "Use the report as self-review guidance. Keep the final wording truthful and aligned with the real job post.",
+    ],
+    disclaimer:
+      "ApplyReadyCV is currently free to use. Features, scoring rules, and guidance may improve over time, and the checker cannot guarantee interviews, job offers, recruiter decisions, or ATS approval.",
+    relatedLinks: [
+      {
+        label: "Free Resume Checker",
+        href: "/resume-checker",
+        description: "Use the broader resume checker page for general review.",
+      },
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description: "Compare your resume with a specific job description.",
+      },
+      {
+        label: "Free Resume Checker No Email Guide",
+        href: "/guides/free-resume-checker-no-email-no-sign-up",
+        description: "Learn what to check before trusting any no-sign-up tool.",
+      },
+      {
+        label: "Privacy",
+        href: "/privacy",
+        description: "Review privacy, local processing, and analytics notes.",
+      },
+    ],
+    faq: [
+      {
+        question: "Is this resume checker free with no sign-up?",
+        answer:
+          "Yes. The current checker does not require an account, email field, payment, ads, or affiliate offer to show feedback.",
+      },
+      {
+        question: "Does ApplyReadyCV store my resume in a database?",
+        answer:
+          "No. ApplyReadyCV does not provide a resume database or server-side resume storage.",
+      },
+      {
+        question: "Can the free resume checker guarantee interviews?",
+        answer:
+          "No. It can help find common readability, keyword, and completeness gaps, but it cannot guarantee employer outcomes.",
+      },
+    ],
+  },
+  freeCvChecker: {
+    key: "freeCvChecker",
+    path: "/free-cv-checker",
+    title: "Free CV Checker With No Sign-Up",
+    metadataTitle: "Free CV Checker No Sign-Up | ApplyReadyCV",
+    metaDescription:
+      "Use a free CV checker with no sign-up to review structure, keywords, achievements, and application fit without creating an account.",
+    seoKeywords: [
+      "free CV checker no sign up",
+      "free CV checker",
+      "CV checker no sign up",
+      "CV checker no account",
+      "private CV checker",
+      "CV checker no email",
+    ],
+    eyebrow: "Free CV checker no sign-up",
+    intro:
+      "Check a CV privately before applying. ApplyReadyCV reviews structure, keyword match, achievements, and application fit without asking for an account or email.",
+    analysisMode: "general",
+    primaryCta: "Check my CV without sign-up",
+    secondaryCta: {
+      label: "Use the full CV checker",
+      href: "/cv-checker",
+      description: "Review the broader CV checker page and related use cases.",
+    },
+    trustBullets: [
+      "No sign-up required",
+      "No server-side resume or CV storage",
+      "No interview or job-offer guarantees",
+    ],
+    reviewTitle: "What you can check without creating an account",
+    reviewItems: [
+      {
+        title: "CV structure",
+        body: "Checks contact details, summary direction, work history, education, skills, projects, and certifications.",
+      },
+      {
+        title: "Role keywords",
+        body: "Compares a pasted job post with your CV so you can add only accurate, relevant terms.",
+      },
+      {
+        title: "Remote, freelance, and local fit",
+        body: "Use modes when the application needs async proof, client-ready projects, or practical local hiring details.",
+      },
+      {
+        title: "Readable evidence",
+        body: "Flags vague bullets, missing achievements, and unsupported soft skills that need clearer proof.",
+      },
+    ],
+    whyTitle: "Why a no-sign-up CV check helps",
+    whyItems: [
+      {
+        title: "CV review should be low-friction",
+        body: "You can get a private first pass before deciding whether to share the CV with anyone else.",
+      },
+      {
+        title: "Different CV use cases need different proof",
+        body: "Remote, freelance, local, and fresh graduate applications often need different examples and keywords.",
+      },
+      {
+        title: "Honest limits build trust",
+        body: "The checker gives editing guidance only. It does not claim to predict recruiter decisions or ATS approval.",
+      },
+    ],
+    steps: [
+      {
+        title: "Paste your CV",
+        body: "Paste text directly or use a supported local file. Remove any private details you do not need for review.",
+      },
+      {
+        title: "Choose a mode",
+        body: "Use General, Remote, Freelance, or Local mode depending on the role you are applying for.",
+      },
+      {
+        title: "Review and edit",
+        body: "Start with missing sections, unsupported keywords, unclear bullets, and formatting warnings.",
+      },
+    ],
+    useCasesTitle: "Best use cases for a free CV check",
+    useCases: [
+      {
+        title: "Remote job applications",
+        body: "Review async communication, documentation, tools, and ownership signals.",
+      },
+      {
+        title: "Freelance or gig profiles",
+        body: "Check service focus, selected projects, portfolio proof, and client outcomes.",
+      },
+      {
+        title: "Local or Philippine applications",
+        body: "Review contact clarity, availability, education, BPO/admin/support keywords, and fresh graduate proof.",
+      },
+    ],
+    examplesTitle: "No-sign-up CV review examples",
+    examples: [
+      {
+        title: "CV vs resume wording",
+        body: "Use either term. ApplyReadyCV focuses on readable structure, truthful keywords, achievements, and application fit.",
+      },
+      {
+        title: "Fresh graduate proof",
+        body: "School projects, internships, certifications, volunteer work, and part-time jobs can support entry-level keywords.",
+      },
+      {
+        title: "Freelance proof",
+        body: "Selected projects, deliverables, tools, turnaround time, and portfolio links help clients understand fit.",
+      },
+    ],
+    afterAnalysis: [
+      "The report shows scores, top fixes, strengths, warnings, matched keywords, and missing terms.",
+      "Use the output to improve clarity and evidence while keeping every claim accurate.",
+    ],
+    disclaimer:
+      "ApplyReadyCV provides informational CV feedback only and cannot guarantee interviews, job offers, recruiter decisions, or ATS approval.",
+    relatedLinks: [
+      {
+        label: "Free CV Checker",
+        href: "/cv-checker",
+        description: "Use the broader CV checker page.",
+      },
+      {
+        label: "Remote CV Checker",
+        href: "/remote-cv-checker",
+        description: "Review remote application signals.",
+      },
+      {
+        label: "Freelance CV Checker",
+        href: "/freelance-cv-checker",
+        description: "Review service focus and client-ready proof.",
+      },
+      {
+        label: "CV Checker Philippines",
+        href: "/cv-checker-philippines",
+        description: "Review local CV details for Philippine applications.",
+      },
+    ],
+    faq: [
+      {
+        question: "Can I check a CV without signing up?",
+        answer:
+          "Yes. The current checker does not require account creation or email capture.",
+      },
+      {
+        question: "Does ApplyReadyCV save my CV?",
+        answer:
+          "No. ApplyReadyCV does not provide server-side CV storage or a resume database.",
+      },
+      {
+        question: "Can I use this for remote or freelance applications?",
+        answer:
+          "Yes. Choose the remote or freelance mode when those application types need more specific proof.",
       },
     ],
   },
@@ -646,6 +955,7 @@ export const seoLandingPages = {
   resumeCheckerNoSignUp: {
     key: "resumeCheckerNoSignUp",
     path: "/resume-checker-no-sign-up",
+    canonicalPath: "/free-resume-checker",
     title: "Resume Checker With No Sign-Up",
     metadataTitle: "Resume Checker With No Sign-Up | ApplyReadyCV",
     metaDescription:
@@ -919,7 +1229,7 @@ export const seoLandingPages = {
       },
       {
         label: "Free Resume Checker No Sign-Up",
-        href: "/resume-checker-no-sign-up",
+        href: "/free-resume-checker",
         description: "Use the broader no-account resume checker page.",
       },
     ],
@@ -1214,13 +1524,13 @@ export const seoLandingPages = {
         description: "Use the CV-focused Philippines landing page.",
       },
       {
-        label: "Resume Keywords for BPO Jobs",
-        href: "/guides/resume-keywords-for-bpo-jobs",
-        description: "Find BPO keywords and use them with truthful evidence.",
+        label: "BPO Resume Keywords Philippines",
+        href: "/guides/bpo-resume-keywords-philippines",
+        description: "Find BPO keywords for Philippine voice, non-voice, and support roles.",
       },
       {
-        label: "Fresh Graduate CV Checker Guide",
-        href: "/guides/fresh-graduate-cv-checker-guide",
+        label: "Fresh Graduate CV Philippines",
+        href: "/guides/fresh-graduate-cv-philippines",
         description: "Review evidence options for fresh graduates and entry-level applicants.",
       },
     ],
@@ -1242,9 +1552,12 @@ export const seoLandingPages = {
       },
     ],
   },
-} satisfies Record<string, SeoLandingPage>;
+};
 
 export const seoLandingPageList = Object.values(seoLandingPages);
+export const canonicalSeoLandingPageList = seoLandingPageList.filter(
+  (page) => !page.canonicalPath,
+);
 
 export function seoLandingPageSchemas(page: SeoLandingPage) {
   return [

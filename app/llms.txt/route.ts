@@ -1,5 +1,5 @@
 import { guidePages } from "@/lib/guides";
-import { seoLandingPageList } from "@/lib/seo-landing-pages";
+import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
 import {
   SITE_LAST_UPDATED,
   SITE_NAME,
@@ -13,7 +13,7 @@ export const dynamic = "force-static";
 export function GET() {
   const keyPages = [
     ["/", "Free resume and CV checker"],
-    ...seoLandingPageList.map((page) => [page.path, page.title]),
+    ...canonicalSeoLandingPageList.map((page) => [page.path, page.title]),
     [contentPages.ats.path, contentPages.ats.title],
     [contentPages.keywords.path, contentPages.keywords.title],
     [contentPages.remote.path, contentPages.remote.title],

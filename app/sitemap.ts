@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { guidePages } from "@/lib/guides";
-import { seoLandingPageList } from "@/lib/seo-landing-pages";
+import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
 import { SITE_LAST_UPDATED, absoluteUrl, sitemapRoutes } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const guidesByPath = new Map(guidePages.map((guide) => [guide.path, guide]));
   const routes = [
     ...sitemapRoutes,
-    ...seoLandingPageList.map((page) => page.path),
+    ...canonicalSeoLandingPageList.map((page) => page.path),
     ...guidePages.map((guide) => guide.path),
     "/llms.txt",
     "/pricing.md",

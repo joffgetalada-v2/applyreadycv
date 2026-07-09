@@ -2,6 +2,10 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { EDITORIAL_AUTHOR } from "../lib/editorial";
 import { guidePages } from "../lib/guides";
+import {
+  canonicalSeoLandingPageList,
+  seoLandingPages,
+} from "../lib/seo-landing-pages";
 import { contentPages, homepageSeo } from "../lib/site";
 
 test("homepage, ATS landing page, and ATS guide target distinct intents", () => {
@@ -51,4 +55,35 @@ test("ATS pages reference current product screenshots with fictional data", () =
     "/screenshots/sample-general-report.png",
   );
   assert.match(walkthrough?.image?.caption ?? "", /fictional/i);
+});
+
+test("requested SEO landing pages and PH guide cluster are represented", () => {
+  const canonicalLandingPaths = new Set(
+    canonicalSeoLandingPageList.map((page) => page.path),
+  );
+  const guideSlugs = new Set(guidePages.map((guide) => guide.slug));
+
+  [
+    "/resume-checker",
+    "/cv-checker",
+    "/free-resume-checker",
+    "/free-cv-checker",
+    "/resume-score-checker",
+  ].forEach((path) => assert.equal(canonicalLandingPaths.has(path), true));
+
+  assert.equal(
+    seoLandingPages.resumeCheckerNoSignUp.canonicalPath,
+    "/free-resume-checker",
+  );
+  assert.equal(canonicalLandingPaths.has("/resume-checker-no-sign-up"), false);
+
+  [
+    "bpo-resume-keywords-philippines",
+    "virtual-assistant-resume-keywords",
+    "customer-service-resume-keywords-philippines",
+    "fresh-graduate-cv-philippines",
+    "call-center-resume-sample-philippines",
+    "remote-resume-keywords",
+    "freelance-cv-checklist",
+  ].forEach((slug) => assert.equal(guideSlugs.has(slug), true));
 });

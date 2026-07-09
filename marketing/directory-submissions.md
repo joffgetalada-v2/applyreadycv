@@ -34,7 +34,7 @@ Use directories as an editorial discovery layer, not a backlink scheme. Submit o
 
 Week 1:
 - Free tool directories with `/resume-checker`
-- Career resource pages with `/resume-checker-no-sign-up`
+- Career resource pages with `/free-resume-checker`
 - Startup directories that accept free tools
 
 Week 2:

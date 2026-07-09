@@ -4,7 +4,7 @@ import type { AnalysisMode } from "@/lib/analyzer/types";
 export const SITE_NAME = "ApplyReadyCV";
 export const SITE_HOST = "applyreadycv.com";
 export const SITE_URL = `https://${SITE_HOST}`;
-export const SITE_LAST_UPDATED = "2026-07-07";
+export const SITE_LAST_UPDATED = "2026-07-09";
 export const SITE_TAGLINE =
   "Free, privacy-first resume and CV feedback before you apply.";
 export const SITE_CONTACT_EMAIL = "hello@applyreadycv.com";
@@ -40,9 +40,16 @@ export const baseSeoKeywords = [
   "resume checker Philippines",
   "private resume feedback",
   "resume checker no sign up",
+  "free resume checker no sign up",
+  "free CV checker no sign up",
   "ATS resume checker no sign up",
   "CV checker Philippines",
   "resume checker Philippines",
+  "BPO resume keywords Philippines",
+  "virtual assistant resume keywords",
+  "customer service resume keywords Philippines",
+  "fresh graduate CV Philippines",
+  "call center resume sample Philippines",
   "resume keywords for BPO jobs",
   "resume keywords for virtual assistant jobs",
   "resume keywords for customer service jobs",
@@ -62,6 +69,13 @@ export type FaqItem = {
 export type ContentCard = {
   title: string;
   body: string;
+};
+
+export type ContentTable = {
+  title: string;
+  description?: string;
+  columns: string[];
+  rows: string[][];
 };
 
 export type ContentScreenshot = {
@@ -93,6 +107,7 @@ export type ContentPage = {
   useCases?: ContentCard[];
   examplesTitle?: string;
   examples?: ContentCard[];
+  tables?: ContentTable[];
   afterAnalysis?: string[];
   privacyNote?: string;
   faq: FaqItem[];
@@ -125,13 +140,14 @@ export const footerNav: NavItem[] = [
   { href: "/", label: "Home" },
   { href: "/resume-checker", label: "Free Resume Checker" },
   { href: "/cv-checker", label: "Free CV Checker" },
+  { href: "/free-resume-checker", label: "Free Resume Checker No Sign-Up" },
+  { href: "/free-cv-checker", label: "Free CV Checker No Sign-Up" },
   { href: "/resume-score-checker", label: "Resume Score Checker" },
   { href: "/ats-score-checker", label: "ATS Score Checker" },
   { href: "/remote-cv-checker", label: "Remote CV Checker" },
   { href: "/freelance-cv-checker", label: "Freelance CV Checker" },
   { href: "/local-job-cv-checker", label: "Local Job CV Checker" },
   { href: "/ats-resume-checker", label: "ATS Resume Checker" },
-  { href: "/resume-checker-no-sign-up", label: "No Sign-Up Resume Checker" },
   { href: "/ats-resume-checker-no-sign-up", label: "No Sign-Up ATS Checker" },
   { href: "/cv-checker-philippines", label: "CV Checker Philippines" },
   { href: "/resume-checker-philippines", label: "Resume Checker Philippines" },
@@ -587,7 +603,7 @@ export const contentPages = {
       width: 720,
       height: 1238,
     },
-    checklistTitle: "ATS readability basics",
+    checklistTitle: "What our free ATS resume checker reviews",
     checklist: [
       {
         title: "Use clear section labels",
@@ -598,6 +614,10 @@ export const contentPages = {
         body: "Avoid layouts that depend on images, text boxes, unusual columns, or complex graphics when you need reliable parsing.",
       },
       {
+        title: "Use supported file types",
+        body: "TXT, PDF, and DOCX files can be parsed locally in the browser. If extraction looks weak, paste the resume text directly.",
+      },
+      {
         title: "Mirror truthful role language",
         body: "Use wording from the job description when it accurately reflects your experience, tools, or responsibilities.",
       },
@@ -606,7 +626,7 @@ export const contentPages = {
         body: "A resume still needs to persuade a person. Keep bullets concise, specific, and outcome-focused.",
       },
     ],
-    mistakesTitle: "Common ATS readability mistakes",
+    mistakesTitle: "Common ATS parsing mistakes",
     mistakes: [
       {
         title: "Treating any score as final proof",
@@ -620,20 +640,24 @@ export const contentPages = {
         title: "Weak extraction text",
         body: "If copied text appears scrambled or missing, a system may also struggle with the file. Paste text review can reveal formatting problems.",
       },
+      {
+        title: "Hiding important details in design elements",
+        body: "Icons, sidebars, headers, footers, images, and text boxes can look polished but may hide names, dates, skills, or job titles from parsers.",
+      },
     ],
-    evaluationTitle: "How ApplyReadyCV checks ATS readability",
+    evaluationTitle: "ATS score categories explained",
     evaluation: [
       {
-        title: "Basic structure",
-        body: "The checker looks for contact details, work experience, education, skills, and enough resume text to review.",
+        title: "ATS readability",
+        body: "Reviews extractable text, contact details, standard headings, action language, and basic formatting signals.",
       },
       {
-        title: "Achievement signals",
-        body: "It checks for action verbs and measurable achievements that help applications read like evidence rather than task lists.",
+        title: "Job keyword match",
+        body: "Compares meaningful job-description terms against the resume so missing terms become review prompts, not stuffing instructions.",
       },
       {
-        title: "Formatting warnings",
-        body: "It flags possible extraction issues such as unusual characters, very long lines, or very short extracted text.",
+        title: "Clarity, fit, and completeness",
+        body: "Checks action verbs, measurable achievements, role-fit signals, contact details, experience, skills, education, and enough detail to review.",
       },
     ],
     useCasesTitle: "ATS checker use cases",
@@ -651,19 +675,63 @@ export const contentPages = {
         body: "Compare the resume with the target job post before adding terms that need supporting evidence.",
       },
     ],
-    examplesTitle: "ATS score and formatting examples",
+    examplesTitle: "Bad vs good ATS resume examples",
     examples: [
       {
-        title: "Supported file types",
-        body: "TXT, PDF, and DOCX files can be parsed locally in the browser. Older DOC files and Google Docs should be exported first.",
+        title: "Bad formatting pattern",
+        body: "A resume with the name in an image, skills in icons, and dates in a sidebar may look clean but can produce incomplete extracted text.",
       },
       {
-        title: "What the score means",
-        body: "The score summarizes common readability, keyword, clarity, fit, and completeness signals. It is not an ATS pass certificate.",
+        title: "Better ATS pattern",
+        body: "Use text-based contact details, standard headings, concise bullets, and a focused skills section that matches real experience.",
       },
       {
-        title: "Keyword matching explanation",
+        title: "What missing keywords mean",
         body: "A missing keyword is a review prompt. Add it only where it accurately describes your skills, tools, projects, education, or experience.",
+      },
+    ],
+    tables: [
+      {
+        title: "ATS formatting checklist",
+        description:
+          "Use this quick check before uploading a resume into an online application portal.",
+        columns: ["Check", "Better approach", "Why it matters"],
+        rows: [
+          [
+            "Contact details",
+            "Use selectable text for name, email, phone, and links.",
+            "Parsers and recruiters need the same core details.",
+          ],
+          [
+            "Section headings",
+            "Use Experience, Skills, Education, Projects, and Certifications.",
+            "Standard labels make the resume easier to scan.",
+          ],
+          [
+            "Layout",
+            "Prefer clean single-column text for ATS-heavy submissions.",
+            "Complex columns and text boxes can scramble reading order.",
+          ],
+          [
+            "Keywords",
+            "Place truthful terms in summary, skills, and experience bullets.",
+            "Keywords work best when backed by evidence.",
+          ],
+        ],
+      },
+      {
+        title: "Bad vs good ATS example",
+        columns: ["Weak resume text", "Improved resume text"],
+        rows: [
+          [
+            "Used CRM and helped customers.",
+            "Resolved 30+ daily customer inquiries in Zendesk, documented account notes, and escalated billing issues to the support lead.",
+          ],
+          [
+            "Responsible for reports.",
+            "Prepared weekly Excel reports for inventory updates and shared action items with the branch supervisor.",
+          ],
+        ],
       },
     ],
     afterAnalysis: [
@@ -687,6 +755,11 @@ export const contentPages = {
         question: "Should I remove all design?",
         answer:
           "Not necessarily. Focus on readable text, clear hierarchy, and formats that do not hide important information.",
+      },
+      {
+        question: "Do I need to sign up to use the ATS checker?",
+        answer:
+          "No. The current checker does not require an account or email field, and resume text is reviewed in the browser session.",
       },
     ],
   },
@@ -779,19 +852,82 @@ export const contentPages = {
         body: "Look for tools, certifications, methods, systems, and responsibilities from the job post that your resume can truthfully support.",
       },
     ],
-    examplesTitle: "Keyword placement examples",
+    examplesTitle: "Example job description and keyword placement",
     examples: [
       {
-        title: "Hard skills vs soft skills",
-        body: "Hard skills are tools or methods such as Excel, bookkeeping, CRM, Figma, or JavaScript. Soft skills need proof, such as written updates or client training.",
+        title: "Example job description",
+        body: "Customer support role requiring chat support, Zendesk, escalation handling, account updates, QA targets, and clear written communication.",
+      },
+      {
+        title: "Example extracted keywords",
+        body: "chat support, Zendesk, escalation, account updates, QA, written communication, customer inquiries, documentation.",
       },
       {
         title: "Weak vs improved bullet",
         body: "Weak: Helped customers. Improved: Resolved 30+ daily chat and email inquiries using Zendesk and escalated billing issues to the support lead.",
       },
       {
-        title: "Avoid keyword stuffing",
-        body: "Do not repeat a keyword in every section. Place it where it helps explain real work, training, projects, or certifications.",
+        title: "Where to place keywords",
+        body: "Use the summary for role direction, skills for tools, experience for proof, and projects or training for entry-level evidence.",
+      },
+    ],
+    tables: [
+      {
+        title: "Hard skills vs soft skills",
+        description:
+          "Prioritize hard skills and tools, then prove soft skills with concrete work examples.",
+        columns: ["Keyword type", "Examples", "How to use it"],
+        rows: [
+          [
+            "Hard skills",
+            "Excel, Zendesk, Salesforce, Figma, JavaScript, bookkeeping",
+            "Place in skills and prove in bullets, projects, or certifications.",
+          ],
+          [
+            "Soft skills",
+            "communication, leadership, ownership, collaboration",
+            "Connect to written updates, training, client work, or team outcomes.",
+          ],
+          [
+            "Credentials",
+            "certifications, licenses, degrees, training programs",
+            "Use exact names only when completed or clearly in progress.",
+          ],
+        ],
+      },
+      {
+        title: "Industry keyword examples",
+        columns: ["Role area", "Keyword examples"],
+        rows: [
+          [
+            "BPO",
+            "voice support, chat support, email support, CRM, ticketing, escalation, QA score",
+          ],
+          [
+            "Customer service",
+            "customer inquiries, refunds, order tracking, Zendesk, CSAT, documentation",
+          ],
+          [
+            "Virtual assistant",
+            "inbox management, calendar coordination, lead research, CRM updates, reporting",
+          ],
+          [
+            "Software developer",
+            "JavaScript, React, API integration, GitHub, testing, debugging, deployment",
+          ],
+          [
+            "Admin assistant",
+            "data entry, scheduling, records management, Excel reports, document control",
+          ],
+          [
+            "Nurse",
+            "patient care, charting, medication administration, vital signs, care coordination",
+          ],
+          [
+            "Accountant",
+            "bookkeeping, reconciliations, accounts payable, accounts receivable, QuickBooks",
+          ],
+        ],
       },
     ],
     afterAnalysis: [
@@ -815,6 +951,11 @@ export const contentPages = {
         question: "Can keyword matching replace tailoring?",
         answer:
           "No. It helps you notice gaps, but thoughtful tailoring still requires judgment about the role and your real background.",
+      },
+      {
+        question: "Do I need an account to check resume keywords?",
+        answer:
+          "No. The current checker does not require sign-up. Resume and job description text are reviewed in the browser session.",
       },
     ],
   },

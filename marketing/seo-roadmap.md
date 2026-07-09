@@ -10,7 +10,7 @@ ApplyReadyCV already had a solid technical base: App Router metadata, generated 
 
 | Priority | Area | Fix | Status |
 |---|---|---|---|
-| High | Landing pages | Added `/resume-checker`, `/cv-checker`, `/resume-score-checker`, `/ats-score-checker`, `/resume-checker-no-sign-up`, `/ats-resume-checker-no-sign-up`, `/cv-checker-philippines`, `/resume-checker-philippines` | Done |
+| High | Landing pages | Added `/resume-checker`, `/cv-checker`, `/free-resume-checker`, `/free-cv-checker`, `/resume-score-checker`, `/ats-score-checker`, `/ats-resume-checker-no-sign-up`, `/cv-checker-philippines`, `/resume-checker-philippines` | Done |
 | High | Trust | Removed public unfinished-product, development/testing, and hosting-plan wording from app pages | Done |
 | High | Guides hub | Rebuilt `/guides` into checker links, categories, and all-guides index | Done |
 | High | Guide content | Added missing narrow guides for BPO, VA, customer service, remote CV templates, freelance examples, fresh graduates, tailoring, ATS-friendly checks, and no-email/no-sign-up review | Done |

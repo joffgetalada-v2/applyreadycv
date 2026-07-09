@@ -18,7 +18,7 @@ Last updated: 2026-07-07
    - `/cv-checker`
    - `/resume-score-checker`
    - `/ats-score-checker`
-   - `/resume-checker-no-sign-up`
+   - `/free-resume-checker`
    - `/ats-resume-checker-no-sign-up`
    - `/cv-checker-philippines`
    - `/resume-checker-philippines`
@@ -81,7 +81,7 @@ Not allowed:
 - `/cv-checker`
 - `/resume-score-checker`
 - `/ats-score-checker`
-- `/resume-checker-no-sign-up`
+- `/free-resume-checker`
 - `/ats-resume-checker-no-sign-up`
 - `/cv-checker-philippines`
 - `/resume-checker-philippines`

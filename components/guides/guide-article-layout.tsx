@@ -173,6 +173,13 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
                   ))}
                 </ul>
               )}
+              {section.tables && (
+                <div className="mt-6 space-y-6">
+                  {section.tables.map((table) => (
+                    <GuideTable key={table.title} table={table} />
+                  ))}
+                </div>
+              )}
             </section>
           ))}
 
@@ -288,5 +295,49 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
         </aside>
       </section>
     </main>
+  );
+}
+
+function GuideTable({
+  table,
+}: {
+  table: NonNullable<GuidePage["sections"][number]["tables"]>[number];
+}) {
+  return (
+    <div>
+      <h3 className="text-xl font-semibold text-slate-950">{table.title}</h3>
+      {table.description && (
+        <p className="mt-2 text-sm leading-6 text-slate-600">
+          {table.description}
+        </p>
+      )}
+      <div className="mt-4 overflow-x-auto rounded-lg border border-slate-200 bg-white">
+        <table className="min-w-full divide-y divide-slate-200 text-left text-sm">
+          <thead className="bg-slate-50 text-slate-950">
+            <tr>
+              {table.columns.map((column) => (
+                <th key={column} scope="col" className="px-4 py-3 font-semibold">
+                  {column}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-slate-200 text-slate-600">
+            {table.rows.map((row, rowIndex) => (
+              <tr key={`${table.title}-${rowIndex}`}>
+                {row.map((cell, cellIndex) => (
+                  <td
+                    key={`${cell}-${cellIndex}`}
+                    className="px-4 py-3 align-top leading-6"
+                  >
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
   );
 }

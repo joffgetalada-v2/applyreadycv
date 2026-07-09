@@ -16,7 +16,7 @@ Last updated: 2026-07-07
 ## 2. Resume Keywords for Virtual Assistant Jobs
 
 - Target keyword: resume keywords for virtual assistant jobs
-- URL: `/guides/resume-keywords-for-virtual-assistant-jobs`
+- URL: `/guides/virtual-assistant-resume-keywords`
 - Intent: VA applicant wants truthful keywords for freelance or remote profiles.
 - Outline: core VA keyword groups, proof examples, freelance placement, checker review.
 - FAQ ideas: Best VA keywords? Should I include tools? Can I use this for marketplaces?
@@ -60,7 +60,7 @@ Last updated: 2026-07-07
 ## 6. Fresh Graduate CV Checker Guide
 
 - Target keyword: fresh graduate CV checker
-- URL: `/guides/fresh-graduate-cv-checker-guide`
+- URL: `/guides/fresh-graduate-cv-philippines`
 - Intent: Entry-level or Philippine applicant wants to check limited-experience CV.
 - Outline: what to include, entry-level bullet examples, fresh graduate keywords, final checker review.
 - FAQ ideas: What should a fresh graduate put on a CV? Should fresh graduates use a summary? Can a checker guarantee a first job?
@@ -99,4 +99,4 @@ Last updated: 2026-07-07
 - FAQ ideas: Do I need email? Is the resume saved? Is it as useful as a paid review?
 - Examples to include: no account, no email capture, no resume database, no saved workspace.
 - CTA: Check resume without sign-up.
-- Related pages: `/resume-checker-no-sign-up`, `/ats-resume-checker-no-sign-up`, `/privacy`.
+- Related pages: `/free-resume-checker`, `/ats-resume-checker-no-sign-up`, `/privacy`.

@@ -10,6 +10,7 @@ import {
   LockKeyhole,
   ShieldAlert,
   Sparkles,
+  Table2,
 } from "lucide-react";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
 import { checkerHrefForMode, contentPages } from "@/lib/site";
@@ -86,9 +87,9 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
   ],
   [contentPages.local.path]: [
     {
-      label: "Fresh Graduate CV Checker Guide",
-      href: "/guides/fresh-graduate-cv-checker-guide",
-      description: "Show projects, internships, training, and entry-level proof.",
+      label: "Fresh Graduate CV Philippines",
+      href: "/guides/fresh-graduate-cv-philippines",
+      description: "Show projects, internships, training, and entry-level proof for Philippine applications.",
     },
     {
       label: "No-Experience CV Guide",
@@ -111,9 +112,9 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
       description: "Avoid unclear contact details and weak work-history signals.",
     },
     {
-      label: "Resume Keywords for BPO Jobs",
-      href: "/guides/resume-keywords-for-bpo-jobs",
-      description: "Use BPO, support, CRM, and QA keywords with evidence.",
+      label: "BPO Resume Keywords Philippines",
+      href: "/guides/bpo-resume-keywords-philippines",
+      description: "Use BPO, support, CRM, and QA keywords with Philippine job-post examples.",
     },
     {
       label: "ATS Resume Formatting Tips",
@@ -170,13 +171,13 @@ const relatedResourcesByPath: Record<string, RelatedResource[]> = {
   ],
   [contentPages.keywords.path]: [
     {
-      label: "Resume Keywords for Customer Service Jobs",
-      href: "/guides/resume-keywords-for-customer-service-jobs",
-      description: "Use service, support, CRM, and escalation terms naturally.",
+      label: "Customer Service Resume Keywords Philippines",
+      href: "/guides/customer-service-resume-keywords-philippines",
+      description: "Use service, support, CRM, and escalation terms naturally for PH roles.",
     },
     {
       label: "Resume Keywords for Virtual Assistant Jobs",
-      href: "/guides/resume-keywords-for-virtual-assistant-jobs",
+      href: "/guides/virtual-assistant-resume-keywords",
       description: "Find VA keywords for inbox, calendar, CRM, and reporting work.",
     },
     {
@@ -394,6 +395,12 @@ export function ContentPageLayout({ page }: { page: ContentPage }) {
                 cards={page.examples}
               />
             )}
+            {page.tables && (
+              <ContentTableSection
+                icon={Table2}
+                tables={page.tables}
+              />
+            )}
             {page.afterAnalysis && (
               <section className="rounded-lg border border-indigo-100 bg-indigo-50/50 p-6">
                 <h2 className="text-2xl font-semibold text-slate-950">
@@ -525,6 +532,62 @@ export function ContentPageLayout({ page }: { page: ContentPage }) {
         </section>
       </section>
     </main>
+  );
+}
+
+function ContentTableSection({
+  icon: Icon,
+  tables,
+}: {
+  icon: LucideIcon;
+  tables: NonNullable<ContentPage["tables"]>;
+}) {
+  return (
+    <section className="space-y-6">
+      {tables.map((table) => (
+        <div key={table.title}>
+          <div className="mb-5 flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-700">
+              <Icon className="h-5 w-5" aria-hidden="true" />
+            </div>
+            <div>
+              <h2 className="text-2xl font-semibold text-slate-950">
+                {table.title}
+              </h2>
+              {table.description && (
+                <p className="mt-1 text-sm leading-6 text-slate-600">
+                  {table.description}
+                </p>
+              )}
+            </div>
+          </div>
+          <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white">
+            <table className="min-w-full divide-y divide-slate-200 text-left text-sm">
+              <thead className="bg-slate-50 text-slate-950">
+                <tr>
+                  {table.columns.map((column) => (
+                    <th key={column} scope="col" className="px-4 py-3 font-semibold">
+                      {column}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-200 text-slate-600">
+                {table.rows.map((row, rowIndex) => (
+                  <tr key={`${table.title}-${rowIndex}`}>
+                    {row.map((cell, cellIndex) => (
+                      <td key={`${cell}-${cellIndex}`} className="px-4 py-3 align-top leading-6">
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ))}
+    </section>
   );
 }
 

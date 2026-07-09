@@ -11,7 +11,15 @@ export type GuideSection = {
   title: string;
   body: string[];
   bullets?: string[];
+  tables?: GuideTable[];
   image?: GuideImage;
+};
+
+export type GuideTable = {
+  title: string;
+  description?: string;
+  columns: string[];
+  rows: string[][];
 };
 
 export type GuideImage = {
@@ -81,9 +89,13 @@ export const guidesIndex = {
     "remote job CV guide",
     "job application guide",
     "resume keywords for BPO jobs",
+    "BPO resume keywords Philippines",
     "virtual assistant resume keywords",
     "customer service resume keywords",
+    "customer service resume keywords Philippines",
     "fresh graduate CV checker",
+    "fresh graduate CV Philippines",
+    "call center resume sample Philippines",
     "free resume checker no email",
   ],
 };
@@ -1066,6 +1078,34 @@ export const guidePages: GuidePage[] = [
           "Experience: bullets that connect tools to outcomes.",
           "Projects: remote collaboration proof from freelance, school, or volunteer work.",
         ],
+        tables: [
+          {
+            title: "Remote keyword placement examples",
+            columns: ["Section", "Keyword examples", "Proof to add"],
+            rows: [
+              [
+                "Summary",
+                "remote support, async communication, documentation",
+                "One sentence naming the role and strongest supported remote habit.",
+              ],
+              [
+                "Skills",
+                "Slack, Jira, Notion, GitHub, Google Workspace",
+                "Only tools you can explain with real work or projects.",
+              ],
+              [
+                "Experience",
+                "handoffs, ticket updates, distributed team, ownership",
+                "A bullet showing workflow, tool, audience, and result.",
+              ],
+              [
+                "Projects",
+                "remote collaboration, client updates, timezone coordination",
+                "School, freelance, volunteer, or portfolio proof when relevant.",
+              ],
+            ],
+          },
+        ],
       },
       {
         title: "Check for keyword stuffing before you send",
@@ -1272,6 +1312,26 @@ export const guidePages: GuidePage[] = [
           "Who is it for?",
           "What problem does it solve?",
           "What tools or methods support the work?",
+        ],
+        tables: [
+          {
+            title: "Freelance CV positioning examples",
+            columns: ["Weak positioning", "Stronger positioning"],
+            rows: [
+              [
+                "General freelancer who can do many tasks.",
+                "Virtual assistant for inbox cleanup, calendar coordination, lead research, and weekly client reporting.",
+              ],
+              [
+                "Creative designer available for work.",
+                "Landing page designer focused on SaaS launch pages, Figma mockups, and conversion-focused section copy.",
+              ],
+              [
+                "Admin support.",
+                "Admin support for scheduling, data cleanup, CRM updates, and weekly operations reports.",
+              ],
+            ],
+          },
         ],
       },
       {
@@ -2105,10 +2165,156 @@ export const guidePages: GuidePage[] = [
     ],
   },
   {
-    slug: "resume-keywords-for-virtual-assistant-jobs",
-    path: "/guides/resume-keywords-for-virtual-assistant-jobs",
-    title: "Resume Keywords for Virtual Assistant Jobs",
-    metadataTitle: "Resume Keywords for Virtual Assistant Jobs | ApplyReadyCV",
+    slug: "bpo-resume-keywords-philippines",
+    path: "/guides/bpo-resume-keywords-philippines",
+    title: "BPO Resume Keywords Philippines: Voice and Non-Voice Examples",
+    metadataTitle: "BPO Resume Keywords Philippines | ApplyReadyCV",
+    metaDescription:
+      "Use BPO resume keywords for Philippine voice, non-voice, chat, email, CRM, escalation, QA, and fresh graduate applications with truthful examples.",
+    seoKeywords: [
+      "BPO resume keywords Philippines",
+      "BPO resume keywords",
+      "call center resume keywords Philippines",
+      "non voice resume keywords",
+      "BPO CV Philippines",
+      "resume checker Philippines",
+    ],
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-07-09",
+    eyebrow: "Philippines BPO keywords",
+    intro:
+      "BPO resume keywords in the Philippines should match the account type, channel, tools, and quality standards in the job post. Use them to make real support experience easier to find, not to create a keyword list with no proof.",
+    summary: [
+      "Voice, non-voice, and blended BPO roles need different keyword emphasis.",
+      "CRM, ticketing, QA, escalation, and customer handling terms work best inside evidence-rich bullets.",
+      "Fresh graduates can use training, school, volunteer, and part-time proof without inventing BPO experience.",
+    ],
+    sections: [
+      {
+        title: "Start with the Philippine BPO job post",
+        body: [
+          "Many Philippine BPO postings are direct about account type, shift, channel, tools, communication requirements, and quality expectations. Highlight terms that appear more than once, then decide which ones match your real background.",
+          "Separate the keywords into channels, tools, workflows, metrics, and practical hiring details. This keeps your resume useful for both ATS-style scanning and human recruiters.",
+        ],
+        bullets: [
+          "Channels: voice, non-voice, chat, email, blended support.",
+          "Tools: CRM, ticketing system, Zendesk, Salesforce, Excel.",
+          "Workflows: escalation, account verification, refunds, documentation.",
+          "Details: shifting schedule, onsite readiness, English communication, QA.",
+        ],
+      },
+      {
+        title: "Voice, non-voice, and blended keyword examples",
+        body: [
+          "Do not use the same keyword list for every BPO role. A voice account should show call handling and active listening. A non-voice role should show written support, ticket quality, typing, documentation, and accurate account updates.",
+          "If you have only training or transferable experience, label it honestly. Training, customer-facing part-time work, school organization support, and volunteer inquiry handling can still prove communication habits.",
+        ],
+        tables: [
+          {
+            title: "BPO keyword map",
+            columns: ["Role type", "Keyword examples", "Proof to include"],
+            rows: [
+              [
+                "Voice account",
+                "call handling, active listening, scripts, de-escalation, QA score",
+                "Call volume, issue types, customer outcomes, escalation process.",
+              ],
+              [
+                "Non-voice account",
+                "chat support, email support, ticketing, documentation, typing accuracy",
+                "Tickets handled, response quality, written updates, tools used.",
+              ],
+              [
+                "Blended support",
+                "voice, chat, email, CRM, escalation, account updates",
+                "Channel mix and examples of switching between support modes.",
+              ],
+              [
+                "Back-office support",
+                "data entry, verification, records, reports, Excel, quality checks",
+                "Accuracy, volume, turnaround time, and reporting context.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Fresh graduate and career shifter proof",
+        body: [
+          "If you do not have BPO work history, avoid pretending that you do. Instead, show transferable proof from school projects, internships, volunteer roles, retail, food service, campus organizations, or customer-facing part-time work.",
+          "Useful proof can include English communication training, inquiry handling, reports, spreadsheets, customer questions, event coordination, documentation, or shift reliability.",
+        ],
+        bullets: [
+          "Handled event inquiries through chat or email for a school organization.",
+          "Prepared Google Sheets or Excel trackers for a project or internship.",
+          "Answered customer questions in retail, food service, or volunteer work.",
+          "Completed customer service, English communication, or call center training.",
+        ],
+      },
+      {
+        title: "Check the final resume before applying",
+        body: [
+          "Paste the BPO job post into ApplyReadyCV and use local mode or general mode. Review missing terms, but add only keywords that match your actual skills, tools, training, education, projects, or work history.",
+          "A strong BPO resume still needs clean formatting, readable sections, contact clarity, and truthful bullets. Keywords help only when recruiters can understand the evidence behind them.",
+        ],
+        bullets: [
+          "Use the job post as the keyword source.",
+          "Add proof in bullets, not only in the skills list.",
+          "Keep contact details and availability easy to find.",
+          "Do not claim a QA score, tool, or account type you cannot explain.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check BPO resume keywords",
+      href: "/resume-checker-philippines",
+      mode: "local",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Checker Philippines",
+        href: "/resume-checker-philippines",
+        description: "Check local job, BPO, support, and fresh graduate signals.",
+      },
+      {
+        label: "Customer Service Resume Keywords Philippines",
+        href: "/guides/customer-service-resume-keywords-philippines",
+        description: "Use service keywords with role-specific proof.",
+      },
+      {
+        label: "Call Center Resume Sample Philippines",
+        href: "/guides/call-center-resume-sample-philippines",
+        description: "See sample sections and bullet patterns for PH call center roles.",
+      },
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description: "Compare your resume with a specific BPO job post.",
+      },
+    ],
+    faq: [
+      {
+        question: "What BPO resume keywords should I use in the Philippines?",
+        answer:
+          "Use keywords from the job post that match your background, such as voice support, chat support, email support, CRM, ticketing, escalation, QA, documentation, and customer handling.",
+      },
+      {
+        question: "Can fresh graduates use BPO resume keywords?",
+        answer:
+          "Yes, when they connect the keywords to training, projects, volunteer work, part-time jobs, or customer-facing experience.",
+      },
+      {
+        question: "Should I add voice account keywords for a non-voice job?",
+        answer:
+          "Only if the job post asks for them and you can support the claim. Non-voice roles often need chat, email, ticketing, typing, and documentation proof instead.",
+      },
+    ],
+  },
+  {
+    slug: "virtual-assistant-resume-keywords",
+    path: "/guides/virtual-assistant-resume-keywords",
+    title: "Virtual Assistant Resume Keywords: VA Skills and Examples",
+    metadataTitle: "Virtual Assistant Resume Keywords | ApplyReadyCV",
     metaDescription:
       "Use virtual assistant resume keywords for inbox management, calendar coordination, lead research, CRM updates, reporting, and client communication without stuffing.",
     seoKeywords: [
@@ -2141,6 +2347,34 @@ export const guidePages: GuidePage[] = [
           "Client work: follow-ups, lead research, CRM updates, reporting",
           "Tools: Google Workspace, Microsoft 365, Notion, Trello, Asana, Slack",
           "Remote habits: async updates, documentation, timezone coordination",
+        ],
+        tables: [
+          {
+            title: "Virtual assistant keyword examples",
+            columns: ["VA work area", "Keywords", "Proof to add"],
+            rows: [
+              [
+                "Inbox and calendar",
+                "inbox management, calendar coordination, scheduling, follow-ups",
+                "Volume, frequency, tools, and who received updates.",
+              ],
+              [
+                "Research and CRM",
+                "lead research, CRM updates, data entry, pipeline cleanup",
+                "Tracker examples, records updated, quality checks, or outcomes.",
+              ],
+              [
+                "Reporting",
+                "weekly reports, Google Sheets, client updates, task tracking",
+                "Report cadence, audience, template, and decisions supported.",
+              ],
+              [
+                "Remote support",
+                "async updates, SOP documentation, Slack, Trello, Notion",
+                "How you kept work moving for a client or remote team.",
+              ],
+            ],
+          },
         ],
       },
       {
@@ -2314,6 +2548,300 @@ export const guidePages: GuidePage[] = [
         question: "Can retail experience support a customer service resume?",
         answer:
           "Yes. Retail can show customer handling, POS, product questions, issue resolution, teamwork, and shift reliability when described clearly.",
+      },
+    ],
+  },
+  {
+    slug: "customer-service-resume-keywords-philippines",
+    path: "/guides/customer-service-resume-keywords-philippines",
+    title: "Customer Service Resume Keywords Philippines",
+    metadataTitle: "Customer Service Resume Keywords Philippines | ApplyReadyCV",
+    metaDescription:
+      "Find customer service resume keywords for Philippine support, BPO, retail, chat, email, CRM, escalation, QA, and fresh graduate applications.",
+    seoKeywords: [
+      "customer service resume keywords Philippines",
+      "customer service resume keywords",
+      "customer support resume Philippines",
+      "BPO customer service resume",
+      "resume checker Philippines",
+      "call center resume sample Philippines",
+    ],
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-07-09",
+    eyebrow: "Philippines customer service keywords",
+    intro:
+      "Customer service resume keywords for Philippine applications should show channels, tools, issue handling, communication, and service outcomes. The best keywords are tied to proof from work, training, projects, or customer-facing experience.",
+    summary: [
+      "Support keywords should be grouped by channel, tool, workflow, and outcome.",
+      "Soft skills such as empathy and communication need concrete examples.",
+      "Philippine applicants can use BPO, retail, school, volunteer, and internship proof when it is accurate.",
+    ],
+    sections: [
+      {
+        title: "Map keywords to the support role",
+        body: [
+          "Start with the job post. Some customer service roles are BPO-heavy, some are retail or hospitality, and some are admin support roles with customer contact. The keywords should match the real role.",
+          "Group terms into channels, tools, workflows, and outcomes so the resume stays readable.",
+        ],
+        tables: [
+          {
+            title: "Customer service keyword map",
+            columns: ["Category", "Keyword examples", "Evidence to show"],
+            rows: [
+              [
+                "Channels",
+                "phone support, chat support, email support, front desk, retail support",
+                "Customer volume, issue types, and communication channel.",
+              ],
+              [
+                "Tools",
+                "CRM, Zendesk, Freshdesk, Salesforce, POS, Excel",
+                "How you recorded, tracked, or resolved customer issues.",
+              ],
+              [
+                "Workflows",
+                "refunds, order tracking, account updates, escalation, documentation",
+                "Process steps, handoffs, or quality checks you handled.",
+              ],
+              [
+                "Outcomes",
+                "CSAT, QA score, response time, resolution time, repeat questions",
+                "Numbers when available, or clear context when numbers are unavailable.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Turn soft skills into proof",
+        body: [
+          "Customer service resumes often overuse soft skills. Communication, empathy, patience, and problem solving are useful, but they need examples.",
+          "A stronger bullet shows the customer issue, your action, the tool or channel, and the result or next step.",
+        ],
+        bullets: [
+          "Explained billing updates by email and documented repeat questions for the team lead.",
+          "Handled refund concerns at the counter and escalated policy exceptions to the supervisor.",
+          "Updated CRM notes after each chat so the next agent could continue the case.",
+          "Prepared a short FAQ from common customer questions during a store event.",
+        ],
+      },
+      {
+        title: "Fresh graduate and entry-level examples",
+        body: [
+          "Limited work history is not the same as no evidence. For entry-level support roles, use internships, volunteer work, school organizations, event support, retail part-time work, food service, or training.",
+          "Keep the wording honest. If the experience was not a paid customer service role, name the context clearly and describe the transferable support behavior.",
+        ],
+        bullets: [
+          "Answered participant questions for a campus event through Messenger and email.",
+          "Tracked inventory questions and customer requests during a retail part-time role.",
+          "Prepared customer-service training notes or mock call documentation.",
+          "Used Excel or Google Sheets to organize requests, schedules, or reports.",
+        ],
+      },
+      {
+        title: "Check keywords before applying",
+        body: [
+          "Paste the customer service job post into the resume keyword checker and compare it with your resume. Missing keywords are review prompts, not instructions to add claims you cannot defend.",
+          "After editing, read the resume as a recruiter would. It should still sound natural, specific, and believable.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check customer service keywords",
+      href: "/resume-keyword-checker",
+      mode: "local",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description: "Compare your resume with a customer service job post.",
+      },
+      {
+        label: "BPO Resume Keywords Philippines",
+        href: "/guides/bpo-resume-keywords-philippines",
+        description: "Review BPO-specific voice, non-voice, CRM, and QA keywords.",
+      },
+      {
+        label: "Call Center Resume Sample Philippines",
+        href: "/guides/call-center-resume-sample-philippines",
+        description: "See sample sections and bullet patterns for call center roles.",
+      },
+      {
+        label: "Resume Checker Philippines",
+        href: "/resume-checker-philippines",
+        description: "Run a local job resume check before applying.",
+      },
+    ],
+    faq: [
+      {
+        question: "What customer service keywords should Philippine applicants use?",
+        answer:
+          "Use role-specific terms from the job post, such as chat support, email support, CRM, escalation, refunds, order tracking, QA, documentation, and customer inquiries.",
+      },
+      {
+        question: "Are empathy and communication good resume keywords?",
+        answer:
+          "They can be, but they are stronger when connected to real customer interactions, written updates, training, or escalation examples.",
+      },
+      {
+        question: "Can retail work support a customer service resume?",
+        answer:
+          "Yes. Retail can show customer questions, POS, issue handling, shift reliability, teamwork, and product knowledge when described clearly.",
+      },
+    ],
+  },
+  {
+    slug: "call-center-resume-sample-philippines",
+    path: "/guides/call-center-resume-sample-philippines",
+    title: "Call Center Resume Sample Philippines: Sections and Bullets",
+    metadataTitle: "Call Center Resume Sample Philippines | ApplyReadyCV",
+    metaDescription:
+      "Use this call center resume sample for Philippine applicants to structure contact details, summary, skills, experience, BPO keywords, and fresh graduate proof.",
+    seoKeywords: [
+      "call center resume sample Philippines",
+      "call center resume Philippines",
+      "BPO resume sample Philippines",
+      "call center resume keywords Philippines",
+      "fresh graduate call center resume",
+      "resume checker Philippines",
+    ],
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-07-09",
+    eyebrow: "Call center resume sample",
+    intro:
+      "A good Philippine call center resume makes contact details, account fit, communication proof, tools, and support examples easy to scan. Use this sample structure as a model, not as copy for claims you cannot support.",
+    summary: [
+      "Call center resumes should show channel fit, communication proof, and support workflows.",
+      "Voice and non-voice roles need different bullet emphasis.",
+      "Fresh graduates can use training, projects, volunteer work, and customer-facing experience honestly.",
+    ],
+    sections: [
+      {
+        title: "Sample call center resume structure",
+        body: [
+          "Use a clean structure that works for recruiters and ATS-style parsing. The order can change depending on your experience, but the core sections should be easy to find.",
+          "For Philippine local applications, keep contact details practical and avoid unnecessary private information unless an employer requests it.",
+        ],
+        tables: [
+          {
+            title: "Suggested section order",
+            columns: ["Section", "What to include"],
+            rows: [
+              [
+                "Contact",
+                "Name, email, phone, city or preferred work location, relevant profile link.",
+              ],
+              [
+                "Summary",
+                "Target role, channel fit, strongest supported skill, and availability if relevant.",
+              ],
+              [
+                "Skills",
+                "Voice or non-voice support, CRM, ticketing, English communication, escalation, documentation.",
+              ],
+              [
+                "Experience or projects",
+                "Customer-facing work, internship, school org support, retail, volunteer, or BPO experience.",
+              ],
+              [
+                "Education and training",
+                "Degree, relevant coursework, communication training, certificates, or call center training.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Sample summary and skills wording",
+        body: [
+          "A summary should make the role direction clear without promising results. Keep it short, specific, and tied to evidence in the resume.",
+          "Example: Entry-level customer support applicant with experience handling event inquiries by chat and email, preparing Excel trackers, and documenting follow-ups for a school organization.",
+        ],
+        bullets: [
+          "Voice support: call handling, active listening, de-escalation, script adherence.",
+          "Non-voice support: chat support, email support, ticketing, typing accuracy.",
+          "Tools: CRM, Zendesk, Freshdesk, Excel, Google Workspace.",
+          "Quality: QA, CSAT, documentation, escalation, response time.",
+        ],
+      },
+      {
+        title: "Weak vs stronger call center bullets",
+        body: [
+          "The sample bullets below show structure. Replace them with your real experience, tools, and results.",
+          "A strong call center bullet usually includes channel, task, tool, customer issue, volume, quality, or escalation context.",
+        ],
+        tables: [
+          {
+            title: "Bullet rewrite examples",
+            columns: ["Weak bullet", "Stronger bullet"],
+            rows: [
+              [
+                "Handled customer concerns.",
+                "Answered product and billing questions by chat, documented account notes, and escalated unresolved cases to the team lead.",
+              ],
+              [
+                "Good communication skills.",
+                "Prepared clear email replies for event participants and tracked follow-ups in Google Sheets.",
+              ],
+              [
+                "Used CRM.",
+                "Updated CRM records after each customer interaction so the next agent could continue the case.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Final check before sending",
+        body: [
+          "Paste your resume and the call center job post into ApplyReadyCV. Use the missing keyword list to review gaps, then add only terms you can honestly support.",
+          "Remember that no checker can guarantee interviews, job offers, recruiter decisions, or ATS approval. The useful result is a clearer, more truthful resume.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check call center resume",
+      href: "/resume-checker-philippines",
+      mode: "local",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Checker Philippines",
+        href: "/resume-checker-philippines",
+        description: "Check local job and BPO resume readiness.",
+      },
+      {
+        label: "BPO Resume Keywords Philippines",
+        href: "/guides/bpo-resume-keywords-philippines",
+        description: "Find voice, non-voice, CRM, escalation, and QA keywords.",
+      },
+      {
+        label: "Customer Service Resume Keywords Philippines",
+        href: "/guides/customer-service-resume-keywords-philippines",
+        description: "Use customer service terms with real proof.",
+      },
+      {
+        label: "Fresh Graduate CV Philippines",
+        href: "/guides/fresh-graduate-cv-philippines",
+        description: "Show entry-level evidence without inflating experience.",
+      },
+    ],
+    faq: [
+      {
+        question: "Can fresh graduates use this call center resume sample?",
+        answer:
+          "Yes. Use the structure and examples, then replace the wording with your real training, projects, volunteer work, part-time jobs, or customer-facing experience.",
+      },
+      {
+        question: "Should I write voice and non-voice keywords together?",
+        answer:
+          "Only when the target job asks for blended support or when your experience covers both. Otherwise match the account type in the posting.",
+      },
+      {
+        question: "Can I copy the sample bullets exactly?",
+        answer:
+          "No. Use them as models for structure. Your resume should describe your real tools, tasks, training, and results.",
       },
     ],
   },
@@ -2625,6 +3153,168 @@ export const guidePages: GuidePage[] = [
     ],
   },
   {
+    slug: "fresh-graduate-cv-philippines",
+    path: "/guides/fresh-graduate-cv-philippines",
+    title: "Fresh Graduate CV Philippines: What to Include Before Applying",
+    metadataTitle: "Fresh Graduate CV Philippines | ApplyReadyCV",
+    metaDescription:
+      "Build a fresh graduate CV for Philippine job applications with education, internships, projects, certifications, tools, BPO keywords, and local job proof.",
+    seoKeywords: [
+      "fresh graduate CV Philippines",
+      "fresh graduate resume Philippines",
+      "CV checker Philippines",
+      "entry level CV Philippines",
+      "fresh graduate BPO resume",
+      "resume checker Philippines",
+    ],
+    publishedAt: "2026-07-09",
+    updatedAt: "2026-07-09",
+    eyebrow: "Philippines fresh graduate CV",
+    intro:
+      "A fresh graduate CV for Philippine applications should make your direction, education, projects, internships, certifications, tools, and transferable proof easy to scan. Limited work history is normal. The goal is organized evidence.",
+    summary: [
+      "Fresh graduate CVs should lead with role direction and the best available proof.",
+      "Projects, internships, volunteer work, student leadership, and training can support entry-level keywords.",
+      "For BPO, admin, support, and local roles, practical contact and availability details can matter.",
+    ],
+    sections: [
+      {
+        title: "Fresh graduate CV structure for Philippine applications",
+        body: [
+          "Use a simple structure that helps recruiters quickly understand your target role and available evidence. If you have little work history, move projects, internships, training, and certifications higher.",
+          "Avoid adding unnecessary private details. A city or preferred work location is usually enough unless the employer asks for a full address.",
+        ],
+        tables: [
+          {
+            title: "Suggested section order",
+            columns: ["Section", "What to include"],
+            rows: [
+              [
+                "Contact",
+                "Email, phone, city or preferred work location, relevant LinkedIn or portfolio link.",
+              ],
+              [
+                "Summary",
+                "Target role plus two or three supported strengths.",
+              ],
+              [
+                "Education",
+                "Degree, school, graduation year, honors if useful, relevant coursework.",
+              ],
+              [
+                "Projects or internships",
+                "Capstone, thesis, internship tasks, tools used, deliverables, audience.",
+              ],
+              [
+                "Skills and certifications",
+                "Excel, Google Workspace, CRM training, language skills, certificates, role-specific tools.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "How to turn school proof into CV bullets",
+        body: [
+          "A fresh graduate bullet should not just say you participated. Explain the action, tool, context, and deliverable. If numbers are available, use them. If not, use audience, frequency, or output.",
+          "Do not inflate school or volunteer work into formal employment. Clear context is more trustworthy.",
+        ],
+        bullets: [
+          "Prepared survey results in Google Sheets and presented findings to a five-person project group.",
+          "Coordinated event registration messages and answered participant questions through email and Messenger.",
+          "Created a capstone project summary with user requirements, screenshots, and testing notes.",
+          "Completed customer service training with mock calls, escalation notes, and feedback review.",
+        ],
+      },
+      {
+        title: "Role-specific keywords for fresh graduates",
+        body: [
+          "Use keywords that match the role and your real proof. A fresh graduate applying to BPO should not use the same keywords as a fresh graduate applying to accounting, admin, or software support.",
+          "Paste the job description into ApplyReadyCV, then decide which missing terms are accurate enough to add.",
+        ],
+        tables: [
+          {
+            title: "Entry-level keyword examples",
+            columns: ["Role target", "Keyword examples", "Proof source"],
+            rows: [
+              [
+                "BPO or customer support",
+                "chat support, email support, customer inquiries, English communication, CRM training",
+                "Training, school org support, retail, volunteer, part-time work.",
+              ],
+              [
+                "Admin assistant",
+                "data entry, scheduling, records, Excel reports, document control",
+                "Internship, school office support, organization work, projects.",
+              ],
+              [
+                "Virtual assistant",
+                "calendar coordination, inbox management, lead research, reporting, Google Workspace",
+                "Freelance projects, student org work, volunteer admin tasks.",
+              ],
+              [
+                "IT support",
+                "troubleshooting, help desk, ticketing, hardware setup, documentation",
+                "Capstone, lab work, internship, certifications, volunteer support.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Run a final Philippines CV check",
+        body: [
+          "Use the CV checker Philippines page or local mode when the role is local, BPO, admin, support, retail, healthcare, or office-based. Add the job post for better keyword matching.",
+          "The checker can surface missing sections, weak bullets, and keyword gaps, but it cannot guarantee interviews, job offers, recruiter decisions, or ATS approval.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check fresh graduate CV",
+      href: "/cv-checker-philippines",
+      mode: "local",
+    },
+    relatedLinks: [
+      {
+        label: "CV Checker Philippines",
+        href: "/cv-checker-philippines",
+        description: "Review local CV details and fresh graduate proof.",
+      },
+      {
+        label: "Fresh Graduate CV Checker Guide",
+        href: "/guides/fresh-graduate-cv-checker-guide",
+        description: "Use the broader fresh graduate checker guide.",
+      },
+      {
+        label: "No-Experience CV Guide",
+        href: "/guides/no-experience-cv-guide",
+        description: "Find evidence when formal work history is limited.",
+      },
+      {
+        label: "Call Center Resume Sample Philippines",
+        href: "/guides/call-center-resume-sample-philippines",
+        description: "Use a sample structure for entry-level call center roles.",
+      },
+    ],
+    faq: [
+      {
+        question: "What should a fresh graduate CV include in the Philippines?",
+        answer:
+          "Include contact details, target role, education, projects, internships, certifications, tools, volunteer work, student leadership, and part-time jobs that support the role.",
+      },
+      {
+        question: "Should I include my full address?",
+        answer:
+          "Usually a city, province, or preferred work location is enough unless the employer specifically asks for a full address.",
+      },
+      {
+        question: "Can projects replace work experience?",
+        answer:
+          "Projects do not replace employment, but they can show tools, responsibilities, problem solving, communication, and deliverables for entry-level roles.",
+      },
+    ],
+  },
+  {
     slug: "how-to-tailor-resume-to-job-description",
     path: "/guides/how-to-tailor-resume-to-job-description",
     title: "How to Tailor a Resume to a Job Description",
@@ -2889,13 +3579,13 @@ export const guidePages: GuidePage[] = [
     ],
     cta: {
       label: "Check resume without sign-up",
-      href: "/resume-checker-no-sign-up",
+      href: "/free-resume-checker",
       mode: "general",
     },
     relatedLinks: [
       {
         label: "Resume Checker No Sign-Up",
-        href: "/resume-checker-no-sign-up",
+        href: "/free-resume-checker",
         description: "Use the no-account resume checker page.",
       },
       {

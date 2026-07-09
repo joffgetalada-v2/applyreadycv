@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, FileSearch } from "lucide-react";
 import { JsonLd } from "@/components/seo/json-ld";
 import { guidePages, guidesIndex } from "@/lib/guides";
-import { seoLandingPageList } from "@/lib/seo-landing-pages";
+import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import {
   breadcrumbSchema,
@@ -24,6 +24,7 @@ const guideCategories = [
       "resume-skills-section-guide",
       "no-experience-cv-guide",
       "fresh-graduate-cv-checker-guide",
+      "fresh-graduate-cv-philippines",
       "common-cv-mistakes",
       "free-resume-checker-no-email-no-sign-up",
     ],
@@ -46,8 +47,10 @@ const guideCategories = [
     slugs: [
       "resume-keywords-guide",
       "resume-keywords-for-bpo-jobs",
-      "resume-keywords-for-virtual-assistant-jobs",
+      "bpo-resume-keywords-philippines",
+      "virtual-assistant-resume-keywords",
       "resume-keywords-for-customer-service-jobs",
+      "customer-service-resume-keywords-philippines",
     ],
   },
   {
@@ -76,6 +79,10 @@ const guideCategories = [
       "Improve local job, BPO, support, admin, fresh graduate, and Philippine application signals.",
     slugs: [
       "local-job-cv-philippines",
+      "bpo-resume-keywords-philippines",
+      "customer-service-resume-keywords-philippines",
+      "call-center-resume-sample-philippines",
+      "fresh-graduate-cv-philippines",
       "resume-keywords-for-bpo-jobs",
       "fresh-graduate-cv-checker-guide",
       "no-experience-cv-guide",
@@ -95,7 +102,7 @@ const guideCategories = [
 ];
 
 const checkerLinks = [
-  ...seoLandingPageList.map((page) => ({
+  ...canonicalSeoLandingPageList.map((page) => ({
     label: page.title,
     href: page.path,
     description: page.metaDescription,

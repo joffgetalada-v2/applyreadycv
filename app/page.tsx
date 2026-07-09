@@ -38,69 +38,67 @@ const homepageFaq = [
 
 const intentLinks = [
   {
-    title: "Free resume checker",
-    href: "/resume-checker",
-    body: "Review ATS readability, keywords, achievements, completeness, and job fit before applying.",
-  },
-  {
-    title: "Free CV checker",
-    href: "/cv-checker",
-    body: "Check CV structure, clarity, job-description match, and practical application readiness.",
-  },
-  {
-    title: "Resume score checker",
-    href: "/resume-score-checker",
-    body: "Understand your resume score categories and decide which fixes matter most.",
-  },
-  {
-    title: "ATS score checker",
-    href: "/ats-score-checker",
-    body: "Review ATS readability, formatting risks, keyword match, and score limits.",
-  },
-  {
-    title: "ATS resume checker",
+    title: "Online job or ATS application",
     href: "/ats-resume-checker",
     body: "Check structure, formatting, sections, and ATS readability before applying online.",
   },
   {
-    title: "Resume keyword checker",
+    title: "Need job description keywords",
     href: "/resume-keyword-checker",
     body: "Compare your resume with a job description and review missing role keywords.",
   },
   {
-    title: "Remote CV checker",
+    title: "Remote job",
     href: "/remote-cv-checker",
     body: "Review async communication, tools, ownership, and distributed-team signals.",
   },
   {
-    title: "Freelance CV checker",
+    title: "Freelance or gig work",
     href: "/freelance-cv-checker",
     body: "Improve service focus, portfolio proof, client outcomes, and proposal readiness.",
   },
   {
-    title: "Local job CV checker",
+    title: "Local job in the Philippines",
     href: "/local-job-cv-checker",
     body: "Check contact details, availability, qualifications, and local role fit.",
   },
   {
-    title: "Resume checker no sign-up",
-    href: "/resume-checker-no-sign-up",
-    body: "Get resume feedback without account creation, email capture, or resume storage.",
+    title: "General resume review",
+    href: "/resume-checker",
+    body: "Review ATS readability, keywords, achievements, completeness, and job fit before applying.",
   },
   {
-    title: "ATS checker no sign-up",
-    href: "/ats-resume-checker-no-sign-up",
-    body: "Review ATS readability without a registration wall or ATS pass guarantee.",
+    title: "General CV review",
+    href: "/cv-checker",
+    body: "Check CV structure, clarity, job-description match, and practical application readiness.",
+  },
+];
+
+const popularGuides = [
+  {
+    title: "ATS resume checker guide",
+    href: "/guides/ats-resume-checker-guide",
+    body: "Learn how ATS-style checks work, what scores can show, and where their limits are.",
   },
   {
-    title: "CV checker Philippines",
-    href: "/cv-checker-philippines",
-    body: "Review local CV details, BPO/admin/support keywords, and fresh graduate proof.",
+    title: "Resume keywords guide",
+    href: "/guides/resume-keywords-guide",
+    body: "Use job-description keywords naturally without adding unsupported claims.",
   },
   {
-    title: "Resume checker Philippines",
-    href: "/resume-checker-philippines",
-    body: "Check Philippine local job resume signals, role keywords, and truthful evidence.",
+    title: "Remote resume keywords",
+    href: "/guides/remote-resume-keywords",
+    body: "Find remote job terms for async communication, tools, documentation, and ownership.",
+  },
+  {
+    title: "Local job CV Philippines",
+    href: "/guides/local-job-cv-philippines",
+    body: "Review contact details, availability, local keywords, and fresh graduate evidence.",
+  },
+  {
+    title: "Freelance CV checklist",
+    href: "/guides/freelance-cv-checklist",
+    body: "Build a client-ready profile with service focus, project proof, and outcomes.",
   },
 ];
 
@@ -127,7 +125,7 @@ export default function Home() {
             description:
               "Free resume and CV checker pages for ATS, keywords, remote jobs, freelance work, and local applications.",
             path: homepageSeo.path,
-            items: intentLinks.map((item) => ({
+            items: [...intentLinks, ...popularGuides].map((item) => ({
               name: item.title,
               path: item.href,
               description: item.body,
@@ -179,10 +177,10 @@ export default function Home() {
               <div className="mb-3 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
                 <div>
                   <p className="text-sm font-semibold uppercase text-indigo-700">
-                    Choose the best starting point
+                    What are you applying for?
                   </p>
                   <h2 className="mt-1 text-2xl font-semibold text-slate-950">
-                    Match the tool to the application you are sending.
+                    Match the checker to the application you are sending.
                   </h2>
                 </div>
                 <Link
@@ -206,6 +204,44 @@ export default function Home() {
                     </p>
                     <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-indigo-700">
                       Open page
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <div className="mb-6">
+              <div className="mb-3 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+                <div>
+                  <p className="text-sm font-semibold uppercase text-indigo-700">
+                    Popular guides
+                  </p>
+                  <h2 className="mt-1 text-2xl font-semibold text-slate-950">
+                    Quick reading before you edit.
+                  </h2>
+                </div>
+                <Link
+                  href="/guides"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-indigo-700"
+                >
+                  View guide hub
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+              <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-5">
+                {popularGuides.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="rounded-lg border border-slate-200 bg-white p-4 transition hover:border-indigo-200 hover:bg-indigo-50/30"
+                  >
+                    <h3 className="font-semibold text-slate-950">{item.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-slate-600">
+                      {item.body}
+                    </p>
+                    <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-indigo-700">
+                      Read guide
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </span>
                   </Link>

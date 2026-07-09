@@ -13,6 +13,7 @@ export const metadata: Metadata = createPageMetadata({
   title: page.metadataTitle,
   description: page.metaDescription,
   path: page.path,
+  canonicalPath: page.canonicalPath,
   keywords: page.seoKeywords,
 });
 

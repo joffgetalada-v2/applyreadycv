@@ -1,220 +1,237 @@
 # LinkedIn Post Drafts
 
-Last updated: 2026-07-07
+Last updated: 2026-07-09
 
-Use links in comments if reach drops. Do not claim hiring outcomes. Do not use fake metrics.
+Use helpful-first posts. Put links in comments if the main post performs better without links. Do not claim guaranteed interviews, job offers, recruiter decisions, or ATS approval.
 
-## 1. Resume Keywords for BPO Jobs
+## 1. ATS Checker
 
-Post A:
-BPO resume keywords are not a magic list.
-
-They work when they prove the actual support work:
-- phone, chat, or email support
-- CRM or ticketing systems
-- escalation handling
-- QA or CSAT context
-- documentation and handoffs
-
-The mistake is copying the job post. The better move is matching only what you can defend in an interview.
-
-Guide: `/guides/resume-keywords-for-bpo-jobs`
-
-Post B:
-A weak BPO resume bullet:
-"Handled customers."
-
-A stronger version:
-"Resolved daily chat and email inquiries using Zendesk and escalated billing issues to the support lead."
-
-Same experience, clearer proof.
-
-Check the resume against the job post before applying: `/resume-checker-philippines`
-
-## 2. Free Resume Checker With No Email or Sign-Up
+Link: `https://applyreadycv.com/ats-resume-checker?utm_source=linkedin&utm_medium=social&utm_campaign=ats_checker`
 
 Post A:
-Resume tools ask for too much trust too early.
+An ATS-friendly resume is not about removing every design choice.
 
-Before a job seeker gets basic feedback, they are often asked for:
-- email
-- account creation
-- file upload
-- paid upsell
-
-For a sensitive document, that is a lot.
-
-ApplyReadyCV keeps the first check no-sign-up and privacy-first: `/resume-checker-no-sign-up`
-
-Post B:
-No-sign-up resume feedback is not about avoiding responsibility.
-
-It is about reducing friction for a private first pass:
-- check readability
-- compare job keywords
-- find weak bullets
-- review completeness
-- keep the final decision with the applicant
-
-Guide: `/guides/free-resume-checker-no-email-no-sign-up`
-
-## 3. How to Check if Your Resume Is ATS Friendly
-
-Post A:
-The simplest ATS-friendly resume test:
-
-Copy the resume into plain text.
-
-Can you still understand:
-- name and contact
-- section headings
+It is about making sure the important text survives extraction:
+- name and contact details
+- headings
 - job titles
 - dates
 - skills
 - education
-- bullets
+- bullet points
 
-If not, the design may be fighting readability.
-
-Guide: `/guides/how-to-check-if-resume-is-ats-friendly`
+A score can help prioritize edits. It is not an ATS pass certificate.
 
 Post B:
-An ATS score is not a hiring prediction.
+Before submitting to an online portal, test your resume as plain text.
 
-It is a way to review common friction:
-- unreadable structure
-- missing sections
-- weak keyword alignment
-- vague achievements
-- formatting extraction issues
+If the reading order breaks, the contact details disappear, or the skills section becomes unreadable, the design may be creating avoidable friction.
 
-Use it to edit. Do not treat it as a pass certificate.
+Use the check to find problems, then keep the final resume truthful and readable.
 
-Checker: `/ats-score-checker`
+## 2. Resume Keyword Checker
 
-## 4. Resume Keywords for Virtual Assistant Jobs
+Link: `https://applyreadycv.com/resume-keyword-checker?utm_source=linkedin&utm_medium=social&utm_campaign=resume_keywords`
 
 Post A:
-Virtual assistant resumes get stronger when they stop saying "admin support" and start naming deliverables:
+Resume keyword matching is useful only when it stays honest.
 
-- inbox cleanup
-- calendar coordination
-- CRM updates
-- lead research
-- weekly reporting
-- SOP documentation
-
-Specific services are easier to buy than vague availability.
-
-Guide: `/guides/resume-keywords-for-virtual-assistant-jobs`
+The right workflow:
+1. Read the job description.
+2. Separate tools, responsibilities, qualifications, and soft skills.
+3. Add only terms you can prove.
+4. Put keywords inside real bullets, not a random list.
 
 Post B:
-VA profile test:
+A missing resume keyword is not a command.
 
-Can a client tell what they can delegate to you in 5 seconds?
+It is a review prompt.
 
-If the answer is no, rewrite the top section around services, tools, and proof.
+If the job post says Salesforce and you have never used Salesforce, do not add it. If you used a CRM with similar workflows, describe that truthfully instead.
 
-Example: "Virtual assistant focused on inbox cleanup, calendar coordination, lead research, and weekly client reporting."
+## 3. CV Checker Philippines
 
-## 5. Fresh Graduate CV Checker Guide
+Link: `https://applyreadycv.com/cv-checker-philippines?utm_source=linkedin&utm_medium=social&utm_campaign=local_cv_ph`
 
 Post A:
+For Philippine local applications, practical CV clarity matters.
+
+Make these easy to find:
+- contact details
+- target role
+- education
+- work history or projects
+- skills and tools
+- availability when relevant
+- role-specific keywords
+
+Post B:
 Fresh graduate CVs do not need inflated experience.
 
 They need organized proof:
-- school projects
+- projects
 - internships
 - certifications
 - volunteer work
-- student leadership
 - part-time jobs
+- student leadership
 - tools used
 
 Limited experience is not the same as no evidence.
 
-Guide: `/guides/fresh-graduate-cv-checker-guide`
+## 4. Remote Resume Keywords
 
-Post B:
-Weak fresh graduate bullet:
-"Helped with project."
-
-Stronger:
-"Prepared survey results in Google Sheets and presented findings to a five-person project group."
-
-The second version gives action, tool, audience, and context.
-
-## 6. Remote CV Template and Structure
+Link: `https://applyreadycv.com/guides/remote-resume-keywords?utm_source=linkedin&utm_medium=social&utm_campaign=remote_resume_keywords`
 
 Post A:
-Remote CVs should prove how work moves forward when nobody is in the same room.
+Remote resume keywords should prove how work moves forward when nobody is in the same room.
 
-Look for:
+Useful signals:
 - async updates
 - documentation
 - handoffs
-- tool use
 - ownership
 - timezone coordination
+- collaboration tools
 
-"Remote-friendly" is a claim. A bullet with workflow proof is evidence.
-
-Guide: `/guides/remote-cv-template-structure`
-
-Post B:
-Remote-ready bullet example:
-"Documented support handoffs in Notion for a distributed support team."
-
-That is stronger than just listing Notion under skills because it shows how the tool was used.
-
-Checker: `/remote-cv-checker`
-
-## 7. Freelance CV Examples
-
-Post A:
-Freelance CVs are not just employee resumes with a different title.
-
-A client wants to know:
-- what service you provide
-- what projects prove it
-- what deliverables you can ship
-- where your portfolio is
-- what outcome or context you can support
-
-Examples: `/guides/freelance-cv-examples`
+"Remote-friendly" is a claim. Workflow proof is evidence.
 
 Post B:
-Freelance profile rewrite:
+Tool lists are not enough for remote roles.
 
 Weak:
-"General freelancer who can do many tasks."
+"Slack, Jira, Notion."
 
 Stronger:
-"Virtual assistant for inbox cleanup, calendar coordination, lead research, and weekly client reporting."
+"Tracked support bugs in Jira and posted daily Slack updates so the remote product team could prioritize fixes."
 
-Specificity makes the profile easier to evaluate.
+Same tools. More proof.
 
-## 8. Resume Keywords for Customer Service Jobs
+## 5. Freelance CV Checklist
+
+Link: `https://applyreadycv.com/guides/freelance-cv-checklist?utm_source=linkedin&utm_medium=social&utm_campaign=freelance_cv_checklist`
 
 Post A:
-Customer service keywords should not be a random list.
+A freelance CV is not just an employee resume with a different title.
 
-Group them:
-- channels: phone, chat, email
-- tools: CRM, ticketing system
-- workflows: refunds, escalation, documentation
-- outcomes: QA, CSAT, response time
-
-Then prove the important ones in bullets.
-
-Guide: `/guides/resume-keywords-for-customer-service-jobs`
+It needs to answer:
+- what service you provide
+- who it helps
+- what projects prove it
+- what tools support it
+- where the portfolio proof lives
 
 Post B:
-Soft skills need receipts.
+Freelance positioning test:
 
-"Strong communicator" is easy to ignore.
+Can a client understand what to hire you for in five seconds?
 
-Better:
-"Explained billing policy changes to customers by email and documented repeat questions for the team lead."
+If not, narrow the top section around a service, deliverable, audience, or toolset.
 
-Same skill. More evidence.
+Specific is easier to trust than "I can do anything."
+
+## 6. BPO Resume Keywords Philippines
+
+Link: `https://applyreadycv.com/guides/bpo-resume-keywords-philippines?utm_source=linkedin&utm_medium=social&utm_campaign=bpo_resume_keywords_ph`
+
+Post A:
+BPO resume keywords should match the account type.
+
+Voice roles may need call handling, active listening, de-escalation, scripts, and QA.
+
+Non-voice roles may need chat support, email support, ticketing, documentation, and typing accuracy.
+
+The job post should decide the emphasis.
+
+Post B:
+For fresh graduates applying to BPO roles, transferable proof matters.
+
+Use real examples:
+- customer-facing part-time work
+- school organization inquiries
+- English communication training
+- spreadsheet or reporting projects
+- volunteer support tasks
+
+Do not invent call center history.
+
+## 7. Fresh Graduate CV Philippines
+
+Link: `https://applyreadycv.com/guides/fresh-graduate-cv-philippines?utm_source=linkedin&utm_medium=social&utm_campaign=fresh_graduate_cv_ph`
+
+Post A:
+Fresh graduate CV structure:
+
+1. Contact details
+2. Target role summary
+3. Education
+4. Projects or internships
+5. Skills and tools
+6. Certifications or training
+7. Volunteer, org, or part-time proof
+
+Keep it clean, practical, and truthful.
+
+Post B:
+Entry-level bullet upgrade:
+
+Weak:
+"Helped with reports."
+
+Stronger:
+"Prepared weekly Excel summaries for a class project and presented findings to a five-person group."
+
+The stronger version adds action, tool, cadence, and audience.
+
+## 8. Call Center Resume Sample Philippines
+
+Link: `https://applyreadycv.com/guides/call-center-resume-sample-philippines?utm_source=linkedin&utm_medium=social&utm_campaign=call_center_resume_ph`
+
+Post A:
+A call center resume sample is useful only if you rewrite it with your own evidence.
+
+Keep the structure:
+- contact
+- summary
+- skills
+- experience or projects
+- education
+- training
+
+Replace every claim with your real tools, tasks, and proof.
+
+Post B:
+Weak call center bullet:
+"Handled customer concerns."
+
+Stronger:
+"Answered product and billing questions by chat, documented account notes, and escalated unresolved cases to the team lead."
+
+The difference is specificity.
+
+## 9. Free Resume Checker No Sign-Up
+
+Link: `https://applyreadycv.com/free-resume-checker?utm_source=linkedin&utm_medium=social&utm_campaign=resume_checker_no_signup`
+
+Post A:
+Resume tools ask for a lot of trust.
+
+Before using one, check:
+- Is an account required?
+- Is email required?
+- Is the resume stored?
+- Are there unrealistic guarantees?
+
+A first-pass review should reduce friction, not create a new privacy concern.
+
+Post B:
+No-sign-up resume feedback is not a hiring promise.
+
+It is a quick way to review:
+- structure
+- ATS readability
+- job keywords
+- achievements
+- completeness
+
+The final application still needs your judgment.
