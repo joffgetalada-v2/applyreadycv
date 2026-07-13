@@ -1,6 +1,6 @@
 # Analytics and Measurement Plan
 
-Last updated: 2026-07-07
+Last updated: 2026-07-13
 
 ## Current state
 
@@ -37,6 +37,20 @@ Last updated: 2026-07-07
 | Click resume keyword checker | `checker_cta_clicked` | Existing CTA tracking |
 | Click remote/freelance/local mode | Mode selection event if added later | Mode only |
 | Guide-to-checker CTA click | `checker_cta_clicked` with guide slug | Existing CTA tracking |
+
+## AdSense metrics after approval
+
+| Metric | Decision it supports |
+|---|---|
+| Page RPM by route group | Which guide clusters earn without overloading the checker |
+| Viewable impressions | Whether placements are seen in content-rich areas |
+| Ad CTR | Monitor unusual activity; never optimize with click prompts |
+| Checker completion rate | Detect whether ads interfere with the core tool |
+| Guide-to-checker CTA rate | Protect the site's main user-value path |
+| Core Web Vitals | Catch performance regressions from ad loading |
+| Returning visitors | Measure whether the content earns repeat use |
+
+Never send resume text, job-description text, file names, contact details, or employer names to AdSense or analytics events. Investigate invalid traffic before restoring ads on an affected page.
 
 ## Privacy-friendly event properties
 

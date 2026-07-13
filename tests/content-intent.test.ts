@@ -6,7 +6,12 @@ import {
   canonicalSeoLandingPageList,
   seoLandingPages,
 } from "../lib/seo-landing-pages";
-import { contentPages, homepageSeo } from "../lib/site";
+import {
+  contentPages,
+  footerNav,
+  homepageSeo,
+  supportPages,
+} from "../lib/site";
 
 test("homepage, ATS landing page, and ATS guide target distinct intents", () => {
   const guide = guidePages.find(
@@ -86,4 +91,46 @@ test("requested SEO landing pages and PH guide cluster are represented", () => {
     "remote-resume-keywords",
     "freelance-cv-checklist",
   ].forEach((slug) => assert.equal(guideSlugs.has(slug), true));
+});
+
+test("trust and privacy pages remain discoverable", () => {
+  const footerPaths = new Set(footerNav.map((item) => item.href));
+
+  assert.equal(supportPages.editorial.path, "/editorial-policy");
+  assert.equal(supportPages.cookies.path, "/cookie-policy");
+  assert.equal(footerPaths.has(supportPages.editorial.path), true);
+  assert.equal(footerPaths.has(supportPages.cookies.path), true);
+});
+
+test("indexable guides meet the site's minimum depth floor", () => {
+  const flatten = (value: unknown): string => {
+    if (typeof value === "string") return value;
+    if (Array.isArray(value)) return value.map(flatten).join(" ");
+    if (value && typeof value === "object") {
+      return Object.values(value).map(flatten).join(" ");
+    }
+    return "";
+  };
+
+  guidePages.forEach((guide) => {
+    const wordCount = flatten([guide.intro, guide.sections, guide.faq])
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean).length;
+
+    assert.ok(
+      wordCount >= 360,
+      `${guide.path} has only ${wordCount} substantive words`,
+    );
+  });
+});
+
+test("consolidated guide aliases are not published as duplicate articles", () => {
+  const guideSlugs = new Set(guidePages.map((guide) => guide.slug));
+
+  [
+    "resume-keywords-for-bpo-jobs",
+    "fresh-graduate-cv-checker-guide",
+    "free-resume-checker-no-email-no-sign-up",
+  ].forEach((slug) => assert.equal(guideSlugs.has(slug), false));
 });

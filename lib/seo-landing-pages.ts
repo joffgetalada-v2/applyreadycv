@@ -180,7 +180,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       {
         question: "Is ApplyReadyCV really free?",
         answer:
-          "Yes. The current free checker does not require payment, ads, affiliate offers, or an account.",
+          "Yes. The checker does not require payment or an account. Pages may include clearly separated advertising to support the site, but ads do not affect the score or recommendations.",
       },
       {
         question: "Does the resume checker store my resume?",
@@ -470,9 +470,9 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
         description: "Compare your resume with a specific job description.",
       },
       {
-        label: "Free Resume Checker No Email Guide",
-        href: "/guides/free-resume-checker-no-email-no-sign-up",
-        description: "Learn what to check before trusting any no-sign-up tool.",
+        label: "How to Check ATS Friendliness",
+        href: "/guides/how-to-check-if-resume-is-ats-friendly",
+        description: "Use a step-by-step check for extraction, headings, and keywords.",
       },
       {
         label: "Privacy",
@@ -484,7 +484,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
       {
         question: "Is this resume checker free with no sign-up?",
         answer:
-          "Yes. The current checker does not require an account, email field, payment, ads, or affiliate offer to show feedback.",
+          "Yes. The checker does not require an account, email field, payment, or affiliate offer to show feedback. Advertising may appear separately from the checker and does not affect feedback.",
       },
       {
         question: "Does ApplyReadyCV store my resume in a database?",
@@ -1079,9 +1079,9 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
         description: "Use the broader resume checker page.",
       },
       {
-        label: "Free Resume Checker No Email Guide",
-        href: "/guides/free-resume-checker-no-email-no-sign-up",
-        description: "Learn how to review a resume without a registration wall.",
+        label: "Editorial Policy",
+        href: "/editorial-policy",
+        description: "Review checker methodology, sourcing, and correction standards.",
       },
     ],
     faq: [

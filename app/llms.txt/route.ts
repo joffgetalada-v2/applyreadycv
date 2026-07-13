@@ -35,7 +35,7 @@ ApplyReadyCV is a free, privacy-first resume and CV checker for job seekers. It 
 Important limitations:
 - ApplyReadyCV is informational only.
 - It does not guarantee interviews, job offers, recruiter decisions, rankings, or ATS approval.
-- Resume text is analyzed locally in the browser session. The current free checker does not use accounts, ads, payments, affiliate links, a resume database, or a third-party resume API.
+- Resume text is analyzed locally in the browser session. The free checker does not use accounts, payments, affiliate offers, a resume database, or a third-party resume API. Pages may contain clearly separated advertising that does not receive resume content or affect checker results.
 - Keyword suggestions should only be used when they truthfully match the user's skills, tools, education, projects, or experience.
 
 Primary conversion:

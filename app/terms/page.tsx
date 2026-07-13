@@ -56,6 +56,14 @@ export default function TermsPage() {
             title: "Current availability",
             body: "ApplyReadyCV is provided as a public free web tool. Features and availability may change as the product improves.",
           },
+          {
+            title: "Advertising and external services",
+            body: "Pages may display clearly separated advertising or link to external sources and service providers. Advertising does not change checker scores or recommendations. ApplyReadyCV is not responsible for the content, privacy practices, or availability of external websites.",
+            links: [
+              { label: "Read the privacy policy", href: "/privacy" },
+              { label: "Read the cookie policy", href: "/cookie-policy" },
+            ],
+          },
         ]}
         cta={{ label: "Use the checker", href: "/#checker" }}
       />

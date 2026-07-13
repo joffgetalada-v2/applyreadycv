@@ -23,10 +23,8 @@ const guideCategories = [
       "resume-summary-examples",
       "resume-skills-section-guide",
       "no-experience-cv-guide",
-      "fresh-graduate-cv-checker-guide",
       "fresh-graduate-cv-philippines",
       "common-cv-mistakes",
-      "free-resume-checker-no-email-no-sign-up",
     ],
   },
   {
@@ -46,7 +44,6 @@ const guideCategories = [
       "Use role keywords from job descriptions without stuffing or adding unsupported claims.",
     slugs: [
       "resume-keywords-guide",
-      "resume-keywords-for-bpo-jobs",
       "bpo-resume-keywords-philippines",
       "virtual-assistant-resume-keywords",
       "resume-keywords-for-customer-service-jobs",
@@ -83,8 +80,6 @@ const guideCategories = [
       "customer-service-resume-keywords-philippines",
       "call-center-resume-sample-philippines",
       "fresh-graduate-cv-philippines",
-      "resume-keywords-for-bpo-jobs",
-      "fresh-graduate-cv-checker-guide",
       "no-experience-cv-guide",
     ],
   },

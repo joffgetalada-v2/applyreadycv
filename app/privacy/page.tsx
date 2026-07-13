@@ -3,7 +3,11 @@ import { SimplePageLayout } from "@/components/content/simple-page-layout";
 import { JsonLd } from "@/components/seo/json-ld";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import { breadcrumbSchema, webPageSchema } from "@/lib/seo/schema";
-import { SITE_CONTACT_EMAIL, supportPages } from "@/lib/site";
+import {
+  SITE_CONTACT_EMAIL,
+  SITE_LAST_UPDATED,
+  supportPages,
+} from "@/lib/site";
 
 const page = supportPages.privacy;
 
@@ -32,9 +36,9 @@ export default function PrivacyPage() {
         ]}
       />
       <SimplePageLayout
-        eyebrow="Privacy-first"
+        eyebrow={`Privacy policy - updated ${SITE_LAST_UPDATED}`}
         title="Privacy at ApplyReadyCV"
-        intro="ApplyReadyCV is designed as a local-first resume checker. The current free checker avoids accounts, databases, payment systems, ads, and server-side resume storage."
+        intro="ApplyReadyCV is designed as a local-first resume checker. This policy explains what stays in your browser, what site providers may process, and what will change when advertising is enabled."
         sections={[
           {
             title: "Resumes are not stored",
@@ -60,17 +64,52 @@ export default function PrivacyPage() {
             body: "Resume text and job descriptions are used by deterministic local scoring rules in the browser. The result is generated for your current interaction.",
           },
           {
-            title: "Analytics and personal data",
-            body: "ApplyReadyCV uses Vercel Analytics to understand site traffic and basic usage patterns. The checker is still designed so resume text and uploaded files are not sent to a resume analysis API or stored in a database by the current free checker.",
+            title: "Hosting and analytics",
+            body: "Vercel hosts ApplyReadyCV and may process normal web-request information needed to deliver and secure the site. Vercel Analytics is used for aggregate traffic and privacy-safe interaction measurement. Analytics events do not include resume text, job-description text, uploaded file contents, file names, applicant names, email addresses, phone numbers, or street addresses.",
+            links: [
+              {
+                label: "Vercel privacy notice",
+                href: "https://vercel.com/legal/privacy-policy",
+                external: true,
+              },
+            ],
           },
           {
-            title: "Current limitations",
-            body: "This privacy page describes the current free checker implementation. Future features may require an updated privacy policy before launch.",
+            title: "Advertising when enabled",
+            body: "ApplyReadyCV is preparing to use Google AdSense to support hosting and maintenance. When advertising is enabled, Google and advertising partners may use cookies, web beacons, IP addresses, and other identifiers to serve and measure ads. Advertising technology does not receive resume or job-description text from the checker.",
+            links: [
+              {
+                label: "How Google uses data on partner sites",
+                href: "https://policies.google.com/technologies/partner-sites",
+                external: true,
+              },
+              { label: "Read the cookie policy", href: "/cookie-policy" },
+            ],
+          },
+          {
+            title: "Consent and privacy choices",
+            body: "Where required, ApplyReadyCV will use a Google-certified consent management platform before personalized ads are served to visitors in the EEA, the UK, and Switzerland. Applicable US-state privacy messages will also be configured. Visitors can manage personalized advertising through Google Ads Settings.",
+            links: [
+              {
+                label: "Google Ads Settings",
+                href: "https://adssettings.google.com/",
+                external: true,
+              },
+            ],
+          },
+          {
+            title: "Children's privacy",
+            body: "ApplyReadyCV is intended for job seekers and is not directed to children under 13. Do not submit personal information for a child through the site or by email.",
+          },
+          {
+            title: "Your questions and policy updates",
+            body: `Contact ${SITE_CONTACT_EMAIL} with privacy questions or correction requests. This page will be updated when a material analytics, advertising, consent, or storage feature changes.`,
             items: [
               "No backend contact form is currently provided.",
-              "Vercel Analytics is included for lightweight site analytics.",
-              `Contact email: ${SITE_CONTACT_EMAIL}.`,
+              "The checker does not keep account-linked resume history.",
+              "The updated date at the top identifies the current policy version.",
             ],
+            links: [{ label: "Contact ApplyReadyCV", href: "/contact" }],
           },
         ]}
       />

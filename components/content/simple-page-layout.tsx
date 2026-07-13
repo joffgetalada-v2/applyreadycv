@@ -9,6 +9,11 @@ type SimplePageLayoutProps = {
     title: string;
     body: string;
     items?: string[];
+    links?: Array<{
+      label: string;
+      href: string;
+      external?: boolean;
+    }>;
   }>;
   cta?: {
     label: string;
@@ -64,6 +69,21 @@ export function SimplePageLayout({
                     </li>
                   ))}
                 </ul>
+              )}
+              {section.links && (
+                <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+                  {section.links.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      target={item.external ? "_blank" : undefined}
+                      rel={item.external ? "noreferrer" : undefined}
+                      className="font-semibold text-indigo-700 underline decoration-indigo-200 underline-offset-4 transition hover:text-indigo-900"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
               )}
             </article>
           ))}

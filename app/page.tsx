@@ -17,7 +17,7 @@ const homepageFaq = [
   {
     question: "Is ApplyReadyCV free?",
     answer:
-      "Yes. The current free checker does not include ads, payments, accounts, or paid products.",
+      "Yes. The checker does not require payment, an account, or email. Pages may include clearly separated advertising to support hosting, but ads do not affect the score or recommendations.",
   },
   {
     question: "Does the checker upload my resume?",
@@ -292,7 +292,7 @@ export default function Home() {
           <div className="mx-auto grid max-w-[1500px] gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[0.75fr_1.25fr] lg:px-8">
             <div>
               <p className="text-sm font-semibold uppercase text-indigo-700">
-                Publisher-friendly content
+                Practical resume library
               </p>
               <h2 className="mt-3 text-3xl font-semibold text-slate-950">
                 Helpful pages around the free tool.

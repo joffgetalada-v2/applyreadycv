@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/logo";
-import { footerNav } from "@/lib/site";
+import { footerGroups } from "@/lib/site";
 
 export function SiteFooter() {
   return (
     <footer className="border-t border-slate-200 bg-white">
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-        <div className="grid gap-8 lg:grid-cols-[1fr_1.4fr]">
+        <div className="grid gap-8 lg:grid-cols-[0.8fr_1.7fr]">
           <div>
             <Logo />
             <p className="mt-4 max-w-md text-sm leading-6 text-slate-600">
@@ -14,18 +14,24 @@ export function SiteFooter() {
               applications. Informational only, with no hiring or ATS guarantees.
             </p>
           </div>
-          <nav
-            aria-label="Footer navigation"
-            className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-3"
-          >
-            {footerNav.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="font-medium text-slate-600 transition hover:text-slate-950"
-              >
-                {item.label}
-              </Link>
+          <nav aria-label="Footer navigation" className="grid gap-7 sm:grid-cols-3">
+            {footerGroups.map((group) => (
+              <div key={group.title}>
+                <h2 className="text-sm font-semibold text-slate-950">
+                  {group.title}
+                </h2>
+                <div className="mt-3 grid gap-2.5 text-sm">
+                  {group.links.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="font-medium leading-5 text-slate-600 transition hover:text-slate-950"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
             ))}
           </nav>
         </div>

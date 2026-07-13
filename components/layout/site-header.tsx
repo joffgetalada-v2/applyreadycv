@@ -7,7 +7,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl lg:hidden">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:gap-4 sm:px-6">
-        <Link href="/" aria-label="ApplyReadyCV home" className="min-w-0">
+        <Link href="/" className="min-w-0">
           <Logo />
         </Link>
         <Link

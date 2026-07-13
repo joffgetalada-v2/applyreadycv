@@ -4,7 +4,7 @@ import type { AnalysisMode } from "@/lib/analyzer/types";
 export const SITE_NAME = "ApplyReadyCV";
 export const SITE_HOST = "applyreadycv.com";
 export const SITE_URL = `https://${SITE_HOST}`;
-export const SITE_LAST_UPDATED = "2026-07-09";
+export const SITE_LAST_UPDATED = "2026-07-13";
 export const SITE_TAGLINE =
   "Free, privacy-first resume and CV feedback before you apply.";
 export const SITE_CONTACT_EMAIL = "hello@applyreadycv.com";
@@ -59,6 +59,11 @@ export type NavItem = {
   href: string;
   label: string;
   description?: string;
+};
+
+export type FooterGroup = {
+  title: string;
+  links: NavItem[];
 };
 
 export type FaqItem = {
@@ -127,38 +132,53 @@ export type SeoPage = {
 
 export const primaryNav: NavItem[] = [
   { href: "/#checker", label: "Checker" },
+  { href: "/ats-resume-checker", label: "ATS" },
+  { href: "/resume-keyword-checker", label: "Keywords" },
   { href: "/remote-cv-checker", label: "Remote" },
   { href: "/freelance-cv-checker", label: "Freelance" },
   { href: "/local-job-cv-checker", label: "Local" },
-  { href: "/ats-resume-checker", label: "ATS" },
   { href: "/guides", label: "Guides" },
-  { href: "/support", label: "Support" },
-  { href: "/privacy", label: "Privacy" },
 ];
 
-export const footerNav: NavItem[] = [
-  { href: "/", label: "Home" },
-  { href: "/resume-checker", label: "Free Resume Checker" },
-  { href: "/cv-checker", label: "Free CV Checker" },
-  { href: "/free-resume-checker", label: "Free Resume Checker No Sign-Up" },
-  { href: "/free-cv-checker", label: "Free CV Checker No Sign-Up" },
-  { href: "/resume-score-checker", label: "Resume Score Checker" },
-  { href: "/ats-score-checker", label: "ATS Score Checker" },
-  { href: "/remote-cv-checker", label: "Remote CV Checker" },
-  { href: "/freelance-cv-checker", label: "Freelance CV Checker" },
-  { href: "/local-job-cv-checker", label: "Local Job CV Checker" },
-  { href: "/ats-resume-checker", label: "ATS Resume Checker" },
-  { href: "/ats-resume-checker-no-sign-up", label: "No Sign-Up ATS Checker" },
-  { href: "/cv-checker-philippines", label: "CV Checker Philippines" },
-  { href: "/resume-checker-philippines", label: "Resume Checker Philippines" },
-  { href: "/resume-keyword-checker", label: "Resume Keyword Checker" },
-  { href: "/guides", label: "Resume & CV Guides" },
-  { href: "/support", label: "Support ApplyReadyCV" },
-  { href: "/privacy", label: "Privacy" },
-  { href: "/terms", label: "Terms" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+export const footerGroups: FooterGroup[] = [
+  {
+    title: "Checker tools",
+    links: [
+      { href: "/resume-checker", label: "Resume Checker" },
+      { href: "/cv-checker", label: "CV Checker" },
+      { href: "/ats-resume-checker", label: "ATS Resume Checker" },
+      { href: "/resume-keyword-checker", label: "Keyword Checker" },
+      { href: "/remote-cv-checker", label: "Remote CV Checker" },
+      { href: "/freelance-cv-checker", label: "Freelance CV Checker" },
+      { href: "/local-job-cv-checker", label: "Local Job CV Checker" },
+    ],
+  },
+  {
+    title: "Guides",
+    links: [
+      { href: "/guides", label: "All Resume & CV Guides" },
+      { href: "/guides/ats-resume-checker-guide", label: "ATS Checker Guide" },
+      { href: "/guides/resume-keywords-guide", label: "Resume Keywords Guide" },
+      { href: "/guides/remote-resume-keywords", label: "Remote Resume Keywords" },
+      { href: "/guides/freelance-cv-checklist", label: "Freelance CV Checklist" },
+      { href: "/guides/local-job-cv-philippines", label: "Philippines CV Guide" },
+    ],
+  },
+  {
+    title: "About & policies",
+    links: [
+      { href: "/about", label: "About" },
+      { href: "/editorial-policy", label: "Editorial Policy" },
+      { href: "/contact", label: "Contact" },
+      { href: "/privacy", label: "Privacy Policy" },
+      { href: "/cookie-policy", label: "Cookie Policy" },
+      { href: "/terms", label: "Terms & Disclaimer" },
+      { href: "/support", label: "Support ApplyReadyCV" },
+    ],
+  },
 ];
+
+export const footerNav = footerGroups.flatMap((group) => group.links);
 
 export const sitemapRoutes = footerNav.map((item) => item.href);
 
@@ -1031,5 +1051,32 @@ export const supportPages = {
       "job application tool terms",
     ],
     breadcrumbName: "Terms",
+  },
+  editorial: {
+    path: "/editorial-policy",
+    title: "Editorial Policy | ApplyReadyCV",
+    description:
+      "Read how ApplyReadyCV researches, reviews, updates, and corrects resume guidance and explains checker methodology and limitations.",
+    keywords: [
+      "ApplyReadyCV editorial policy",
+      "resume advice methodology",
+      "resume checker methodology",
+      "content correction policy",
+      "ApplyReadyCV sources",
+    ],
+    breadcrumbName: "Editorial Policy",
+  },
+  cookies: {
+    path: "/cookie-policy",
+    title: "Cookie Policy | ApplyReadyCV",
+    description:
+      "Learn how ApplyReadyCV uses essential technologies, Vercel Analytics, and advertising cookies when Google AdSense is enabled.",
+    keywords: [
+      "ApplyReadyCV cookie policy",
+      "Google AdSense cookies",
+      "Vercel Analytics privacy",
+      "advertising cookie choices",
+    ],
+    breadcrumbName: "Cookie Policy",
   },
 } satisfies Record<string, SeoPage>;

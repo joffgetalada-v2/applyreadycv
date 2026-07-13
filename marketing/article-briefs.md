@@ -5,7 +5,7 @@ Last updated: 2026-07-07
 ## 1. Resume Keywords for BPO Jobs
 
 - Target keyword: resume keywords for BPO jobs
-- URL: `/guides/resume-keywords-for-bpo-jobs`
+- URL: `/guides/bpo-resume-keywords-philippines`
 - Intent: Applicant wants BPO/call center/customer support keywords and examples.
 - Outline: keyword groups, where they belong, fresh graduate examples, final checker review.
 - FAQ ideas: Should I add every BPO keyword? Can fresh graduates use BPO keywords? Are call center and BPO keywords the same?
@@ -33,7 +33,7 @@ Last updated: 2026-07-07
 - FAQ ideas: What keywords should I use? Are empathy and communication useful? Can retail count?
 - Examples to include: phone/chat/email support, CRM, refunds, order tracking, escalation, CSAT.
 - CTA: Find missing support keywords.
-- Related pages: `/resume-keyword-checker`, `/guides/resume-keywords-for-bpo-jobs`, `/guides/resume-skills-section-guide`.
+- Related pages: `/resume-keyword-checker`, `/guides/bpo-resume-keywords-philippines`, `/guides/resume-skills-section-guide`.
 
 ## 4. Remote CV Template and Structure
 
@@ -93,7 +93,7 @@ Last updated: 2026-07-07
 ## 9. Free Resume Checker With No Email or Sign-Up
 
 - Target keyword: free resume checker no email
-- URL: `/guides/free-resume-checker-no-email-no-sign-up`
+- URL: `/free-resume-checker`
 - Intent: Privacy-aware applicant wants feedback without registration.
 - Outline: what no sign-up means, what the checker reviews, privacy tradeoffs, careful review.
 - FAQ ideas: Do I need email? Is the resume saved? Is it as useful as a paid review?

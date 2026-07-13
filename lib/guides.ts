@@ -100,7 +100,7 @@ export const guidesIndex = {
   ],
 };
 
-export const guidePages: GuidePage[] = [
+const allGuidePages: GuidePage[] = [
   {
     slug: "ats-resume-checker-guide",
     path: "/guides/ats-resume-checker-guide",
@@ -2461,7 +2461,7 @@ export const guidePages: GuidePage[] = [
       "resume checker Philippines",
     ],
     publishedAt: "2026-07-07",
-    updatedAt: "2026-07-07",
+    updatedAt: "2026-07-13",
     eyebrow: "Customer service keywords",
     intro:
       "Customer service resume keywords should make your support channels, tools, issue types, escalation habits, and service outcomes easy to find. They should also sound human, not stuffed.",
@@ -2504,6 +2504,25 @@ export const guidePages: GuidePage[] = [
         ],
       },
       {
+        title: "Match each keyword to evidence",
+        body: [
+          "Before adding a term, identify where a recruiter can verify it in the resume. A channel belongs in an experience bullet, a tool needs a real workflow, and an outcome metric needs a period or scope you can explain.",
+          "This evidence check is especially useful for broad phrases such as problem solving or communication. Replace the label with a short example whenever the job post treats that skill as important.",
+        ],
+        tables: [
+          {
+            title: "Customer service keyword evidence map",
+            columns: ["Job-post term", "Useful proof", "Resume placement"],
+            rows: [
+              ["Chat support", "Inquiry type, platform, volume, or shift", "Experience bullet"],
+              ["CRM", "Record updates, notes, follow-up, or case ownership", "Skills plus experience"],
+              ["Escalation", "Issue threshold, handoff, documentation, or resolution", "Experience bullet"],
+              ["Communication", "Email explanations, calls, training, or written updates", "Summary or experience"],
+            ],
+          },
+        ],
+      },
+      {
         title: "Check with the job description",
         body: [
           "Paste the job post into ApplyReadyCV's resume keyword checker. Review missing terms, then add only the ones that reflect real tools, duties, or training.",
@@ -2523,8 +2542,8 @@ export const guidePages: GuidePage[] = [
         description: "Compare a customer service resume with a job post.",
       },
       {
-        label: "Resume Keywords for BPO Jobs",
-        href: "/guides/resume-keywords-for-bpo-jobs",
+        label: "BPO Resume Keywords Philippines",
+        href: "/guides/bpo-resume-keywords-philippines",
         description: "Use BPO-specific channel, CRM, and QA keywords.",
       },
       {
@@ -2861,7 +2880,7 @@ export const guidePages: GuidePage[] = [
       "remote resume keywords",
     ],
     publishedAt: "2026-07-07",
-    updatedAt: "2026-07-07",
+    updatedAt: "2026-07-13",
     eyebrow: "Remote CV structure",
     intro:
       "A remote CV template should make distributed work habits visible quickly: clear writing, tools, ownership, documentation, async updates, and measurable outcomes.",
@@ -2902,6 +2921,25 @@ export const guidePages: GuidePage[] = [
           "Documented support handoffs in Notion for a distributed support team.",
           "Coordinated Jira tickets and Slack updates for weekly release tasks.",
           "Prepared Loom walkthroughs and written QA notes for async review.",
+        ],
+      },
+      {
+        title: "Choose the order by experience level",
+        body: [
+          "A template is a starting order, not a fixed rule. Put the strongest proof closest to the top. An experienced applicant will usually lead with recent work, while a career changer may need projects or relevant tools before older unrelated roles.",
+          "Remote readiness should appear in context instead of in a separate list of buzzwords. Show how you documented, coordinated, handed off, or completed work independently in the section where that experience happened.",
+        ],
+        tables: [
+          {
+            title: "Remote CV section order by applicant type",
+            columns: ["Applicant", "Lead sections", "Evidence to emphasize"],
+            rows: [
+              ["Experienced remote worker", "Summary, skills, recent experience", "Distributed teams, outcomes, ownership"],
+              ["Hybrid or office applicant", "Summary, skills, experience", "Written updates, digital tools, independent delivery"],
+              ["Career changer", "Summary, transferable skills, projects", "Relevant workflows and role-specific proof"],
+              ["Fresh graduate", "Summary, education, projects, tools", "Group projects, documentation, deadlines"],
+            ],
+          },
         ],
       },
       {
@@ -2968,7 +3006,7 @@ export const guidePages: GuidePage[] = [
       "client-ready CV",
     ],
     publishedAt: "2026-07-07",
-    updatedAt: "2026-07-07",
+    updatedAt: "2026-07-13",
     eyebrow: "Freelance CV examples",
     intro:
       "A freelance CV should help a client understand what you do, what proof you have, and what result or deliverable they can expect. These examples show how to make that evidence clearer.",
@@ -3001,6 +3039,25 @@ export const guidePages: GuidePage[] = [
         body: [
           "For writing and marketing work, show the asset type, audience, goal, and published or shipped output. Do not invent performance metrics if you do not have them.",
           "Example bullet: 'Wrote four SEO service pages for a local clinic, organized headings around patient questions, and prepared meta descriptions for each page.'",
+        ],
+      },
+      {
+        title: "Build a client-ready project entry",
+        body: [
+          "A useful project entry answers four questions: what the client needed, what you delivered, which tools or process you used, and what changed. If the client did not provide a performance metric, use honest scope such as page count, turnaround, deliverable type, audience, or handoff quality.",
+          "Protect confidential information. You can describe an industry and project type without naming the client, revealing internal data, or inventing a public result.",
+        ],
+        tables: [
+          {
+            title: "Freelance evidence pattern",
+            columns: ["Part", "Question", "Example detail"],
+            rows: [
+              ["Need", "What problem was assigned?", "Disorganized lead records"],
+              ["Deliverable", "What did you produce?", "Cleaned and categorized tracker"],
+              ["Method", "How did you do it?", "Google Sheets validation and duplicate review"],
+              ["Outcome", "What became easier?", "Sales team could filter follow-up status"],
+            ],
+          },
         ],
       },
       {
@@ -3281,14 +3338,14 @@ export const guidePages: GuidePage[] = [
         description: "Review local CV details and fresh graduate proof.",
       },
       {
-        label: "Fresh Graduate CV Checker Guide",
-        href: "/guides/fresh-graduate-cv-checker-guide",
-        description: "Use the broader fresh graduate checker guide.",
-      },
-      {
         label: "No-Experience CV Guide",
         href: "/guides/no-experience-cv-guide",
         description: "Find evidence when formal work history is limited.",
+      },
+      {
+        label: "Resume Summary Examples",
+        href: "/guides/resume-summary-examples",
+        description: "Write a focused opening for entry-level applications.",
       },
       {
         label: "Call Center Resume Sample Philippines",
@@ -3330,7 +3387,7 @@ export const guidePages: GuidePage[] = [
       "ATS resume checker",
     ],
     publishedAt: "2026-07-07",
-    updatedAt: "2026-07-07",
+    updatedAt: "2026-07-13",
     eyebrow: "Resume tailoring",
     intro:
       "Tailoring a resume does not mean rewriting your background from scratch or copying the job post. It means making your truthful, relevant evidence easier to find for that specific role.",
@@ -3365,6 +3422,25 @@ export const guidePages: GuidePage[] = [
         body: [
           "The best tailoring happens inside experience bullets. A keyword in a bullet should show action, context, and result.",
           "Weak: 'Responsible for reports.' Stronger: 'Prepared weekly Excel reports from customer ticket data and shared summary notes with the support lead.'",
+        ],
+      },
+      {
+        title: "Prioritize edits instead of rewriting everything",
+        body: [
+          "Start with must-have requirements that you can prove, then review repeated responsibilities and named tools. Nice-to-have phrases should come later. This order keeps the tailoring process focused and reduces the temptation to add unsupported keywords.",
+          "Keep a master resume with complete evidence and save a separate tailored copy for each important application. That makes it easier to compare changes, remove irrelevant details, and preserve accurate dates and job history.",
+        ],
+        tables: [
+          {
+            title: "Resume tailoring priority",
+            columns: ["Priority", "Job-description signal", "Resume action"],
+            rows: [
+              ["1", "Required skill or credential", "Show matching proof near the top"],
+              ["2", "Repeated responsibility", "Rewrite the most relevant experience bullet"],
+              ["3", "Named tool or workflow", "Add it only where actual use is clear"],
+              ["4", "Nice-to-have preference", "Include only if it improves relevance"],
+            ],
+          },
         ],
       },
       {
@@ -3431,7 +3507,7 @@ export const guidePages: GuidePage[] = [
       "ATS resume formatting tips",
     ],
     publishedAt: "2026-07-07",
-    updatedAt: "2026-07-07",
+    updatedAt: "2026-07-13",
     eyebrow: "ATS friendly resume",
     intro:
       "An ATS-friendly resume is one that remains readable when software extracts the text and still gives human reviewers clear evidence. It is not a guaranteed pass through every employer system.",
@@ -3469,7 +3545,26 @@ export const guidePages: GuidePage[] = [
         ],
       },
       {
-        title: "Step 4: run an ATS check",
+        title: "Step 4: test the exported file",
+        body: [
+          "The editable document and the uploaded file are not always identical. Export the final PDF or DOCX, reopen that exact file, and check whether headings, dates, bullets, and links still appear correctly. If the employer specifies a format, follow that instruction first.",
+          "A plain-text copy is a useful diagnostic, but it is not a simulation of every ATS. The goal is to catch obvious extraction problems before submission and then make sure the same resume still reads well to a person.",
+        ],
+        tables: [
+          {
+            title: "Final ATS readability check",
+            columns: ["Check", "Pass signal", "Fix if it fails"],
+            rows: [
+              ["Contact details", "Name, email, and phone extract in order", "Move important text out of headers or graphics"],
+              ["Section headings", "Experience, Skills, and Education are recognizable", "Use standard text headings"],
+              ["Dates and titles", "Each role stays paired with the correct employer", "Simplify columns and alignment"],
+              ["Keywords", "Relevant terms appear inside truthful context", "Rewrite evidence instead of repeating terms"],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Step 5: run an ATS check",
         body: [
           "Use ApplyReadyCV's ATS checker or ATS score checker to review common readability, keyword, clarity, and completeness signals. The report gives editing guidance, not a promise.",
           "After editing, run another check and review the resume as a human recruiter would.",
@@ -3513,6 +3608,18 @@ export const guidePages: GuidePage[] = [
         question: "Does an ATS-friendly resume need to be plain?",
         answer:
           "Not always. The important information should remain readable, extractable, and easy for humans to scan.",
+      },
+    ],
+    sources: [
+      {
+        label: "What is an Applicant Tracking System?",
+        publisher: "Workday",
+        href: "https://www.workday.com/en-us/topics/hr/applicant-tracking-system.html",
+      },
+      {
+        label: "Resume Formatting and Common Errors",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/resources/resume-formatting/",
       },
     ],
   },
@@ -3618,6 +3725,16 @@ export const guidePages: GuidePage[] = [
     ],
   },
 ];
+
+const consolidatedGuideSlugs = new Set([
+  "resume-keywords-for-bpo-jobs",
+  "fresh-graduate-cv-checker-guide",
+  "free-resume-checker-no-email-no-sign-up",
+]);
+
+export const guidePages = allGuidePages.filter(
+  (guide) => !consolidatedGuideSlugs.has(guide.slug),
+);
 
 export function getGuideBySlug(slug: string) {
   return guidePages.find((guide) => guide.slug === slug);

@@ -48,15 +48,18 @@ export default function AboutPage() {
           },
           {
             title: "Privacy-first philosophy",
-            body: "The current free checker keeps analysis local in the browser and avoids accounts, databases, ad scripts, and third-party resume APIs. That keeps the product simple and privacy-conscious.",
+            body: "The free checker keeps resume analysis local in the browser and avoids accounts, resume databases, and third-party resume APIs. Site analytics and any future advertising are kept separate from resume content.",
           },
           {
-            title: "No fake company story",
-            body: "ApplyReadyCV does not claim endorsements, recruiter approval, partner logos, invented ratings, or fake testimonials. The product stands on useful content and a working checker.",
+            title: "Independent and transparent",
+            body: "ApplyReadyCV is an independently operated web tool. It does not claim recruiter endorsements, partner logos, invented ratings, or testimonials that have not been verified. Product limits, privacy practices, editorial standards, and contact details are published openly.",
           },
           {
-            title: `Content reviewed by the ${EDITORIAL_AUTHOR.name}`,
-            body: `${EDITORIAL_AUTHOR.reviewStandard} The team explains how the checker works, cites public sources where they support factual guidance, and avoids promises about ATS approval, interviews, or hiring outcomes.`,
+            title: `Content published by the ${EDITORIAL_AUTHOR.name}`,
+            body: `${EDITORIAL_AUTHOR.reviewStandard} The editorial policy explains checker methodology, sourcing, updates, corrections, and advertising independence.`,
+            links: [
+              { label: "Read the editorial policy", href: "/editorial-policy" },
+            ],
           },
         ]}
         cta={{ label: "Check your CV", href: "/#checker" }}

@@ -11,7 +11,7 @@
 
 **Product type:** Web application and informational career tool.
 
-**Business model:** Free public checker. No ads, accounts, payments, affiliate links, or paid products are currently included.
+**Business model:** Free public checker with planned Google AdSense monetization. No accounts, payments, affiliate offers, or paid products are currently included; advertising must remain separate from checker actions and resume content.
 
 ## Target Audience
 **Target companies:** Not B2B-focused today. The audience is individual job seekers.
@@ -64,7 +64,7 @@
 ## Differentiation
 **Key differentiators:**
 - Privacy-first local browser analysis.
-- Free public checker with no account, ads, payments, or database.
+- Free public checker with no account, payment, or resume database; planned advertising does not affect checker results.
 - Honest limitations: no guaranteed interviews, job offers, recruiter decisions, or ATS approval.
 - Mode-specific feedback for remote, freelance, and local job applications.
 - Transparent guidance on ATS readability, keywords, achievements, completeness, and role fit.

@@ -6,7 +6,7 @@ import { primaryNav } from "@/lib/site";
 export function SiteSidebar() {
   return (
     <aside className="hidden lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-[276px] lg:shrink-0 lg:flex-col lg:border-r lg:border-slate-200/80 lg:bg-white/80 lg:px-5 lg:py-6 lg:backdrop-blur-xl">
-      <Link href="/" aria-label="ApplyReadyCV home">
+      <Link href="/">
         <Logo />
       </Link>
 

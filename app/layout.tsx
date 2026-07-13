@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { GoogleAdSenseScript } from "@/components/adsense/google-adsense-script";
 import { SiteShell } from "@/components/layout/site-shell";
 import { JsonLd } from "@/components/seo/json-ld";
 import {
@@ -25,6 +26,10 @@ const twitterImage = {
   alt: socialImage.alt,
 };
 
+const googleSiteVerification =
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+const isVercelDeployment = process.env.VERCEL === "1";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -41,6 +46,7 @@ export const metadata: Metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   category: "career tools",
+  referrer: "strict-origin-when-cross-origin",
   title: {
     default: homepageSeo.title,
     template: `%s | ${SITE_NAME}`,
@@ -81,6 +87,9 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
+  ...(googleSiteVerification
+    ? { verification: { google: googleSiteVerification } }
+    : {}),
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -106,7 +115,8 @@ export default function RootLayout({
           data={[organizationSchema(), websiteSchema(), webApplicationSchema()]}
         />
         <SiteShell>{children}</SiteShell>
-        <Analytics />
+        {isVercelDeployment && <Analytics />}
+        <GoogleAdSenseScript />
       </body>
     </html>
   );

@@ -1,7 +1,7 @@
 export const EDITORIAL_AUTHOR = {
   name: "ApplyReadyCV Editorial Team",
-  role: "Resume guidance and product methodology",
-  path: "/about",
+  role: "Practical resume guidance and checker methodology",
+  path: "/editorial-policy",
   reviewStandard:
-    "The team reviews guidance for clarity, source support, privacy, and realistic limitations before publication.",
+    "Published under ApplyReadyCV's standards for original examples, source support, privacy, corrections, and realistic limitations.",
 } as const;

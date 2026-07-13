@@ -10,6 +10,21 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/guides/resume-keywords-for-bpo-jobs",
+        destination: "https://applyreadycv.com/guides/bpo-resume-keywords-philippines",
+        permanent: true,
+      },
+      {
+        source: "/guides/fresh-graduate-cv-checker-guide",
+        destination: "https://applyreadycv.com/guides/fresh-graduate-cv-philippines",
+        permanent: true,
+      },
+      {
+        source: "/guides/free-resume-checker-no-email-no-sign-up",
+        destination: "https://applyreadycv.com/free-resume-checker",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [
           {
