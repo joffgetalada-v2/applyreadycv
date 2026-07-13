@@ -97,6 +97,11 @@ export const guidesIndex = {
     "fresh graduate CV Philippines",
     "call center resume sample Philippines",
     "free resume checker no email",
+    "resume accomplishment examples",
+    "resume achievement examples",
+    "career change resume guide",
+    "employment gap on resume",
+    "one page vs two page resume",
   ],
 };
 
@@ -3721,6 +3726,739 @@ const allGuidePages: GuidePage[] = [
         question: "Can a no-sign-up checker be as useful as a paid review?",
         answer:
           "It can help with common readability, keyword, and completeness issues, but it is not a substitute for professional judgment or employer-specific advice.",
+      },
+    ],
+  },
+  {
+    slug: "resume-accomplishment-examples",
+    path: "/guides/resume-accomplishment-examples",
+    title: "Resume Accomplishment Examples: Turn Duties Into Results",
+    metadataTitle: "Resume Accomplishment Examples | ApplyReadyCV",
+    metaDescription:
+      "See resume accomplishment examples for support, admin, sales, VA, operations, and entry-level roles, with a formula for truthful result bullets.",
+    seoKeywords: [
+      "resume accomplishment examples",
+      "resume achievement examples",
+      "resume bullet examples",
+      "achievement bullet resume",
+      "turn duties into accomplishments",
+      "resume measurable achievements",
+    ],
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-07-13",
+    eyebrow: "Achievement bullets",
+    intro:
+      "Strong resume bullets do more than list tasks. They show what you handled, how you worked, and what changed because of your contribution without inventing numbers or overstating your role.",
+    summary: [
+      "A duty says what you were assigned. An accomplishment shows useful proof from that duty.",
+      "The safest formula is action, scope, result, and context, using numbers only when they are true.",
+      "If you do not have exact metrics, you can still show frequency, scale, quality, speed, complexity, or ownership.",
+    ],
+    image: {
+      src: "/guide-images/resume-accomplishment-examples.webp",
+      alt: "Resume page turning into evidence cards with charts and result icons",
+      caption:
+        "Use each duty as raw material, then add scope, evidence, and context so the bullet is useful to a recruiter.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "Start with the difference between duty and accomplishment",
+        body: [
+          "A duty-only bullet usually sounds like a job description: answered calls, managed calendars, prepared reports, helped customers, or supported projects. That information is not wrong, but it gives the reader very little proof of how you performed.",
+          "An accomplishment bullet keeps the task but adds useful evidence. The evidence might be volume, speed, accuracy, collaboration, customer impact, revenue support, reduced errors, a cleaner process, or a clearer handoff. The goal is not to sound dramatic. The goal is to make your contribution easier to understand.",
+        ],
+        bullets: [
+          "Duty: what the job required",
+          "Scope: how much, how often, or for whom",
+          "Result: what improved, finished, shipped, or became easier",
+          "Context: why the work mattered to the team, customer, client, or operation",
+        ],
+      },
+      {
+        title: "Use a truthful bullet formula",
+        body: [
+          "A practical formula is: action verb plus work handled plus result or evidence plus context. You can change the order, but each strong bullet should answer at least two questions: what did you do, and why should the reader care?",
+          "Do not add numbers just because examples use numbers. If you do not know a percentage or dollar amount, use an honest substitute such as weekly volume, team size, response time, number of tools, type of customer, deadline, or project scope.",
+        ],
+        bullets: [
+          "Use a specific action verb such as resolved, coordinated, built, reviewed, trained, scheduled, reconciled, improved, documented, or launched.",
+          "Name the work plainly so the reader can connect it to the job description.",
+          "Add evidence that you can defend in an interview.",
+          "Keep the bullet focused on your contribution, not the whole team's result unless your role is clear.",
+        ],
+      },
+      {
+        title: "Before-and-after accomplishment examples",
+        body: [
+          "The examples below are not templates to copy word for word. Use them to see how ordinary responsibilities can become stronger when you add truthful detail.",
+          "If a result belongs to a team, make that clear. If you supported a project rather than led it, use supported, coordinated, tracked, prepared, or maintained instead of led.",
+        ],
+        tables: [
+          {
+            title: "Duty-only bullets rewritten as accomplishments",
+            columns: ["Role", "Duty-only bullet", "Stronger accomplishment bullet"],
+            rows: [
+              [
+                "Customer service",
+                "Answered customer emails and chats.",
+                "Resolved 35-45 customer emails and chats per shift, documenting recurring billing questions so the team could update canned responses.",
+              ],
+              [
+                "Administrative assistant",
+                "Managed calendars and meetings.",
+                "Coordinated calendars for 4 managers, reducing last-minute conflicts by confirming agendas, attendees, and room details before each meeting.",
+              ],
+              [
+                "Virtual assistant",
+                "Helped with inbox and scheduling.",
+                "Organized a shared inbox and weekly calendar for a remote client, flagging urgent requests and keeping follow-ups visible across three time zones.",
+              ],
+              [
+                "Sales associate",
+                "Assisted customers on the sales floor.",
+                "Guided customers through product options during peak weekend shifts, using product knowledge to support repeat purchases and lower returns.",
+              ],
+              [
+                "Operations coordinator",
+                "Prepared reports for the team.",
+                "Built a weekly operations tracker from order, shipping, and inventory notes, helping the team spot late handoffs before customer deadlines.",
+              ],
+              [
+                "Entry-level applicant",
+                "Worked on a school project.",
+                "Presented a 12-page market research project with a 4-person team, summarizing survey findings and recommendations for a campus business case.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "When you do not have exact numbers",
+        body: [
+          "Many job seekers avoid accomplishment bullets because they do not have official metrics. That is common. You can still be specific without guessing or fabricating.",
+          "Look for evidence you already know: how often you did the work, how many people used it, what tools were involved, what deadline you met, what error you caught, what handoff you improved, or what type of customer problem you handled. If you cannot defend a number, leave it out.",
+        ],
+        bullets: [
+          "Use frequency: daily, weekly, monthly, during peak shifts, or across application cycles.",
+          "Use scope: 4 managers, 30 tickets per shift, 12 vendors, 3 client accounts, or 2 departments.",
+          "Use complexity: multiple tools, urgent deadlines, regulated documents, bilingual support, or cross-functional approvals.",
+          "Use quality signals: fewer repeated questions, cleaner records, faster handoffs, clearer documentation, or positive manager feedback.",
+        ],
+      },
+      {
+        title: "Check the finished bullet in context",
+        body: [
+          "A strong individual bullet can still be wrong for the resume if it repeats the same idea too many times, misses the target role's language, or takes too much space from more relevant evidence. After rewriting, read the whole experience section again.",
+          "Use ApplyReadyCV to check whether your resume has enough action language, measurable proof, and role-specific keywords. Then make a human judgment: the final bullet should sound accurate, concise, and easy to discuss in an interview.",
+        ],
+        bullets: [
+          "Keep the most relevant accomplishment first under each role.",
+          "Use the job description to choose which proof matters most.",
+          "Avoid stuffing every bullet with a metric.",
+          "Run another check after editing so the report reflects the final version.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check accomplishment bullets",
+      href: "/resume-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Checker",
+        href: "/resume-checker",
+        description:
+          "Review achievement language, completeness, and readability before applying.",
+      },
+      {
+        label: "Resume Score Checker Guide",
+        href: "/guides/resume-score-checker-guide",
+        description: "Understand what a resume score can and cannot tell you.",
+      },
+      {
+        label: "How to Tailor a Resume to a Job Description",
+        href: "/guides/how-to-tailor-resume-to-job-description",
+        description:
+          "Choose the accomplishments that match a specific job post.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should every resume bullet include a number?",
+        answer:
+          "No. Use numbers when they are true and useful. If you do not have exact metrics, use honest scope, frequency, tools, deadlines, or context.",
+      },
+      {
+        question: "Can I write accomplishments if I was not the project lead?",
+        answer:
+          "Yes. Use accurate verbs such as supported, coordinated, tracked, reviewed, documented, or prepared so the bullet shows your contribution without overstating ownership.",
+      },
+      {
+        question: "How many accomplishment bullets should each job have?",
+        answer:
+          "There is no fixed number. Prioritize the strongest and most relevant proof for the role, then remove repetitive or low-value bullets.",
+      },
+    ],
+    sources: [
+      {
+        label: "Writing Impactful Resume Bullets",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/resources/writing-impactful-resume-bullets/",
+      },
+      {
+        label: "Write a Resume/CV",
+        publisher: "University of Pennsylvania Career Services",
+        href: "https://careerservices.upenn.edu/channels/resume/",
+      },
+    ],
+  },
+  {
+    slug: "career-change-resume-guide",
+    path: "/guides/career-change-resume-guide",
+    title: "Career Change Resume Guide: Show Transferable Skills",
+    metadataTitle: "Career Change Resume Guide | ApplyReadyCV",
+    metaDescription:
+      "Write a career change resume that connects transferable skills, target-role keywords, projects, training, and truthful proof without hiding your history.",
+    seoKeywords: [
+      "career change resume",
+      "career change resume guide",
+      "resume for career change",
+      "transferable skills resume",
+      "career switch resume",
+      "changing careers resume",
+    ],
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-07-13",
+    eyebrow: "Career change resumes",
+    intro:
+      "A career change resume should not pretend your past work was something else. It should help the reader see which parts of your experience, training, projects, and tools are relevant to the target role.",
+    summary: [
+      "Pick one target role before rewriting so the resume has a clear direction.",
+      "Translate past work into transferable evidence using the language of the new field.",
+      "Add training, projects, certifications, or portfolio proof where your work history alone does not show enough fit.",
+    ],
+    image: {
+      src: "/guide-images/career-change-resume-guide.webp",
+      alt: "Resume connecting prior work evidence to new career target signals",
+      caption:
+        "A career-change resume should bridge old experience and new role requirements with clear, truthful evidence.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "Pick one target before rewriting",
+        body: [
+          "The biggest career-change resume mistake is trying to sound open to everything. A resume for project coordinator roles, customer success roles, data analyst roles, and virtual assistant roles cannot all emphasize the same evidence.",
+          "Choose one target role or one narrow role family first. Then read three to five job descriptions and list the repeated skills, tools, responsibilities, and outcomes. Your resume should answer that pattern, not every possible path you might consider.",
+        ],
+        bullets: [
+          "Target role name",
+          "Repeated skills from job descriptions",
+          "Tools or certifications employers mention often",
+          "Examples from your history that can prove those requirements",
+        ],
+      },
+      {
+        title: "Translate transferable skills into proof",
+        body: [
+          "Transferable skills are not a loose list of soft skills. They become credible when connected to situations, tools, responsibilities, and outcomes from your past work.",
+          "For example, a teacher moving into customer success might show onboarding, documentation, stakeholder communication, and progress tracking. A retail supervisor moving into operations might show scheduling, inventory, issue escalation, process cleanup, and team coordination.",
+        ],
+        bullets: [
+          "Replace generic phrases like strong communicator with the type of communication you handled.",
+          "Connect old tools to new tools only when the underlying work is similar.",
+          "Show recent learning or projects near the top if your target field needs new technical proof.",
+          "Avoid hiding your career change. Make the link understandable.",
+        ],
+      },
+      {
+        title: "Choose a resume order that explains the change",
+        body: [
+          "Most career changers still use a reverse-chronological resume, but the top sections need to work harder. A short summary, focused skills section, selected projects, and relevant certifications can help the reader understand the direction before they reach older job titles.",
+          "Do not bury the strongest target-role evidence at the bottom. If a certification, portfolio project, volunteer project, bootcamp capstone, or freelance project proves the new direction, give it a clear section.",
+        ],
+        bullets: [
+          "Summary: name the target role and 2-3 proof areas.",
+          "Skills: group target-role skills, not every skill you have ever used.",
+          "Projects or training: show recent evidence for the new field.",
+          "Experience: rewrite bullets to highlight transferable work.",
+        ],
+      },
+      {
+        title: "Career-change resume examples",
+        body: [
+          "Use the table to map old experience to new-role evidence. The wording should stay honest about what you did, but the emphasis changes based on the role you want next.",
+          "A good rewrite does not erase your background. It selects the parts of that background that a hiring manager can connect to the target job.",
+        ],
+        tables: [
+          {
+            title: "Transferable skill mapping",
+            columns: ["Past background", "Target direction", "Resume evidence to highlight"],
+            rows: [
+              [
+                "Teacher",
+                "Customer success",
+                "Onboarded new learners, documented progress, handled parent or stakeholder updates, and explained complex steps clearly.",
+              ],
+              [
+                "Retail supervisor",
+                "Operations coordinator",
+                "Built schedules, tracked inventory issues, handled escalations, coached team members, and improved shift handoffs.",
+              ],
+              [
+                "Call center agent",
+                "Virtual assistant",
+                "Managed high-volume communication, used CRM notes, followed escalation rules, and kept daily task records organized.",
+              ],
+              [
+                "Administrative assistant",
+                "Project coordinator",
+                "Coordinated calendars, prepared status updates, tracked deadlines, organized documents, and followed up with stakeholders.",
+              ],
+              [
+                "Student or fresh graduate",
+                "Entry-level analyst",
+                "Used coursework, spreadsheets, research projects, dashboards, survey findings, or internship reports as proof of analysis skills.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Run a consistency check before applying",
+        body: [
+          "A career-change resume has to pass two tests. Software and recruiters should find the target-role language, and a human reader should understand why your background fits without feeling misled.",
+          "Paste the resume and target job description into ApplyReadyCV. Review missing keywords, but add only terms backed by real training, projects, tools, or experience. Then read the resume aloud and ask whether each section supports the same career direction.",
+        ],
+        bullets: [
+          "Check for a clear target in the summary.",
+          "Make sure skills are backed by projects, training, or job bullets.",
+          "Remove old responsibilities that do not support the new role.",
+          "Keep honest limitations visible instead of trying to fake direct experience.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check career-change fit",
+      href: "/resume-keyword-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description:
+          "Compare your rewritten resume with a target job description.",
+      },
+      {
+        label: "Resume Keywords Guide",
+        href: "/guides/resume-keywords-guide",
+        description:
+          "Use job-description language without stuffing unsupported terms.",
+      },
+      {
+        label: "No Experience CV Guide",
+        href: "/guides/no-experience-cv-guide",
+        description:
+          "Use projects, training, volunteer work, and coursework when direct experience is limited.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should I use a functional resume for a career change?",
+        answer:
+          "Usually a hybrid or reverse-chronological resume is clearer. You can add a strong skills and projects section near the top, but keep dates, employers, and experience easy to follow.",
+      },
+      {
+        question: "Should I hide old job titles?",
+        answer:
+          "No. Keep job titles accurate. Use the bullets under each role to show the parts of the work that connect to the target job.",
+      },
+      {
+        question: "What if I am missing direct experience?",
+        answer:
+          "Add credible bridge evidence such as training, certifications, portfolio projects, volunteer work, internships, or freelance projects. Do not claim experience you have not done.",
+      },
+    ],
+    sources: [
+      {
+        label: "How to Navigate a Midlife Career Change",
+        publisher: "Harvard Mignone Center for Career Success",
+        href: "https://careerservices.fas.harvard.edu/blog/2022/04/06/how-to-navigate-a-midlife-career-change-step-by-step-guide/",
+      },
+      {
+        label: "Resume Formatting and Common Errors",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/resources/resume-formatting/",
+      },
+    ],
+  },
+  {
+    slug: "employment-gap-on-resume",
+    path: "/guides/employment-gap-on-resume",
+    title: "Employment Gap on a Resume: Honest Ways to Explain It",
+    metadataTitle: "Employment Gap on a Resume | ApplyReadyCV",
+    metaDescription:
+      "Learn how to handle an employment gap on a resume with concise wording, relevant evidence, projects, training, and a consistent application story.",
+    seoKeywords: [
+      "employment gap on resume",
+      "resume gap explanation",
+      "career gap resume",
+      "how to explain employment gap",
+      "employment gap resume examples",
+      "resume gap wording",
+    ],
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-07-13",
+    eyebrow: "Employment gaps",
+    intro:
+      "An employment gap does not automatically make a resume weak. The important question is whether the resume gives enough current, relevant proof for the job and handles the gap in a calm, truthful way.",
+    summary: [
+      "Not every short gap needs a detailed explanation on the resume.",
+      "Use brief, neutral wording when context helps the reader understand the timeline.",
+      "Balance the explanation with current proof: skills, projects, training, freelance work, volunteer work, or recent achievements.",
+    ],
+    image: {
+      src: "/guide-images/employment-gap-on-resume.webp",
+      alt: "Resume timeline with a pause and neutral evidence cards for training, care, projects, and review",
+      caption:
+        "Handle a resume gap by keeping the timeline clear and adding relevant proof around it.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "Decide whether the gap needs context",
+        body: [
+          "A one-month or two-month gap between roles often does not need special wording. Longer gaps may benefit from a short explanation, especially if the dates create confusion or if the gap included relevant learning, caregiving, relocation, recovery, freelance work, volunteering, or projects.",
+          "The resume does not need to tell your entire personal story. It should give enough context to keep the reader focused on your fit for the role.",
+        ],
+        bullets: [
+          "Short gap: usually no separate explanation needed.",
+          "Longer gap with relevant activity: consider a short entry.",
+          "Longer gap with private reasons: keep wording broad and professional.",
+          "Recent gap: add current proof so the resume feels active.",
+        ],
+      },
+      {
+        title: "Keep the explanation brief and neutral",
+        body: [
+          "If you explain the gap, use direct language and then move back to evidence. A resume is not the place for a long apology, a defensive paragraph, or private details that do not help the application.",
+          "Choose wording you would be comfortable discussing briefly in an interview. Keep it factual, do not blame previous employers, and do not make claims you cannot support.",
+        ],
+        bullets: [
+          "Career break for family caregiving",
+          "Planned relocation and job search",
+          "Independent coursework and portfolio projects",
+          "Freelance administrative support and client work",
+          "Volunteer coordination and community support",
+        ],
+      },
+      {
+        title: "Show current and relevant evidence",
+        body: [
+          "The best way to reduce concern about a gap is to make the rest of the resume strong. Show that your skills are current, your experience is relevant, and you can step into the target role with realistic proof.",
+          "Work experience does not have to be paid to be useful. Volunteer projects, coursework, certifications, portfolio work, community leadership, and freelance projects can all support your application when they are described honestly.",
+        ],
+        bullets: [
+          "Add recent training only if it relates to the target role.",
+          "Describe projects with tools, scope, and outcomes.",
+          "Keep older work experience concise if it is less relevant.",
+          "Use the skills section to surface current tools and abilities.",
+        ],
+      },
+      {
+        title: "Employment gap wording examples",
+        body: [
+          "The wording below is intentionally plain. Your goal is to make the timeline understandable, not to turn the gap into the main story.",
+          "If the reason is sensitive, keep the resume broad. You can decide later how much to share in a conversation based on the role, country, and your comfort level.",
+        ],
+        tables: [
+          {
+            title: "Neutral gap entries and resume focus",
+            columns: ["Situation", "Possible resume wording", "Evidence to add nearby"],
+            rows: [
+              [
+                "Family caregiving",
+                "Career break for family caregiving, 2024-2025",
+                "Recent coursework, volunteer coordination, scheduling, budgeting, or communication responsibilities if relevant.",
+              ],
+              [
+                "Relocation",
+                "Planned relocation and local job search, 2025",
+                "Availability, local contact details, certifications, and experience that matches the new market.",
+              ],
+              [
+                "Training period",
+                "Independent study in data analysis and spreadsheet reporting, 2025",
+                "Portfolio project, tools used, dashboard, report, or certificate completion.",
+              ],
+              [
+                "Freelance or project work",
+                "Freelance administrative support for small business clients, 2024-2025",
+                "Client tasks, tools, deliverables, communication, and measurable scope where available.",
+              ],
+              [
+                "Health or personal break",
+                "Career break, 2024-2025",
+                "Current readiness signals, recent training, projects, and the most relevant earlier achievements.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Keep the resume and interview story consistent",
+        body: [
+          "After editing, check whether the dates, summary, experience section, and LinkedIn profile tell the same basic story. Inconsistent dates or vague entries can create more concern than the gap itself.",
+          "Use ApplyReadyCV to review completeness, role keywords, and achievement language. Then read the resume from a recruiter's point of view: can the reader see what you can do now, why the target role fits, and how to contact you?",
+        ],
+        bullets: [
+          "Keep date formatting consistent across all roles.",
+          "Do not hide a gap by using misleading dates.",
+          "Prepare a short spoken explanation for interviews.",
+          "Move quickly from the gap to your current skills and evidence.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check resume completeness",
+      href: "/resume-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Checker",
+        href: "/resume-checker",
+        description:
+          "Check whether your resume has enough current proof and completeness signals.",
+      },
+      {
+        label: "No Experience CV Guide",
+        href: "/guides/no-experience-cv-guide",
+        description:
+          "Use nontraditional experience when formal work history is limited.",
+      },
+      {
+        label: "Resume Accomplishment Examples",
+        href: "/guides/resume-accomplishment-examples",
+        description:
+          "Turn project, volunteer, freelance, or work duties into clear proof.",
+      },
+    ],
+    faq: [
+      {
+        question: "Do I have to explain every employment gap on my resume?",
+        answer:
+          "No. Short gaps often do not need a separate explanation. Longer or recent gaps may need brief context if the timeline would otherwise confuse the reader.",
+      },
+      {
+        question: "Should I disclose private health or family details?",
+        answer:
+          "Usually keep the resume broad and professional. Share only what you choose to share and what helps the application. For legal or country-specific questions, get local professional guidance.",
+      },
+      {
+        question: "Can volunteer work or projects help fill a gap?",
+        answer:
+          "Yes, if they are relevant and truthful. Describe the work, tools, scope, and outcomes instead of presenting it as paid employment if it was not paid employment.",
+      },
+    ],
+    sources: [
+      {
+        label: "Resume Formatting and Common Errors",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/resources/resume-formatting/",
+      },
+      {
+        label: "Write a Resume/CV",
+        publisher: "University of Pennsylvania Career Services",
+        href: "https://careerservices.upenn.edu/channels/resume/",
+      },
+    ],
+  },
+  {
+    slug: "one-page-vs-two-page-resume",
+    path: "/guides/one-page-vs-two-page-resume",
+    title: "One-Page vs Two-Page Resume: How to Choose",
+    metadataTitle: "One-Page vs Two-Page Resume | ApplyReadyCV",
+    metaDescription:
+      "Decide between a one-page and two-page resume using relevance, experience depth, readability, job requirements, and practical editing checks.",
+    seoKeywords: [
+      "one page vs two page resume",
+      "should resume be one page",
+      "two page resume",
+      "resume length",
+      "one page resume",
+      "how long should a resume be",
+    ],
+    publishedAt: "2026-07-13",
+    updatedAt: "2026-07-13",
+    eyebrow: "Resume length",
+    intro:
+      "Resume length is not a moral rule. A one-page resume is useful when it keeps the strongest proof easy to scan. A two-page resume is useful when the second page adds relevant evidence that would be harmful to cut.",
+    summary: [
+      "Choose length based on relevance and readability, not a universal rule.",
+      "One page works well for focused, early-career, or role-specific applications.",
+      "Two pages can work when the extra space adds meaningful achievements, projects, credentials, or leadership proof.",
+    ],
+    image: {
+      src: "/guide-images/one-page-vs-two-page-resume.webp",
+      alt: "One-page resume and two-page resume comparison with a balance scale",
+      caption:
+        "The right length is the shortest version that still gives enough relevant proof for the target role.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "There is no universal resume length rule",
+        body: [
+          "The better question is not whether a resume must be one page. The better question is whether every line helps a recruiter understand your fit for the specific role.",
+          "Some early-career resumes become stronger when compressed to one page because weak filler disappears. Some experienced resumes become weaker when forced to one page because important achievements, leadership scope, technical tools, or regulated credentials get removed.",
+        ],
+        bullets: [
+          "Relevance matters more than page count.",
+          "A crowded one-page resume can be harder to read than a clean two-page resume.",
+          "A two-page resume is not an invitation to keep old or repetitive details.",
+          "Employer, school, or application instructions override general advice.",
+        ],
+      },
+      {
+        title: "Use one page when focus is the priority",
+        body: [
+          "A one-page resume often works well for students, fresh graduates, career changers with limited target-role proof, applicants with fewer years of experience, or anyone applying to a role that needs a direct match more than a long history.",
+          "The page should not feel like a compressed wall of text. If keeping one page forces tiny fonts, narrow margins, unclear dates, or missing achievements, the format is hurting readability.",
+        ],
+        bullets: [
+          "You have fewer than 5-7 years of directly relevant experience.",
+          "Your strongest evidence fits without shrinking the design.",
+          "Older roles repeat the same skills and can be summarized.",
+          "The job posting asks for a concise resume or simple upload.",
+        ],
+      },
+      {
+        title: "Use two pages when the second page earns its place",
+        body: [
+          "A two-page resume can be appropriate when the second page contains relevant achievements, technical depth, leadership scope, project outcomes, certifications, publications, regulated credentials, or client work that supports the target role.",
+          "Page two should still be useful if a recruiter skims it quickly. Do not put all important evidence on page one and leave page two as a storage area for old duties.",
+        ],
+        bullets: [
+          "You have substantial directly relevant experience.",
+          "Your field expects project, publication, credential, or technical detail.",
+          "Cutting to one page removes proof the job description clearly asks for.",
+          "The layout remains readable with normal margins, headings, and spacing.",
+        ],
+      },
+      {
+        title: "What to keep, cut, or compress",
+        body: [
+          "Length decisions get easier when you separate evidence from filler. Keep proof that connects to the job. Cut details that are old, repeated, unsupported, or unrelated.",
+          "If you are unsure, make a two-page draft first, then create a one-page version. Compare which version answers the job description more clearly.",
+        ],
+        tables: [
+          {
+            title: "Resume length editing decisions",
+            columns: ["Content type", "Keep", "Cut or compress"],
+            rows: [
+              [
+                "Recent relevant roles",
+                "Achievements, scope, tools, metrics, and responsibilities tied to the target job.",
+                "Daily tasks that every similar role already implies.",
+              ],
+              [
+                "Older roles",
+                "Only the details that prove transferable or target-role skills.",
+                "Long bullet lists from roles that no longer support your direction.",
+              ],
+              [
+                "Skills",
+                "Tools, methods, languages, or certifications that match the job description.",
+                "Generic traits such as hard-working, punctual, or team player without evidence.",
+              ],
+              [
+                "Education",
+                "Degree, certification, coursework, honors, or training that matters for the role.",
+                "Old coursework or school details that do not support the application.",
+              ],
+              [
+                "Projects",
+                "Projects with clear tools, scope, outcome, or portfolio relevance.",
+                "Projects without context, outcome, or connection to the target role.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Test the final length",
+        body: [
+          "After choosing one page or two pages, check whether the final document still works as a job application. It should have readable headings, enough white space, clear dates, strong bullets, and target-role keywords used in truthful context.",
+          "Run the resume through ApplyReadyCV with the job description pasted in. If the one-page version loses important keywords or achievements, reconsider. If the two-page version adds repetition but not relevance, compress it.",
+        ],
+        bullets: [
+          "Can a recruiter understand the target role in 10 seconds?",
+          "Are the strongest achievements visible near the top?",
+          "Does every section support the same application direction?",
+          "Does the document still extract cleanly when checked for ATS readability?",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check resume length and fit",
+      href: "/resume-score-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Score Checker",
+        href: "/resume-score-checker",
+        description:
+          "Review completeness, clarity, achievements, and role fit after editing length.",
+      },
+      {
+        label: "Resume Accomplishment Examples",
+        href: "/guides/resume-accomplishment-examples",
+        description:
+          "Decide which bullets are strong enough to keep.",
+      },
+      {
+        label: "Common CV Mistakes",
+        href: "/guides/common-cv-mistakes",
+        description:
+          "Avoid clutter, repetition, and generic sections that make any length weaker.",
+      },
+    ],
+    faq: [
+      {
+        question: "Is a two-page resume bad?",
+        answer:
+          "No. A two-page resume can be fine when the second page adds relevant proof. It becomes weak when it only adds repetition, old duties, or unrelated detail.",
+      },
+      {
+        question: "Should a fresh graduate use one page?",
+        answer:
+          "Usually yes, unless the application specifically asks for a longer CV or the graduate has unusually relevant projects, publications, clinical work, or credentials.",
+      },
+      {
+        question: "Can ATS software read a two-page resume?",
+        answer:
+          "A two-page resume can be readable if the text is extractable and the structure is simple. The bigger risk is clutter, unclear headings, or unsupported keywords.",
+      },
+    ],
+    sources: [
+      {
+        label: "Resume Formatting and Common Errors",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/resources/resume-formatting/",
+      },
+      {
+        label: "Law School Resume Guidance",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/channels/law-school/",
       },
     ],
   },

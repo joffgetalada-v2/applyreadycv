@@ -208,8 +208,8 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
                 Sources and further reading
               </h2>
               <p className="mt-3 text-sm leading-6 text-slate-600">
-                These sources support the description of applicant tracking
-                systems and the practical formatting guidance in this article.
+                These references support the research and practical guidance
+                used in this article.
               </p>
               <ul className="mt-5 grid gap-3">
                 {guide.sources.map((source) => (

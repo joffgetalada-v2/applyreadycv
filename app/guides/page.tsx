@@ -16,10 +16,11 @@ const guideCategories = [
   {
     title: "Resume checker basics",
     description:
-      "Start here for scoring, summaries, skills, no-experience CVs, tailoring, common mistakes, and no-sign-up review.",
+      "Start here for scoring, summaries, skills, accomplishments, no-experience CVs, tailoring, common mistakes, and no-sign-up review.",
     slugs: [
       "resume-score-checker-guide",
       "how-to-tailor-resume-to-job-description",
+      "resume-accomplishment-examples",
       "resume-summary-examples",
       "resume-skills-section-guide",
       "no-experience-cv-guide",
@@ -36,6 +37,17 @@ const guideCategories = [
       "ats-resume-formatting-tips",
       "how-to-check-if-resume-is-ats-friendly",
       "ats-vs-human-resume-review",
+    ],
+  },
+  {
+    title: "Career decisions and proof",
+    description:
+      "Handle career changes, employment gaps, resume length, and accomplishment evidence with clear, truthful examples.",
+    slugs: [
+      "career-change-resume-guide",
+      "employment-gap-on-resume",
+      "one-page-vs-two-page-resume",
+      "resume-accomplishment-examples",
     ],
   },
   {
@@ -177,6 +189,7 @@ export default function GuidesIndexPage() {
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
               Start with ATS readiness, resume summaries, skills sections,
+              accomplishment bullets, career changes, employment gaps,
               no-experience CVs, formatting, resume keywords, freelance
               applications, remote job CV preparation, and before-and-after CV
               examples. Each guide is written to help you improve a real
@@ -190,7 +203,8 @@ export default function GuidesIndexPage() {
             {[
               "Use clear formatting that works for people and software.",
               "Match job description keywords without stuffing.",
-              "Improve summaries, skills, and entry-level proof.",
+              "Improve summaries, skills, achievements, and entry-level proof.",
+              "Handle career changes, employment gaps, and resume length.",
               "Learn from concrete before-and-after CV examples.",
               "Turn each guide into action with the free checker.",
             ].map((item) => (

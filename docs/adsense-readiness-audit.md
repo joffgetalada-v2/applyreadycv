@@ -6,7 +6,7 @@ Last updated: 2026-07-13
 
 Do not request the final AdSense site review until the current repository version is deployed to the production domain and the account-specific setup below is complete. The production domain was still serving the July 5 deployment during this audit, while the newer `main` deployments were only previews.
 
-The site has a working original browser-based checker, clear navigation, substantial career guidance, HTTPS, canonical URLs, a sitemap, contact information, and core policy pages. The main approval risks were stale production content, overlapping keyword articles, short guides, and a privacy policy that explicitly described an ad-free site. The repository now addresses those content and policy gaps.
+The site has a working original browser-based checker, clear navigation, substantial career guidance, HTTPS, canonical URLs, a sitemap, contact information, and core policy pages. The main approval risks were stale production content, overlapping keyword articles, short guides, and a privacy policy that explicitly described an ad-free site. The repository now addresses those content and policy gaps and adds four more practical guide pages for accomplishment bullets, career changes, employment gaps, and resume length decisions.
 
 Google does not publish a minimum traffic or article count for AdSense. Its published review criteria emphasize original useful content, enough text for a meaningful user experience, clear navigation, crawlability, and compliance.
 
@@ -35,15 +35,18 @@ Google does not publish a minimum traffic or article count for AdSense. Its publ
 
 - Consolidate overlapping pages instead of creating more near-duplicate keyword variants.
 - Refresh priority guides and add page-specific sources where factual system claims are made.
-- Publish one high-quality update at a time: original before-and-after examples, role-specific checklists, and transparent checker methodology are stronger than generic list posts.
+- Publish one high-quality update per week: original before-and-after examples, role-specific checklists, and transparent checker methodology are stronger than generic list posts.
 - Submit the canonical sitemap in Search Console and request indexing for newly deployed or materially updated URLs.
 - Track query impressions, organic clicks, checker completions, guide-to-checker clicks, returning visitors, page RPM, ad viewability, and Core Web Vitals.
 - Promote useful excerpts in relevant communities without raw link drops or incentivized traffic.
 
 ## Verification evidence
 
-- Next.js production build: 61 generated routes, including 25 canonical guide articles.
-- Rendered sitemap crawl: 49 canonical URLs, all HTTP 200.
+- Current local guide inventory: 29 canonical guide articles, 16,146 substantive guide words, 557 average words per guide, and 421 words on the shortest indexable guide.
+- Four new AdSense-support guides were added on July 13, 2026: resume accomplishment examples, career change resume guide, employment gap on resume, and one-page vs two-page resume.
+- Each new guide includes a 1200 x 630 WebP hero image, at least one practical table, FAQ content, sources, and links back to checker workflows.
+- Next.js production build: 65 generated static pages, including 29 canonical guide articles.
+- Rendered sitemap crawl: 53 canonical URLs, all HTTP 200.
 - No broken internal links, duplicate titles, duplicate meta descriptions, missing HTML-page descriptions, or incorrect canonicals.
 - JSON-LD parsed successfully on every sitemap HTML page.
 - Three overlapping guide URLs return permanent redirects and are excluded from the sitemap.

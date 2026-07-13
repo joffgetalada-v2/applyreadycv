@@ -125,6 +125,44 @@ test("indexable guides meet the site's minimum depth floor", () => {
   });
 });
 
+test("new AdSense support guides include depth, images, tables, and checker paths", () => {
+  const flatten = (value: unknown): string => {
+    if (typeof value === "string") return value;
+    if (Array.isArray(value)) return value.map(flatten).join(" ");
+    if (value && typeof value === "object") {
+      return Object.values(value).map(flatten).join(" ");
+    }
+    return "";
+  };
+  const expectedGuides = [
+    "resume-accomplishment-examples",
+    "career-change-resume-guide",
+    "employment-gap-on-resume",
+    "one-page-vs-two-page-resume",
+  ];
+  const guideBySlug = new Map(guidePages.map((guide) => [guide.slug, guide]));
+
+  expectedGuides.forEach((slug) => {
+    const guide = guideBySlug.get(slug);
+    const wordCount = flatten([guide?.intro, guide?.sections, guide?.faq])
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean).length;
+
+    assert.ok(guide, `${slug} should be published`);
+    assert.match(guide?.image?.src ?? "", /^\/guide-images\/.+\.webp$/);
+    assert.ok(
+      guide?.sections.some((section) => (section.tables?.length ?? 0) > 0),
+      `${slug} should include a practical table`,
+    );
+    assert.ok(
+      guide?.relatedLinks.some((link) => /checker/i.test(link.label)),
+      `${slug} should link readers back to a checker workflow`,
+    );
+    assert.ok(wordCount >= 600, `${slug} has only ${wordCount} words`);
+  });
+});
+
 test("consolidated guide aliases are not published as duplicate articles", () => {
   const guideSlugs = new Set(guidePages.map((guide) => guide.slug));
 
