@@ -16,10 +16,11 @@ const guideCategories = [
   {
     title: "Resume checker basics",
     description:
-      "Start here for scoring, summaries, skills, accomplishments, no-experience CVs, tailoring, common mistakes, and no-sign-up review.",
+      "Start here for scoring, summaries, skills, contact details, accomplishments, no-experience CVs, tailoring, common mistakes, and no-sign-up review.",
     slugs: [
       "resume-score-checker-guide",
       "how-to-tailor-resume-to-job-description",
+      "resume-contact-information",
       "resume-accomplishment-examples",
       "resume-summary-examples",
       "resume-skills-section-guide",
@@ -29,11 +30,24 @@ const guideCategories = [
     ],
   },
   {
+    title: "Application documents and profiles",
+    description:
+      "Choose the right document, format the file safely, clean up contact details, add LinkedIn carefully, and align the resume with the cover letter.",
+    slugs: [
+      "cv-vs-resume-difference",
+      "best-resume-file-format-for-ats",
+      "resume-contact-information",
+      "linkedin-url-on-resume",
+      "resume-cover-letter-match",
+    ],
+  },
+  {
     title: "ATS and formatting",
     description:
       "Understand ATS-style checks, formatting risks, score limits, and how software review differs from human review.",
     slugs: [
       "ats-resume-checker-guide",
+      "best-resume-file-format-for-ats",
       "ats-resume-formatting-tips",
       "how-to-check-if-resume-is-ats-friendly",
       "ats-vs-human-resume-review",
@@ -189,8 +203,9 @@ export default function GuidesIndexPage() {
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
               Start with ATS readiness, resume summaries, skills sections,
-              accomplishment bullets, career changes, employment gaps,
-              no-experience CVs, formatting, resume keywords, freelance
+              accomplishment bullets, contact details, LinkedIn profile links,
+              file formats, cover letter alignment, career changes, employment
+              gaps, no-experience CVs, formatting, resume keywords, freelance
               applications, remote job CV preparation, and before-and-after CV
               examples. Each guide is written to help you improve a real
               application and then check it with ApplyReadyCV.
@@ -203,8 +218,9 @@ export default function GuidesIndexPage() {
             {[
               "Use clear formatting that works for people and software.",
               "Match job description keywords without stuffing.",
-              "Improve summaries, skills, achievements, and entry-level proof.",
+              "Improve summaries, skills, contact details, and entry-level proof.",
               "Handle career changes, employment gaps, and resume length.",
+              "Align resume, LinkedIn, file format, and cover letter decisions.",
               "Learn from concrete before-and-after CV examples.",
               "Turn each guide into action with the free checker.",
             ].map((item) => (

@@ -1,0 +1,32 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Resume and cover letter alignment diagram</title>
+  <desc id="desc">A job description connects to a resume and cover letter through shared evidence, keywords, and company motivation.</desc>
+  <rect width="1200" height="630" rx="36" fill="#FFF7ED"/>
+  <text x="90" y="94" fill="#7C2D12" font-family="Arial, sans-serif" font-size="34" font-weight="900">Resume and cover letter match</text>
+  <text x="90" y="135" fill="#7C2D12" font-family="Arial, sans-serif" font-size="20">Use the same evidence, but give each document a different job.</text>
+  <rect x="95" y="205" width="285" height="290" rx="28" fill="#FFFFFF" stroke="#FED7AA" stroke-width="3"/>
+  <rect x="457" y="175" width="285" height="350" rx="28" fill="#FFFFFF" stroke="#FDBA74" stroke-width="4"/>
+  <rect x="820" y="205" width="285" height="290" rx="28" fill="#FFFFFF" stroke="#FED7AA" stroke-width="3"/>
+  <text x="135" y="260" fill="#9A3412" font-family="Arial, sans-serif" font-size="28" font-weight="900">Job post</text>
+  <text x="500" y="230" fill="#9A3412" font-family="Arial, sans-serif" font-size="28" font-weight="900">Resume</text>
+  <text x="860" y="260" fill="#9A3412" font-family="Arial, sans-serif" font-size="28" font-weight="900">Cover letter</text>
+  <g fill="#FED7AA">
+    <rect x="135" y="305" width="190" height="14" rx="7"/>
+    <rect x="135" y="342" width="215" height="14" rx="7"/>
+    <rect x="135" y="379" width="165" height="14" rx="7"/>
+    <rect x="500" y="275" width="190" height="14" rx="7"/>
+    <rect x="500" y="314" width="215" height="14" rx="7"/>
+    <rect x="500" y="353" width="165" height="14" rx="7"/>
+    <rect x="500" y="392" width="205" height="14" rx="7"/>
+    <rect x="500" y="431" width="150" height="14" rx="7"/>
+    <rect x="860" y="305" width="190" height="14" rx="7"/>
+    <rect x="860" y="342" width="215" height="14" rx="7"/>
+    <rect x="860" y="379" width="165" height="14" rx="7"/>
+  </g>
+  <path d="M390 350h55" stroke="#F97316" stroke-width="8" stroke-linecap="round"/>
+  <path d="M430 322l30 28-30 28" stroke="#F97316" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M752 350h55" stroke="#F97316" stroke-width="8" stroke-linecap="round"/>
+  <path d="M792 322l30 28-30 28" stroke="#F97316" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="355" y="545" width="490" height="48" rx="24" fill="#FFEDD5"/>
+  <text x="402" y="576" fill="#9A3412" font-family="Arial, sans-serif" font-size="20" font-weight="800">Same fit story, different proof depth</text>
+</svg>

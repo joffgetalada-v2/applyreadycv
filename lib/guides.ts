@@ -65,7 +65,7 @@ export const guidesIndex = {
   title: "Resume & CV Guides",
   metadataTitle: "Resume & CV Guides | ApplyReadyCV",
   metaDescription:
-    "Read practical resume and CV guides for free checker basics, ATS formatting, keywords, remote jobs, freelance profiles, Philippines applications, and no-sign-up review.",
+    "Read practical resume and CV guides for checker basics, ATS file formats, keywords, LinkedIn URLs, cover letters, remote jobs, freelance profiles, and local applications.",
   seoKeywords: [
     "resume guides",
     "CV guides",
@@ -102,6 +102,11 @@ export const guidesIndex = {
     "career change resume guide",
     "employment gap on resume",
     "one page vs two page resume",
+    "CV vs resume",
+    "best resume file format for ATS",
+    "resume contact information",
+    "LinkedIn URL on resume",
+    "resume and cover letter match",
   ],
 };
 
@@ -4459,6 +4464,906 @@ const allGuidePages: GuidePage[] = [
         label: "Law School Resume Guidance",
         publisher: "Yale Office of Career Strategy",
         href: "https://ocs.yale.edu/channels/law-school/",
+      },
+    ],
+  },
+  {
+    slug: "cv-vs-resume-difference",
+    path: "/guides/cv-vs-resume-difference",
+    title: "CV vs Resume: Difference, When to Use Each, and How to Adapt",
+    metadataTitle: "CV vs Resume Difference Guide | ApplyReadyCV",
+    metaDescription:
+      "Learn the practical CV vs resume difference, when employers expect each document, and how to adapt your experience for job, academic, or research applications.",
+    seoKeywords: [
+      "CV vs resume",
+      "CV resume difference",
+      "difference between CV and resume",
+      "when to use a CV",
+      "when to use a resume",
+      "CV checker",
+      "resume checker",
+    ],
+    publishedAt: "2026-07-28",
+    updatedAt: "2026-07-28",
+    eyebrow: "CV and resume basics",
+    intro:
+      "People use the words CV and resume differently depending on country, industry, and application type. The safest approach is to read the job instructions first, then shape the document around the evidence the reviewer needs.",
+    summary: [
+      "A resume is usually shorter and focused on the role you want now.",
+      "A CV is often broader and may include academic, research, publication, presentation, or credential details.",
+      "The best document is the one that matches the employer's requested format and proves the target role clearly.",
+    ],
+    image: {
+      src: "/guide-images/cv-vs-resume-difference.svg",
+      alt: "CV and resume comparison showing a focused resume and a longer credentials-based CV",
+      caption:
+        "Use a focused resume for most job applications and a fuller CV when the application needs academic, research, or credential detail.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "The practical difference between a CV and a resume",
+        body: [
+          "A resume is usually a focused job application document. It highlights the education, skills, projects, and work history that best match one role or role family. A strong resume leaves out details that do not help the current application.",
+          "A CV can be broader. In academic, research, medical, scientific, and some international contexts, a CV may include publications, presentations, research work, teaching, grants, awards, licenses, and references. In some countries, CV simply means the same thing many employers call a resume.",
+        ],
+        bullets: [
+          "Resume: shorter, targeted, role-specific, often one or two pages.",
+          "CV: broader, credential-focused, sometimes longer when the field expects detail.",
+          "International usage: some job posts use CV to mean a standard job resume.",
+          "Application rule: follow the employer's document request before applying generic advice.",
+        ],
+      },
+      {
+        title: "When a resume is usually the better fit",
+        body: [
+          "Use a resume for most private-sector, nonprofit, government, remote, freelance, customer support, admin, operations, marketing, sales, design, and technology job applications unless the posting specifically asks for a CV.",
+          "A resume should make the target role obvious quickly. It should not be a lifetime record. Select the proof that helps the reviewer understand your fit, then remove old, repeated, or unrelated details that make the document harder to scan.",
+        ],
+        bullets: [
+          "You are applying to a normal job posting or employer portal.",
+          "The posting asks for a resume or one-page application document.",
+          "Your work history needs tailoring to one role direction.",
+          "You need a cleaner version for ATS-style parsing and recruiter scanning.",
+        ],
+      },
+      {
+        title: "When a CV is usually the better fit",
+        body: [
+          "Use a CV when the application asks for detailed credentials, especially in academic, research, graduate school, clinical, grant, fellowship, or teaching contexts. In those cases, cutting everything to one page can remove important evidence.",
+          "A CV still needs structure. Longer does not mean unedited. Put the most relevant sections earlier, keep headings consistent, and use enough detail for the reader to evaluate your background without hunting for the basics.",
+        ],
+        bullets: [
+          "Academic roles, research positions, fellowships, grants, or graduate programs.",
+          "Applications that request publications, presentations, teaching, or references.",
+          "Roles where licenses, certifications, clinical work, or research outputs matter.",
+          "Countries or employers that use the word CV for normal job applications.",
+        ],
+      },
+      {
+        title: "How to convert a CV into a job resume",
+        body: [
+          "Start with the job description. Mark the skills, tools, qualifications, responsibilities, and outcomes that truly match your background. Then move only the strongest matching evidence into the resume.",
+          "Do not delete your full CV. Keep it as a source document. Build a separate resume version for each target role family so the final document feels deliberate instead of crowded.",
+        ],
+        tables: [
+          {
+            title: "CV to resume editing map",
+            columns: ["CV section", "Resume decision", "Reason"],
+            rows: [
+              [
+                "Publications and presentations",
+                "Keep only the most relevant items or summarize them.",
+                "Most job reviewers need the takeaway, not a complete academic record.",
+              ],
+              [
+                "Research projects",
+                "Translate methods, tools, data, collaboration, and outcomes into role language.",
+                "Employers need to see how research experience maps to the job.",
+              ],
+              [
+                "Teaching or training",
+                "Show communication, curriculum, mentoring, or facilitation proof.",
+                "These details can support leadership, support, operations, or enablement roles.",
+              ],
+              [
+                "Long credential lists",
+                "Keep credentials that the posting requests or strongly values.",
+                "Unrelated credentials can distract from the target role.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Check the final document before sending",
+        body: [
+          "After you choose CV or resume, run the document through ApplyReadyCV with the job description pasted in. The checker can help you find missing keywords, weak sections, unclear achievements, and formatting issues before you upload the file.",
+          "The checker cannot decide which document an employer wants. It can help you evaluate whether the chosen document is complete, readable, truthful, and aligned with the role.",
+        ],
+        bullets: [
+          "Confirm the employer's requested document type.",
+          "Use consistent headings, dates, and contact details.",
+          "Tailor the summary, skills, and first page to the target role.",
+          "Keep a complete CV and a separate focused resume version.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check your CV or resume",
+      href: "/cv-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "CV Checker",
+        href: "/cv-checker",
+        description: "Review a CV or resume for clarity, keywords, and completeness.",
+      },
+      {
+        label: "One-Page vs Two-Page Resume",
+        href: "/guides/one-page-vs-two-page-resume",
+        description: "Decide how long your resume should be for a specific application.",
+      },
+      {
+        label: "Career Change Resume Guide",
+        href: "/guides/career-change-resume-guide",
+        description: "Turn older or broader experience into relevant proof for a new direction.",
+      },
+    ],
+    faq: [
+      {
+        question: "Is a CV always longer than a resume?",
+        answer:
+          "Not always. In some countries, CV simply means a job application resume. In academic and research contexts, a CV is often longer because it includes publications, presentations, credentials, and research details.",
+      },
+      {
+        question: "Should I send both a CV and a resume?",
+        answer:
+          "Send what the employer asks for. If the application allows only one upload, choose the document type requested in the posting and make it targeted to that opportunity.",
+      },
+      {
+        question: "Can ApplyReadyCV check both CVs and resumes?",
+        answer:
+          "Yes. You can paste or upload either document. The feedback is practical guidance, not a guarantee of ATS approval or hiring results.",
+      },
+    ],
+    sources: [
+      {
+        label: "Create a Resume/CV or Cover Letter",
+        publisher: "Harvard Mignone Center for Career Success",
+        href: "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+      },
+      {
+        label: "Resumes",
+        publisher: "Berkeley Career Engagement",
+        href: "https://career.berkeley.edu/prepare-for-success/resumes/",
+      },
+      {
+        label: "Creating a STEM Curriculum Vitae",
+        publisher: "University of Pennsylvania Career Services",
+        href: "https://careerservices.upenn.edu/stemcv/",
+      },
+    ],
+  },
+  {
+    slug: "best-resume-file-format-for-ats",
+    path: "/guides/best-resume-file-format-for-ats",
+    title: "Best Resume File Format for ATS: PDF, DOCX, or TXT?",
+    metadataTitle: "Best Resume File Format for ATS | ApplyReadyCV",
+    metaDescription:
+      "Compare PDF, DOCX, and TXT resume formats for ATS applications, learn when each format is safer, and check whether your resume text extracts cleanly.",
+    seoKeywords: [
+      "best resume file format for ATS",
+      "PDF or DOCX resume",
+      "ATS resume format",
+      "resume file format",
+      "ATS friendly PDF",
+      "DOCX resume for ATS",
+      "resume formatting checker",
+    ],
+    publishedAt: "2026-07-28",
+    updatedAt: "2026-07-28",
+    eyebrow: "ATS file format",
+    intro:
+      "The best resume file format is the one the employer asks for. When the posting gives no instruction, choose a format that keeps your text selectable, readable, and easy to parse.",
+    summary: [
+      "Follow the employer's upload instructions before any general resume format advice.",
+      "PDF can preserve layout, DOCX can work well for many parsers, and TXT is useful for testing plain-text readability.",
+      "The biggest risk is not the extension alone. It is hidden text, scrambled order, images, text boxes, tables, or headers that do not extract correctly.",
+    ],
+    image: {
+      src: "/guide-images/best-resume-file-format-for-ats.svg",
+      alt: "PDF, DOCX, and TXT resume file formats flowing into an ATS parser",
+      caption:
+        "Check file instructions first, then test whether the resume text remains readable after extraction.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "Start with the employer's instructions",
+        body: [
+          "If the application asks for PDF, upload PDF. If it asks for DOCX, upload DOCX. If it restricts file types, do not fight the form. Employer instructions matter more than general internet advice because the employer knows the system they are using.",
+          "When there is no instruction, consider how the file will be read. A resume that looks polished but extracts poorly can lose names, dates, skills, or job titles. The safest format is the one that keeps the important content readable in the upload process.",
+        ],
+        bullets: [
+          "Read the upload field and job posting before exporting the file.",
+          "Avoid older DOC files unless the employer specifically accepts them.",
+          "Keep a PDF and DOCX version ready so you can match instructions quickly.",
+          "Paste text into a checker or plain-text editor to inspect extraction order.",
+        ],
+      },
+      {
+        title: "PDF vs DOCX vs TXT",
+        body: [
+          "PDF is useful when you want layout stability, but a PDF made from images or complex design can be hard to parse. DOCX is useful when the application system accepts editable documents and the resume uses simple formatting. TXT is not usually your final upload format, but it is excellent for checking whether the resume still makes sense as plain text.",
+          "The practical test is simple: if copied or extracted text reads in the right order, with contact details and headings intact, the file is more likely to be usable by both systems and people.",
+        ],
+        tables: [
+          {
+            title: "Resume file format comparison",
+            columns: ["Format", "Useful when", "Watch for"],
+            rows: [
+              [
+                "PDF",
+                "The employer accepts PDF and you want the layout to stay stable.",
+                "Scanned PDFs, image-only text, unusual columns, and hidden contact details.",
+              ],
+              [
+                "DOCX",
+                "The employer requests Word files or the portal parses DOCX well.",
+                "Headers, footers, text boxes, graphics, and heavy tables.",
+              ],
+              [
+                "TXT",
+                "You want to test whether the resume is readable without design.",
+                "Plain text may not preserve the final visual layout for human review.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Formatting choices that survive parsing",
+        body: [
+          "Most ATS-friendly formatting is plain: text-based contact details, standard section labels, clear dates, simple bullets, and a reading order that still works without columns. This does not mean your resume must be ugly. It means the important evidence should not depend on design tricks.",
+          "If your name is in an image, skills are only icons, or dates sit in a decorative sidebar, a parser may miss them. Use design as support, not as the only place where important information exists.",
+        ],
+        bullets: [
+          "Use normal headings such as Experience, Skills, Education, Projects, and Certifications.",
+          "Keep names, job titles, employers, dates, and contact details as selectable text.",
+          "Use standard bullets instead of icons for key achievements.",
+          "Avoid putting critical information only in headers, footers, text boxes, or images.",
+        ],
+      },
+      {
+        title: "How to test your resume before uploading",
+        body: [
+          "Open the file, copy all text, and paste it into a plain text editor or ApplyReadyCV. If the text appears out of order, missing, duplicated, or full of strange characters, simplify the design before applying.",
+          "Then paste the job description into the checker. A format test tells you whether the resume can be read. A keyword and evidence check tells you whether the content matches the job.",
+        ],
+        bullets: [
+          "Copy and paste the full resume text.",
+          "Confirm the first lines show your name and contact details.",
+          "Scan section order from top to bottom.",
+          "Check whether dates, job titles, and bullets remain connected.",
+          "Run a job-description match after the text looks readable.",
+        ],
+      },
+      {
+        title: "File naming and version control",
+        body: [
+          "A clean file name helps you avoid upload mistakes. Use your name, target role, and date or version. Avoid vague names such as resume-final-final or files with another employer's name when applying elsewhere.",
+          "Keep your source DOCX, exported PDF, and a plain-text extraction test. That small workflow makes it easier to adapt your resume for future roles without rebuilding from scratch.",
+        ],
+        bullets: [
+          "Use a file name such as Jordan-Santos-Customer-Support-Resume.pdf.",
+          "Create separate versions for different role families.",
+          "Do not reuse a file name with the wrong company or role.",
+          "Store the editable source file before exporting the final version.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check ATS formatting",
+      href: "/ats-resume-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "ATS Resume Checker",
+        href: "/ats-resume-checker",
+        description: "Test readability, structure, keywords, and common ATS-style risks.",
+      },
+      {
+        label: "ATS Resume Formatting Tips",
+        href: "/guides/ats-resume-formatting-tips",
+        description: "Review section labels, bullets, and layout choices that reduce parsing issues.",
+      },
+      {
+        label: "How to Check if a Resume Is ATS Friendly",
+        href: "/guides/how-to-check-if-resume-is-ats-friendly",
+        description: "Use a practical pre-upload checklist before sending applications.",
+      },
+    ],
+    faq: [
+      {
+        question: "Is PDF or DOCX better for ATS?",
+        answer:
+          "Use the format the employer requests. If no format is specified, both PDF and DOCX can work when the document uses clean, selectable text and simple structure.",
+      },
+      {
+        question: "Should I upload a TXT resume?",
+        answer:
+          "Usually no, unless the employer requests it. TXT is most useful as a test to see whether your resume text still reads in the right order.",
+      },
+      {
+        question: "Can a designed resume still be ATS friendly?",
+        answer:
+          "Yes, if the important content remains selectable, logically ordered, and easy to extract. Avoid relying on images, icons, text boxes, or headers for critical details.",
+      },
+    ],
+    sources: [
+      {
+        label: "Resumes",
+        publisher: "Berkeley Career Engagement",
+        href: "https://career.berkeley.edu/prepare-for-success/resumes/",
+      },
+      {
+        label: "Optimizing Your Resume for AI Scanners",
+        publisher: "University of Pennsylvania Career Services",
+        href: "https://careerservices.upenn.edu/blog/2024/10/08/optimizing-your-resume-for-ai-scanners/",
+      },
+      {
+        label: "Resume Formatting and Common Errors",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/resources/resume-formatting/",
+      },
+    ],
+  },
+  {
+    slug: "resume-contact-information",
+    path: "/guides/resume-contact-information",
+    title: "Resume Contact Information: What to Include and Leave Out",
+    metadataTitle: "Resume Contact Information Guide | ApplyReadyCV",
+    metaDescription:
+      "Learn what contact information to put on a resume, what to leave out, and how to make your header readable for recruiters and ATS-style systems.",
+    seoKeywords: [
+      "resume contact information",
+      "what contact information on resume",
+      "resume header examples",
+      "resume phone email LinkedIn",
+      "should I put address on resume",
+      "resume contact details",
+    ],
+    publishedAt: "2026-07-28",
+    updatedAt: "2026-07-28",
+    eyebrow: "Resume header",
+    intro:
+      "Your resume contact section has one job: help the right reviewer contact you without forcing them to search. It should be simple, readable, professional, and careful with personal information.",
+    summary: [
+      "Include your name, professional email, reliable phone number, and useful professional links.",
+      "City or region can help when location matters, but a full street address is often unnecessary.",
+      "Leave out sensitive personal details that do not help the application.",
+    ],
+    image: {
+      src: "/guide-images/resume-contact-information.svg",
+      alt: "Resume header card showing professional email, phone, location, LinkedIn URL, portfolio link, and privacy reminders",
+      caption:
+        "A strong header makes the necessary contact details obvious and avoids unnecessary personal information.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "What to include in a resume header",
+        body: [
+          "At minimum, include your name, a professional email address, and a phone number you actually check. Add a city, region, LinkedIn URL, portfolio, or professional website only when it supports the job search.",
+          "Keep the header as selectable text. If your contact details sit inside an image or decorative icon row, a parser may miss them and a recruiter may have to work harder than necessary.",
+        ],
+        bullets: [
+          "Full professional name.",
+          "Professional email address.",
+          "Reliable phone number with country code when useful.",
+          "City, state, province, or country when location matters.",
+          "LinkedIn, portfolio, GitHub, or website when relevant and updated.",
+        ],
+      },
+      {
+        title: "What to leave out",
+        body: [
+          "Do not include details that are unnecessary, sensitive, or likely to distract from your qualifications. Rules vary by country and role, but for many job applications, the resume does not need a full street address, marital status, religion, age, passport number, national ID, or personal photo.",
+          "If a local application requires a specific detail later, provide it through the employer's secure form instead of putting it in every resume version.",
+        ],
+        bullets: [
+          "Full home address unless the employer specifically needs it.",
+          "Birth date, age, marital status, religion, or family details.",
+          "Government ID numbers or passport information.",
+          "Personal photo unless it is expected in your market and role.",
+          "Unprofessional email addresses or inactive social profiles.",
+        ],
+      },
+      {
+        title: "Contact information examples",
+        body: [
+          "A strong header is not complicated. It uses consistent separators, readable spacing, and links that lead to pages you are comfortable showing an employer.",
+          "If you apply across countries or time zones, add enough location context to reduce confusion. If you apply locally, city and region are often enough unless the posting asks for more.",
+        ],
+        tables: [
+          {
+            title: "Resume header examples",
+            columns: ["Situation", "Header detail to include", "Why it helps"],
+            rows: [
+              [
+                "Local job application",
+                "Name, email, phone, city or region.",
+                "Shows contact path and practical location fit without oversharing.",
+              ],
+              [
+                "Remote role",
+                "Name, email, phone, country or time zone, LinkedIn or portfolio.",
+                "Helps reviewers understand communication context and online proof.",
+              ],
+              [
+                "Developer or designer",
+                "Name, email, phone, LinkedIn, GitHub or portfolio.",
+                "Gives a path to work samples when the role depends on them.",
+              ],
+              [
+                "Fresh graduate",
+                "Name, email, phone, city, LinkedIn if updated.",
+                "Keeps the header professional while the rest of the resume proves skills.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Make links useful before adding them",
+        body: [
+          "A link is useful only if it supports the application. Before adding LinkedIn, GitHub, a portfolio, or a website, open it in a private browser window and check what an employer can actually see.",
+          "Make sure names, job titles, dates, projects, and skills do not conflict with the resume. Small inconsistencies can create avoidable doubt.",
+        ],
+        bullets: [
+          "Use a clean LinkedIn URL if possible.",
+          "Check that the profile is visible enough for a recruiter.",
+          "Remove broken portfolio links.",
+          "Update old job titles, dates, or skills that conflict with the resume.",
+          "Do not link to personal accounts that weaken your professional story.",
+        ],
+      },
+      {
+        title: "Run a final readability check",
+        body: [
+          "Paste the resume into ApplyReadyCV and confirm the contact section is still visible in the extracted text. Then check whether the rest of the document has clear sections, useful role keywords, and enough proof for the target job.",
+          "A clean header will not carry a weak resume, but a messy header can create friction before anyone gets to your experience.",
+        ],
+        bullets: [
+          "Your name appears first or near the top.",
+          "Email and phone are spelled correctly.",
+          "Links are current and open correctly.",
+          "Location details match the job search context.",
+          "No sensitive details appear by accident.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check resume contact details",
+      href: "/resume-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Checker",
+        href: "/resume-checker",
+        description: "Check contact details, completeness, sections, and job fit.",
+      },
+      {
+        label: "Local Job CV Checker",
+        href: "/local-job-cv-checker",
+        description: "Review location, availability, education, and local application details.",
+      },
+      {
+        label: "LinkedIn URL on Resume",
+        href: "/guides/linkedin-url-on-resume",
+        description: "Decide whether your LinkedIn profile is ready to list in the header.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should I put my full address on my resume?",
+        answer:
+          "Often no. City and region are usually enough unless the employer specifically asks for a full address or the location detail is important for the role.",
+      },
+      {
+        question: "Should I include a photo on my resume?",
+        answer:
+          "It depends on the country and role. For many applications, a photo is not needed and can distract from qualifications. Follow local norms and employer instructions.",
+      },
+      {
+        question: "Should my LinkedIn URL be in the contact section?",
+        answer:
+          "Yes, if the profile is updated, professional, visible enough, and consistent with the resume.",
+      },
+    ],
+    sources: [
+      {
+        label: "Resumes",
+        publisher: "Berkeley Career Engagement",
+        href: "https://career.berkeley.edu/prepare-for-success/resumes/",
+      },
+      {
+        label: "Resume Formatting and Common Errors",
+        publisher: "Yale Office of Career Strategy",
+        href: "https://ocs.yale.edu/resources/resume-formatting/",
+      },
+    ],
+  },
+  {
+    slug: "linkedin-url-on-resume",
+    path: "/guides/linkedin-url-on-resume",
+    title: "LinkedIn URL on Resume: Where to Put It and What to Check",
+    metadataTitle: "LinkedIn URL on Resume Guide | ApplyReadyCV",
+    metaDescription:
+      "Learn when to include a LinkedIn URL on your resume, where to place it, how to clean it up, and what to check before employers view your profile.",
+    seoKeywords: [
+      "LinkedIn URL on resume",
+      "LinkedIn profile on resume",
+      "where to put LinkedIn on resume",
+      "custom LinkedIn URL",
+      "resume LinkedIn link",
+      "LinkedIn resume header",
+    ],
+    publishedAt: "2026-07-28",
+    updatedAt: "2026-07-28",
+    eyebrow: "LinkedIn and resume",
+    intro:
+      "A LinkedIn URL can strengthen a resume when it gives employers a clean path to current professional proof. It can also create friction if the profile is private, outdated, inconsistent, or cluttered.",
+    summary: [
+      "Put LinkedIn in the resume header only when the profile supports the application.",
+      "Use a clean public profile URL and check what non-connections can see.",
+      "Make the resume and LinkedIn profile consistent on names, roles, dates, skills, and target direction.",
+    ],
+    image: {
+      src: "/guide-images/linkedin-url-on-resume.svg",
+      alt: "Resume header with LinkedIn URL connected to a public profile checklist",
+      caption:
+        "Before listing LinkedIn on a resume, check the URL, public visibility, headline, experience, and outdated claims.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "When to include LinkedIn on a resume",
+        body: [
+          "Include LinkedIn when your profile makes the application stronger. This is common for professional, remote, freelance, technical, marketing, operations, admin, customer success, and leadership roles where recruiters may look for extra context.",
+          "Skip it or update it first if the profile is empty, inconsistent, inactive in a way that hurts trust, or shows a career direction that conflicts with the role you are applying for.",
+        ],
+        bullets: [
+          "Include it when the profile is current and professional.",
+          "Include it when it adds projects, recommendations, portfolio links, or role context.",
+          "Update it first if old roles, dates, or titles conflict with the resume.",
+          "Skip it when it exposes personal information you do not want employers to review.",
+        ],
+      },
+      {
+        title: "Where to put the LinkedIn URL",
+        body: [
+          "Place the LinkedIn URL in the resume header near your email, phone, city, portfolio, or website. Do not bury it in the footer or a decorative area that may not extract well.",
+          "Use a readable format. A full URL is often safer than only writing LinkedIn because it remains useful if the resume is printed, converted, or copied into another system.",
+        ],
+        bullets: [
+          "Header line: Name | Email | Phone | City | LinkedIn URL.",
+          "Use a clean URL that starts with linkedin.com/in/ when available.",
+          "Avoid long tracking links or copied URLs with unnecessary parameters.",
+          "Check that the link works after exporting to PDF.",
+        ],
+      },
+      {
+        title: "Clean up the public profile before linking",
+        body: [
+          "A custom LinkedIn URL is easier to read and share. LinkedIn allows members to view and manage public profile URLs, but availability and change limits apply. Choose a version tied to your name or professional brand when possible.",
+          "Also check public visibility. Some profile sections may be hidden from people who are not signed in or connected. Open the profile from a private browser session so you can see what an employer might see.",
+        ],
+        bullets: [
+          "Confirm the public URL works.",
+          "Customize the URL if a clean version is available.",
+          "Review public visibility settings.",
+          "Update headline, About, Experience, Skills, and portfolio links.",
+          "Remove outdated or unsupported claims.",
+        ],
+      },
+      {
+        title: "Make LinkedIn and the resume tell the same story",
+        body: [
+          "The resume should be the focused application document. LinkedIn can give broader context, but it should not contradict the resume. If your resume says customer support specialist and LinkedIn says aspiring data analyst, the reader may not understand your current direction.",
+          "Consistency does not mean copying every bullet. It means the same person, timeline, skills, and target direction are visible across both places.",
+        ],
+        tables: [
+          {
+            title: "LinkedIn and resume consistency check",
+            columns: ["Item", "Check", "Fix if needed"],
+            rows: [
+              [
+                "Name",
+                "Same professional name or an explainable variation.",
+                "Use one consistent version across resume, LinkedIn, and email.",
+              ],
+              [
+                "Headline",
+                "Matches the target role or broad role family.",
+                "Rewrite vague or outdated headlines before applying.",
+              ],
+              [
+                "Experience dates",
+                "No unexplained conflicts with the resume.",
+                "Update dates or clarify contract, freelance, or part-time work.",
+              ],
+              [
+                "Skills",
+                "Important resume keywords also appear on the profile when truthful.",
+                "Add supported skills and remove old terms that no longer fit.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Use the checker after updating the header",
+        body: [
+          "After adding LinkedIn, run the resume through ApplyReadyCV. Confirm the link appears in the extracted text and that the resume still scores well for completeness, job-description keywords, achievements, and application fit.",
+          "A LinkedIn URL is a support signal. It does not replace strong resume evidence, and it should not be used to hide missing proof in the actual resume.",
+        ],
+        bullets: [
+          "The LinkedIn URL appears near other contact details.",
+          "The resume remains easy to scan without clicking the link.",
+          "Profile dates and role direction match the application.",
+          "Portfolio links are relevant, current, and professional.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check your resume header",
+      href: "/resume-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Contact Information",
+        href: "/guides/resume-contact-information",
+        description: "Decide what belongs in your resume header and what to leave out.",
+      },
+      {
+        label: "Resume Checker",
+        href: "/resume-checker",
+        description: "Review contact details, completeness, keywords, and clarity.",
+      },
+      {
+        label: "Freelance CV Examples",
+        href: "/guides/freelance-cv-examples",
+        description: "Use project and portfolio proof when freelance links matter.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should I include LinkedIn if my profile is not updated?",
+        answer:
+          "Update it first or leave it out. An outdated profile can weaken trust if it conflicts with the resume or target role.",
+      },
+      {
+        question: "Is a custom LinkedIn URL required?",
+        answer:
+          "No, but a clean custom URL is easier to read and share. Use it if available and make sure it still opens correctly.",
+      },
+      {
+        question: "Can LinkedIn replace a portfolio link?",
+        answer:
+          "Usually no. LinkedIn can support your profile, but designers, developers, writers, marketers, and freelancers may still need a direct portfolio or project link.",
+      },
+    ],
+    sources: [
+      {
+        label: "Find your LinkedIn public profile URL",
+        publisher: "LinkedIn Help",
+        href: "https://www.linkedin.com/help/linkedin/answer/a522735",
+      },
+      {
+        label: "Manage your public profile URL",
+        publisher: "LinkedIn Help",
+        href: "https://www.linkedin.com/help/linkedin/answer/a542685/manage-your-public-profile-url?lang=en",
+      },
+      {
+        label: "Control your public LinkedIn profile",
+        publisher: "LinkedIn Help",
+        href: "https://www.linkedin.com/help/linkedin/answer/a528138",
+      },
+      {
+        label: "Resumes",
+        publisher: "Berkeley Career Engagement",
+        href: "https://career.berkeley.edu/prepare-for-success/resumes/",
+      },
+    ],
+  },
+  {
+    slug: "resume-cover-letter-match",
+    path: "/guides/resume-cover-letter-match",
+    title: "Resume and Cover Letter Match: How to Make Them Work Together",
+    metadataTitle: "Resume and Cover Letter Match Guide | ApplyReadyCV",
+    metaDescription:
+      "Learn how to align your resume and cover letter with the same job description while keeping each document useful, specific, and non-repetitive.",
+    seoKeywords: [
+      "resume and cover letter match",
+      "cover letter and resume",
+      "tailor resume and cover letter",
+      "resume cover letter alignment",
+      "job description cover letter",
+      "application materials checklist",
+    ],
+    publishedAt: "2026-07-28",
+    updatedAt: "2026-07-28",
+    eyebrow: "Application alignment",
+    intro:
+      "A resume and cover letter should support the same application story. The resume proves fit with scannable evidence. The cover letter explains why that evidence matters for this employer and role.",
+    summary: [
+      "Use the same job description to tailor both documents.",
+      "Do not repeat the resume line by line in the cover letter.",
+      "Make the resume keyword-aligned and the cover letter specific to the company, role, and evidence.",
+    ],
+    image: {
+      src: "/guide-images/resume-cover-letter-match.svg",
+      alt: "Job description connected to a resume and cover letter through shared evidence and role keywords",
+      caption:
+        "The resume and cover letter should use the same fit story while doing different jobs in the application.",
+      width: 1200,
+      height: 630,
+    },
+    sections: [
+      {
+        title: "Give each document a different job",
+        body: [
+          "The resume should make your relevant experience easy to scan. It needs clear headings, role keywords, tools, achievements, dates, education, and proof that connects to the posting.",
+          "The cover letter should not retell every resume bullet. It should introduce your fit, explain your interest in the role or organization, and connect one or two pieces of evidence to what the employer needs.",
+        ],
+        bullets: [
+          "Resume: evidence, keywords, scope, achievements, and chronology.",
+          "Cover letter: motivation, context, selected proof, and role-specific connection.",
+          "Both: truthful claims, clean writing, and direct alignment with the job description.",
+          "Neither: generic filler, unsupported claims, or copied job-post language without evidence.",
+        ],
+      },
+      {
+        title: "Start with the job description",
+        body: [
+          "Before editing either document, mark the role's repeated skills, tools, responsibilities, outcomes, and required qualifications. Then choose the evidence from your background that most directly answers those needs.",
+          "Use the resume to show the evidence in bullet form. Use the cover letter to explain the strongest match in a short narrative. This keeps the application consistent without making both documents identical.",
+        ],
+        bullets: [
+          "Highlight hard skills, tools, certifications, and core responsibilities.",
+          "Identify one or two business problems the role needs to solve.",
+          "Choose matching achievements, projects, coursework, client work, or volunteer proof.",
+          "Remove claims from either document if you cannot support them.",
+        ],
+      },
+      {
+        title: "Map proof across both documents",
+        body: [
+          "A simple mapping table prevents scattered application materials. For each important job requirement, decide where it appears in the resume and how, if at all, the cover letter expands on it.",
+          "Not every requirement needs cover letter space. Save the letter for the proof that benefits from context: a career change, a project that shows fit, a local connection, a remote work habit, or a reason you understand the organization.",
+        ],
+        tables: [
+          {
+            title: "Resume and cover letter alignment map",
+            columns: ["Job requirement", "Resume proof", "Cover letter angle"],
+            rows: [
+              [
+                "Customer support and Zendesk",
+                "Skills section lists Zendesk, experience bullet shows daily ticket volume.",
+                "Explain how support documentation reduced repeat questions or escalations.",
+              ],
+              [
+                "Remote collaboration",
+                "Bullets mention Slack, Notion, async handoffs, and timezone coordination.",
+                "Describe how you kept work moving with clear written updates.",
+              ],
+              [
+                "Project coordination",
+                "Experience bullet shows timelines, stakeholders, and deliverables.",
+                "Connect that project to the employer's posted responsibilities.",
+              ],
+              [
+                "Fresh graduate potential",
+                "Education, coursework, projects, tools, and volunteer proof.",
+                "Explain why the role fits your training and what evidence shows readiness.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
+        title: "Avoid common mismatch mistakes",
+        body: [
+          "A common mistake is using a tailored resume with a generic cover letter. Another is writing a strong cover letter while the resume does not show the keywords or experience the letter claims. Both create doubt.",
+          "The reviewer should feel that the documents came from the same applicant, for the same role, on the same day. Check names, employer references, role titles, dates, and file names before submitting.",
+        ],
+        bullets: [
+          "Do not mention the wrong company or role.",
+          "Do not claim a skill in the letter that is missing from the resume.",
+          "Do not paste the same paragraph into every application.",
+          "Do not use a cover letter to compensate for a resume that lacks basic evidence.",
+          "Do not ignore employer instructions about file type, length, or required documents.",
+        ],
+      },
+      {
+        title: "Use ApplyReadyCV as the resume check step",
+        body: [
+          "ApplyReadyCV reviews the resume side of the application. Paste the job description and check whether the resume includes the right role keywords, clear achievements, readable sections, and enough evidence for the application type.",
+          "After the resume is stronger, use the report to decide what the cover letter should emphasize. The best cover letter often expands on one or two important proof points that already appear in the resume.",
+        ],
+        bullets: [
+          "Run the resume with the target job description.",
+          "Fix missing keywords only when they are truthful.",
+          "Use the top fixes to strengthen the resume first.",
+          "Write the cover letter around the strongest matching evidence.",
+          "Final check: both documents support the same target role.",
+        ],
+      },
+    ],
+    cta: {
+      label: "Check resume job match",
+      href: "/resume-keyword-checker",
+      mode: "general",
+    },
+    relatedLinks: [
+      {
+        label: "Resume Keyword Checker",
+        href: "/resume-keyword-checker",
+        description: "Compare your resume with the job description before writing the letter.",
+      },
+      {
+        label: "How to Tailor a Resume to a Job Description",
+        href: "/guides/how-to-tailor-resume-to-job-description",
+        description: "Use the posting to choose keywords, evidence, and section focus.",
+      },
+      {
+        label: "Resume Accomplishment Examples",
+        href: "/guides/resume-accomplishment-examples",
+        description: "Find stronger proof points to use in both application documents.",
+      },
+    ],
+    faq: [
+      {
+        question: "Should my cover letter repeat my resume?",
+        answer:
+          "No. The cover letter should expand on selected evidence and explain fit for the specific role or employer. It should not restate every bullet.",
+      },
+      {
+        question: "Should I tailor the resume or cover letter first?",
+        answer:
+          "Tailor the resume first because it holds the core proof. Then use the strongest resume evidence to shape the cover letter.",
+      },
+      {
+        question: "Can I use ApplyReadyCV for cover letters?",
+        answer:
+          "ApplyReadyCV is primarily a resume and CV checker. You can use the resume report to decide which evidence the cover letter should emphasize.",
+      },
+    ],
+    sources: [
+      {
+        label: "Cover Letters",
+        publisher: "Berkeley Career Engagement",
+        href: "https://career.berkeley.edu/prepare-for-success/cover-letters/",
+      },
+      {
+        label: "Create a Resume/CV or Cover Letter",
+        publisher: "Harvard Mignone Center for Career Success",
+        href: "https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/",
+      },
+      {
+        label: "Resumes",
+        publisher: "Berkeley Career Engagement",
+        href: "https://career.berkeley.edu/prepare-for-success/resumes/",
       },
     ],
   },

@@ -4,7 +4,7 @@ import type { AnalysisMode } from "@/lib/analyzer/types";
 export const SITE_NAME = "ApplyReadyCV";
 export const SITE_HOST = "applyreadycv.com";
 export const SITE_URL = `https://${SITE_HOST}`;
-export const SITE_LAST_UPDATED = "2026-07-13";
+export const SITE_LAST_UPDATED = "2026-07-28";
 export const SITE_TAGLINE =
   "Free, privacy-first resume and CV feedback before you apply.";
 export const SITE_CONTACT_EMAIL = "hello@applyreadycv.com";
@@ -53,6 +53,11 @@ export const baseSeoKeywords = [
   "resume keywords for BPO jobs",
   "resume keywords for virtual assistant jobs",
   "resume keywords for customer service jobs",
+  "CV vs resume",
+  "best resume file format for ATS",
+  "resume contact information",
+  "LinkedIn URL on resume",
+  "resume and cover letter match",
 ];
 
 export type NavItem = {
@@ -159,6 +164,8 @@ export const footerGroups: FooterGroup[] = [
       { href: "/guides", label: "All Resume & CV Guides" },
       { href: "/guides/ats-resume-checker-guide", label: "ATS Checker Guide" },
       { href: "/guides/resume-keywords-guide", label: "Resume Keywords Guide" },
+      { href: "/guides/cv-vs-resume-difference", label: "CV vs Resume" },
+      { href: "/guides/best-resume-file-format-for-ats", label: "Resume File Format" },
       { href: "/guides/remote-resume-keywords", label: "Remote Resume Keywords" },
       { href: "/guides/freelance-cv-checklist", label: "Freelance CV Checklist" },
       { href: "/guides/local-job-cv-philippines", label: "Philippines CV Guide" },

@@ -1,0 +1,31 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Resume file format decision flow</title>
+  <desc id="desc">PDF, DOCX, and TXT cards flow into an ATS parser and a readable resume report.</desc>
+  <rect width="1200" height="630" rx="36" fill="#F8FAFC"/>
+  <rect x="70" y="70" width="1060" height="490" rx="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>
+  <text x="110" y="130" fill="#0F172A" font-family="Arial, sans-serif" font-size="35" font-weight="800">Best resume file format for ATS</text>
+  <text x="110" y="170" fill="#475569" font-family="Arial, sans-serif" font-size="20">Pick the format the employer requests, then check that text still extracts cleanly.</text>
+  <g>
+    <rect x="115" y="235" width="205" height="170" rx="24" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="3"/>
+    <text x="165" y="305" fill="#4338CA" font-family="Arial, sans-serif" font-size="42" font-weight="900">PDF</text>
+    <text x="150" y="348" fill="#334155" font-family="Arial, sans-serif" font-size="18">Good when accepted</text>
+  </g>
+  <g>
+    <rect x="375" y="235" width="205" height="170" rx="24" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="3"/>
+    <text x="418" y="305" fill="#047857" font-family="Arial, sans-serif" font-size="42" font-weight="900">DOCX</text>
+    <text x="408" y="348" fill="#334155" font-family="Arial, sans-serif" font-size="18">Often parser-safe</text>
+  </g>
+  <g>
+    <rect x="635" y="235" width="205" height="170" rx="24" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="3"/>
+    <text x="682" y="305" fill="#1D4ED8" font-family="Arial, sans-serif" font-size="42" font-weight="900">TXT</text>
+    <text x="662" y="348" fill="#334155" font-family="Arial, sans-serif" font-size="18">Best for testing text</text>
+  </g>
+  <path d="M855 320h95" stroke="#6366F1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M930 288l34 32-34 32" stroke="#6366F1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="965" y="232" width="110" height="176" rx="24" fill="#312E81"/>
+  <text x="995" y="292" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="800">ATS</text>
+  <rect x="990" y="318" width="60" height="12" rx="6" fill="#A5B4FC"/>
+  <rect x="990" y="350" width="48" height="12" rx="6" fill="#A5B4FC"/>
+  <rect x="210" y="455" width="790" height="54" rx="27" fill="#F1F5F9"/>
+  <text x="275" y="490" fill="#334155" font-family="Arial, sans-serif" font-size="21" font-weight="700">Simple headings, selectable text, truthful keywords, readable bullets</text>
+</svg>

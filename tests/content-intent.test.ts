@@ -163,6 +163,36 @@ test("new AdSense support guides include depth, images, tables, and checker path
   });
 });
 
+test("visitor growth guides cover application document decisions", () => {
+  const expectedGuides = [
+    "cv-vs-resume-difference",
+    "best-resume-file-format-for-ats",
+    "resume-contact-information",
+    "linkedin-url-on-resume",
+    "resume-cover-letter-match",
+  ];
+  const guideBySlug = new Map(guidePages.map((guide) => [guide.slug, guide]));
+
+  expectedGuides.forEach((slug) => {
+    const guide = guideBySlug.get(slug);
+
+    assert.ok(guide, `${slug} should be published`);
+    assert.match(guide?.image?.src ?? "", /^\/guide-images\/.+\.svg$/);
+    assert.ok(
+      guide?.sections.some((section) => (section.tables?.length ?? 0) > 0),
+      `${slug} should include a practical table`,
+    );
+    assert.ok(
+      guide?.sources && guide.sources.length >= 2,
+      `${slug} should cite supporting sources`,
+    );
+    assert.ok(
+      guide?.relatedLinks.some((link) => /checker/i.test(link.label)),
+      `${slug} should link readers back to a checker workflow`,
+    );
+  });
+});
+
 test("consolidated guide aliases are not published as duplicate articles", () => {
   const guideSlugs = new Set(guidePages.map((guide) => guide.slug));
 
