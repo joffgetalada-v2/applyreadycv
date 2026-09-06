@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Customer service resume keywords for Philippine applicants</title>
+  <desc id="desc">Keyword groups for customer service resumes in the Philippines: channels, tools, metrics, and local context.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="114" fill="#0f172a" font-family="Arial, sans-serif" font-size="38" font-weight="700">CS Resume Keywords (Philippines)</text>
+  <text x="96" y="152" fill="#475569" font-family="Arial, sans-serif" font-size="20">Match voice and non-voice roles with the keywords local employers use.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,210)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="26" y="46" fill="#3730a3" font-size="21" font-weight="700">Voice / non-voice</text>
+      <text x="26" y="86" fill="#334155" font-size="18">inbound, outbound, chat,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">email, blended support</text>
+    </g>
+    <g transform="translate(614,210)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="26" y="46" fill="#155e75" font-size="21" font-weight="700">Tools</text>
+      <text x="26" y="86" fill="#334155" font-size="18">CRM, Zendesk, Salesforce,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">Genesys, knowledge base</text>
+    </g>
+    <g transform="translate(96,382)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="26" y="46" fill="#065f46" font-size="21" font-weight="700">Metrics</text>
+      <text x="26" y="86" fill="#334155" font-size="18">CSAT, NPS, AHT, QA score,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">first contact resolution</text>
+    </g>
+    <g transform="translate(614,382)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+      <text x="26" y="46" fill="#c2410c" font-size="21" font-weight="700">Local context</text>
+      <text x="26" y="86" fill="#334155" font-size="18">shifting schedule, night shift,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">US account, product training</text>
+    </g>
+  </g>
+</svg>

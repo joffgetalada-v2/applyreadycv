@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">The steps to write a resume</title>
+  <desc id="desc">A five-step resume build: choose a format, write the header and summary, add experience, list skills and education, then run a final check.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">How to Write a Resume, Step by Step</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">A repeatable process — from a blank page to a checked, ready draft.</text>
+  <g font-family="Arial, sans-serif">
+    <line x1="150" y1="380" x2="1050" y2="380" stroke="#e2e8f0" stroke-width="4"/>
+    <g transform="translate(150,380)">
+      <circle cx="0" cy="0" r="30" fill="#4f46e5"/><text x="0" y="8" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">1</text>
+      <text x="0" y="-52" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">Pick a</text>
+      <text x="0" y="-30" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">format</text>
+      <text x="0" y="66" text-anchor="middle" fill="#64748b" font-size="16">chronological</text>
+    </g>
+    <g transform="translate(375,380)">
+      <circle cx="0" cy="0" r="30" fill="#4338ca"/><text x="0" y="8" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">2</text>
+      <text x="0" y="-52" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">Header +</text>
+      <text x="0" y="-30" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">summary</text>
+      <text x="0" y="66" text-anchor="middle" fill="#64748b" font-size="16">contact, focus</text>
+    </g>
+    <g transform="translate(600,380)">
+      <circle cx="0" cy="0" r="30" fill="#0e7490"/><text x="0" y="8" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">3</text>
+      <text x="0" y="-52" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">Experience</text>
+      <text x="0" y="-30" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">bullets</text>
+      <text x="0" y="66" text-anchor="middle" fill="#64748b" font-size="16">action + result</text>
+    </g>
+    <g transform="translate(825,380)">
+      <circle cx="0" cy="0" r="30" fill="#047857"/><text x="0" y="8" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">4</text>
+      <text x="0" y="-52" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">Skills +</text>
+      <text x="0" y="-30" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">education</text>
+      <text x="0" y="66" text-anchor="middle" fill="#64748b" font-size="16">relevant proof</text>
+    </g>
+    <g transform="translate(1050,380)">
+      <circle cx="0" cy="0" r="30" fill="#c2410c"/><text x="0" y="8" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">5</text>
+      <text x="0" y="-52" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">Final</text>
+      <text x="0" y="-30" text-anchor="middle" fill="#0f172a" font-size="19" font-weight="700">check</text>
+      <text x="0" y="66" text-anchor="middle" fill="#64748b" font-size="16">tailor + review</text>
+    </g>
+  </g>
+</svg>

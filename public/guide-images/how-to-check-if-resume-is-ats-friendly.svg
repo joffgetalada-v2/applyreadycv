@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Checklist to test if a resume is ATS friendly</title>
+  <desc id="desc">A checklist of ATS-friendly checks: extractable text, standard headings, simple layout, and keyword review.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Is Your Resume ATS Friendly?</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Run a quick self-check before you upload to an application portal.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,214)">
+      <rect x="0" y="0" width="1008" height="60" rx="14" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="42" cy="30" r="18" fill="#22c55e"/>
+      <path d="M33 30l7 7 12-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="80" y="38" fill="#0f172a" font-size="22">Copy-paste your PDF into a text box — does the text come out clean?</text>
+    </g>
+    <g transform="translate(96,288)">
+      <rect x="0" y="0" width="1008" height="60" rx="14" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="42" cy="30" r="18" fill="#22c55e"/>
+      <path d="M33 30l7 7 12-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="80" y="38" fill="#0f172a" font-size="22">Standard headings: Experience, Skills, Education, Certifications.</text>
+    </g>
+    <g transform="translate(96,362)">
+      <rect x="0" y="0" width="1008" height="60" rx="14" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="42" cy="30" r="18" fill="#22c55e"/>
+      <path d="M33 30l7 7 12-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="80" y="38" fill="#0f172a" font-size="22">Single-column layout, no text inside images or text boxes.</text>
+    </g>
+    <g transform="translate(96,436)">
+      <rect x="0" y="0" width="1008" height="60" rx="14" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="42" cy="30" r="18" fill="#22c55e"/>
+      <path d="M33 30l7 7 12-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="80" y="38" fill="#0f172a" font-size="22">Job-description keywords appear where they are truthful.</text>
+    </g>
+  </g>
+</svg>

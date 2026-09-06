@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Matching resume keywords to a job description</title>
+  <desc id="desc">A job description column and a resume column with lines showing matched keywords and one missing keyword to review.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Match Keywords, Don&#39;t Stuff Them</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Compare the job description with your resume, then add only what is true.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="96" y="210" width="440" height="320" rx="18" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+    <text x="120" y="252" fill="#1d4ed8" font-size="22" font-weight="700">Job description</text>
+    <text x="120" y="300" fill="#0f172a" font-size="21">Zendesk</text>
+    <text x="120" y="340" fill="#0f172a" font-size="21">escalation handling</text>
+    <text x="120" y="380" fill="#0f172a" font-size="21">QA targets</text>
+    <text x="120" y="420" fill="#0f172a" font-size="21">written communication</text>
+    <text x="120" y="460" fill="#0f172a" font-size="21">refunds</text>
+    <rect x="664" y="210" width="440" height="320" rx="18" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+    <text x="688" y="252" fill="#047857" font-size="22" font-weight="700">Your resume</text>
+    <text x="688" y="300" fill="#0f172a" font-size="21">Zendesk</text>
+    <text x="688" y="340" fill="#0f172a" font-size="21">escalations</text>
+    <text x="688" y="380" fill="#0f172a" font-size="21">QA score 95%</text>
+    <text x="688" y="420" fill="#0f172a" font-size="21">clear updates</text>
+    <text x="688" y="460" fill="#be123c" font-size="21" font-weight="700">refunds — missing</text>
+  </g>
+  <g stroke="#22c55e" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round">
+    <line x1="536" y1="292" x2="664" y2="292"/>
+    <line x1="536" y1="332" x2="664" y2="332"/>
+    <line x1="536" y1="372" x2="664" y2="372"/>
+    <line x1="536" y1="412" x2="664" y2="412"/>
+  </g>
+  <line x1="536" y1="452" x2="664" y2="452" stroke="#f43f5e" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/>
+</svg>

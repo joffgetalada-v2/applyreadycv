@@ -12,8 +12,10 @@ import {
   Sparkles,
   Table2,
 } from "lucide-react";
+import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { CheckerWorkspace } from "@/components/checker/checker-workspace";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
-import { checkerHrefForMode, contentPages } from "@/lib/site";
+import { contentPages } from "@/lib/site";
 import type { ContentPage } from "@/lib/site";
 
 type RelatedResource = {
@@ -277,7 +279,8 @@ const checkerCtaByPath: Record<string, CheckerCta> = {
 };
 
 export function ContentPageLayout({ page }: { page: ContentPage }) {
-  const checkerHref = checkerHrefForMode(page.analysisMode);
+  // The checker is embedded on this page (id="checker"); CTAs scroll to it.
+  const checkerHref = "#checker";
   const relatedResources = relatedResourcesByPath[page.path] ?? [
     {
       label: "Resume & CV Guides",
@@ -302,6 +305,13 @@ export function ContentPageLayout({ page }: { page: ContentPage }) {
       <section className="border-b border-slate-200 bg-white/70">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
+            <Breadcrumbs
+              className="mb-4"
+              items={[
+                { name: "Home", href: "/" },
+                { name: page.title, href: page.path },
+              ]}
+            />
             <p className="text-sm font-semibold uppercase text-indigo-700">
               {page.eyebrow}
             </p>
@@ -345,6 +355,26 @@ export function ContentPageLayout({ page }: { page: ContentPage }) {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="checker" className="scroll-mt-4 border-b border-slate-200 bg-white/60">
+        <div className="mx-auto max-w-[1500px] px-4 py-10 sm:px-6 lg:px-8">
+          <div className="mb-5 max-w-3xl">
+            <p className="text-sm font-semibold uppercase text-indigo-700">
+              Run the free check
+            </p>
+            <h2 className="mt-1 text-2xl font-semibold text-slate-950 sm:text-3xl">
+              Check your resume or CV on this page
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600">
+              Paste your resume text or upload a TXT, PDF, or DOCX file, then add
+              a job description for keyword matching. Everything is analyzed
+              privately in your browser — no account, upload, or stored resume
+              data.
+            </p>
+          </div>
+          <CheckerWorkspace initialMode={page.analysisMode} />
         </div>
       </section>
 

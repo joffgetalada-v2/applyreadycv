@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Three ways to answer the expected salary question</title>
+  <desc id="desc">Three safe responses to an expected salary question: give a researched range, defer politely, or ask about their range.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Answering &#8220;Expected Salary&#8221;</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Research first, then pick the response that fits the stage of the process.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,214)">
+      <rect x="0" y="0" width="320" height="300" rx="18" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="160" y="56" text-anchor="middle" fill="#3730a3" font-size="22" font-weight="700">Give a range</text>
+      <line x1="30" y1="76" x2="290" y2="76" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="28" y="118" fill="#334155" font-size="18">&#8220;Based on the role and</text>
+      <text x="28" y="146" fill="#334155" font-size="18">my experience, I&#8217;m</text>
+      <text x="28" y="174" fill="#334155" font-size="18">targeting a range of</text>
+      <text x="28" y="202" fill="#334155" font-size="18">X to Y.&#8221;</text>
+      <text x="28" y="252" fill="#64748b" font-size="16">Use researched market</text>
+      <text x="28" y="276" fill="#64748b" font-size="16">data for the range.</text>
+    </g>
+    <g transform="translate(440,214)">
+      <rect x="0" y="0" width="320" height="300" rx="18" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="160" y="56" text-anchor="middle" fill="#155e75" font-size="22" font-weight="700">Defer politely</text>
+      <line x1="30" y1="76" x2="290" y2="76" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="28" y="118" fill="#334155" font-size="18">&#8220;I&#8217;m flexible and would</text>
+      <text x="28" y="146" fill="#334155" font-size="18">like to learn more about</text>
+      <text x="28" y="174" fill="#334155" font-size="18">the role before naming</text>
+      <text x="28" y="202" fill="#334155" font-size="18">a figure.&#8221;</text>
+      <text x="28" y="252" fill="#64748b" font-size="16">Good early in the</text>
+      <text x="28" y="276" fill="#64748b" font-size="16">process.</text>
+    </g>
+    <g transform="translate(784,214)">
+      <rect x="0" y="0" width="320" height="300" rx="18" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="160" y="56" text-anchor="middle" fill="#065f46" font-size="22" font-weight="700">Ask their range</text>
+      <line x1="30" y1="76" x2="290" y2="76" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="28" y="118" fill="#334155" font-size="18">&#8220;May I ask the budgeted</text>
+      <text x="28" y="146" fill="#334155" font-size="18">range for this role? I can</text>
+      <text x="28" y="174" fill="#334155" font-size="18">let you know if it works</text>
+      <text x="28" y="202" fill="#334155" font-size="18">for me.&#8221;</text>
+      <text x="28" y="252" fill="#64748b" font-size="16">Turns the question</text>
+      <text x="28" y="276" fill="#64748b" font-size="16">back helpfully.</text>
+    </g>
+  </g>
+</svg>

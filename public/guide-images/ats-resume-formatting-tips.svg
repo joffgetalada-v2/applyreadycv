@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">ATS-safe resume formatting versus risky formatting</title>
+  <desc id="desc">A risky resume layout with columns and graphics next to a clean single-column ATS-safe layout.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Format for Parsers and People</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Simple, single-column layouts extract more reliably than heavy designs.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="96" y="212" width="440" height="322" rx="18" fill="#fff1f2" stroke="#fecdd3" stroke-width="2"/>
+    <text x="120" y="252" fill="#be123c" font-size="22" font-weight="700">Risky to parse</text>
+    <rect x="120" y="278" width="150" height="230" rx="8" fill="#fecdd3"/>
+    <circle cx="195" cy="330" r="34" fill="#fda4af"/>
+    <rect x="290" y="286" width="222" height="16" rx="8" fill="#fda4af"/>
+    <rect x="290" y="320" width="222" height="16" rx="8" fill="#fda4af"/>
+    <rect x="290" y="354" width="222" height="16" rx="8" fill="#fda4af"/>
+    <rect x="290" y="420" width="222" height="16" rx="8" fill="#fda4af"/>
+    <rect x="290" y="454" width="180" height="16" rx="8" fill="#fda4af"/>
+    <rect x="664" y="212" width="440" height="322" rx="18" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+    <text x="688" y="252" fill="#047857" font-size="22" font-weight="700">ATS-safe</text>
+    <rect x="688" y="284" width="240" height="20" rx="6" fill="#6ee7b7"/>
+    <rect x="688" y="320" width="392" height="14" rx="7" fill="#a7f3d0"/>
+    <rect x="688" y="346" width="392" height="14" rx="7" fill="#a7f3d0"/>
+    <rect x="688" y="384" width="150" height="18" rx="6" fill="#6ee7b7"/>
+    <rect x="688" y="414" width="392" height="14" rx="7" fill="#a7f3d0"/>
+    <rect x="688" y="440" width="392" height="14" rx="7" fill="#a7f3d0"/>
+    <rect x="688" y="466" width="300" height="14" rx="7" fill="#a7f3d0"/>
+  </g>
+</svg>

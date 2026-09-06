@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">The structure of a cover letter</title>
+  <desc id="desc">A cover letter broken into parts: header, opening hook, why-you and why-them body, evidence, and a clear close.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Cover Letter Structure That Works</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Four short parts: open with a hook, prove fit, then close with a clear ask.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="96" y="206" width="420" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="120" y="230" width="180" height="14" rx="7" fill="#cbd5e1"/>
+    <rect x="120" y="252" width="120" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="120" y="292" width="372" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="120" y="312" width="372" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="120" y="356" width="372" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="120" y="376" width="340" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="120" y="420" width="372" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="120" y="440" width="300" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="120" y="492" width="150" height="12" rx="6" fill="#cbd5e1"/>
+    <g>
+      <rect x="560" y="222" width="544" height="66" rx="12" fill="#eef2ff"/>
+      <text x="584" y="250" fill="#3730a3" font-size="20" font-weight="700">1 · Opening hook</text>
+      <text x="584" y="274" fill="#475569" font-size="17">The role, and why you are a fit in one line.</text>
+      <rect x="560" y="300" width="544" height="66" rx="12" fill="#ecfeff"/>
+      <text x="584" y="328" fill="#155e75" font-size="20" font-weight="700">2 · Why you</text>
+      <text x="584" y="352" fill="#475569" font-size="17">One proof paragraph with a real result.</text>
+      <rect x="560" y="378" width="544" height="66" rx="12" fill="#ecfdf5"/>
+      <text x="584" y="406" fill="#065f46" font-size="20" font-weight="700">3 · Why them</text>
+      <text x="584" y="430" fill="#475569" font-size="17">A specific reason you want this employer.</text>
+      <rect x="560" y="456" width="544" height="66" rx="12" fill="#fff7ed"/>
+      <text x="584" y="484" fill="#c2410c" font-size="20" font-weight="700">4 · Close</text>
+      <text x="584" y="508" fill="#475569" font-size="17">Thank them and invite a conversation.</text>
+    </g>
+  </g>
+</svg>

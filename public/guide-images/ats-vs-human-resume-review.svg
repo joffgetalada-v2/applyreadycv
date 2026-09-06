@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">What software checks versus what a human reviewer judges</title>
+  <desc id="desc">Two columns comparing ATS software checks with human recruiter judgment.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Software vs Human Review</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Your resume has to pass a parser and persuade a person.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="96" y="210" width="470" height="322" rx="18" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+    <text x="128" y="256" fill="#3730a3" font-size="24" font-weight="700">ATS software checks</text>
+    <text x="128" y="306" fill="#0f172a" font-size="20">• Can the text be extracted?</text>
+    <text x="128" y="344" fill="#0f172a" font-size="20">• Are sections labeled clearly?</text>
+    <text x="128" y="382" fill="#0f172a" font-size="20">• Do keywords match the role?</text>
+    <text x="128" y="420" fill="#0f172a" font-size="20">• Are contact details readable?</text>
+    <text x="128" y="458" fill="#0f172a" font-size="20">• Is formatting parser-safe?</text>
+    <rect x="634" y="210" width="470" height="322" rx="18" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+    <text x="666" y="256" fill="#065f46" font-size="24" font-weight="700">Human reviewers judge</text>
+    <text x="666" y="306" fill="#0f172a" font-size="20">• Is the impact believable?</text>
+    <text x="666" y="344" fill="#0f172a" font-size="20">• Are achievements specific?</text>
+    <text x="666" y="382" fill="#0f172a" font-size="20">• Does the story fit the role?</text>
+    <text x="666" y="420" fill="#0f172a" font-size="20">• Is it concise and clear?</text>
+    <text x="666" y="458" fill="#0f172a" font-size="20">• Would they want to interview?</text>
+  </g>
+</svg>

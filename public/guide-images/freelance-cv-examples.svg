@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Freelance CV examples by service type</title>
+  <desc id="desc">Freelance CV example cards for a virtual assistant, a designer, and a writer or marketer, each showing service focus and project proof.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Freelance CV Examples</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Lead with the service, then prove it with a selected project.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,210)">
+      <rect x="0" y="0" width="320" height="326" rx="18" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="24" y="48" fill="#3730a3" font-size="22" font-weight="700">Virtual assistant</text>
+      <line x1="24" y1="66" x2="296" y2="66" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="24" y="104" fill="#334155" font-size="17">Inbox, calendar, CRM,</text>
+      <text x="24" y="130" fill="#334155" font-size="17">and lead research.</text>
+      <text x="24" y="178" fill="#0f172a" font-size="16" font-weight="700">Project proof</text>
+      <text x="24" y="206" fill="#475569" font-size="16">Cleared a 2,000-email</text>
+      <text x="24" y="230" fill="#475569" font-size="16">backlog and built an SOP.</text>
+    </g>
+    <g transform="translate(440,210)">
+      <rect x="0" y="0" width="320" height="326" rx="18" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="24" y="48" fill="#155e75" font-size="22" font-weight="700">Designer</text>
+      <line x1="24" y1="66" x2="296" y2="66" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="24" y="104" fill="#334155" font-size="17">Brand, social, and</text>
+      <text x="24" y="130" fill="#334155" font-size="17">landing page design.</text>
+      <text x="24" y="178" fill="#0f172a" font-size="16" font-weight="700">Project proof</text>
+      <text x="24" y="206" fill="#475569" font-size="16">Rebranded a shop and</text>
+      <text x="24" y="230" fill="#475569" font-size="16">linked a live portfolio.</text>
+    </g>
+    <g transform="translate(784,210)">
+      <rect x="0" y="0" width="320" height="326" rx="18" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="24" y="48" fill="#065f46" font-size="22" font-weight="700">Writer / marketer</text>
+      <line x1="24" y1="66" x2="296" y2="66" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="24" y="104" fill="#334155" font-size="17">SEO articles, email,</text>
+      <text x="24" y="130" fill="#334155" font-size="17">and content strategy.</text>
+      <text x="24" y="178" fill="#0f172a" font-size="16" font-weight="700">Project proof</text>
+      <text x="24" y="206" fill="#475569" font-size="16">Grew a blog to 20k</text>
+      <text x="24" y="230" fill="#475569" font-size="16">monthly readers.</text>
+    </g>
+  </g>
+</svg>

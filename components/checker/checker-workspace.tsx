@@ -20,20 +20,26 @@ const initialSnapshot: CheckerInputSnapshot = {
   fileName: "",
 };
 
-export function CheckerWorkspace() {
-  const [mode, setMode] = useState<AnalysisMode>(DEFAULT_ANALYSIS_MODE);
+export function CheckerWorkspace({
+  initialMode = DEFAULT_ANALYSIS_MODE,
+}: {
+  initialMode?: AnalysisMode;
+} = {}) {
+  const [mode, setMode] = useState<AnalysisMode>(initialMode);
   const [snapshot, setSnapshot] = useState<CheckerInputSnapshot>(initialSnapshot);
   const [compass, setCompass] = useState<RoleFitCompass | null>(null);
 
   useEffect(() => {
-    const nextMode = resolveAnalysisMode(
-      new URLSearchParams(window.location.search).get("mode"),
-    );
+    const modeParam = new URLSearchParams(window.location.search).get("mode");
+    // A ?mode= query param (e.g. deep links from CTAs) wins; otherwise keep the
+    // mode the host page opened in (initialMode), so an embedded checker on a
+    // landing page defaults to that page's application mode.
+    const nextMode = modeParam ? resolveAnalysisMode(modeParam) : initialMode;
 
     startTransition(() => {
       setMode(nextMode);
     });
-  }, []);
+  }, [initialMode]);
 
   const handleAnalysisResultChange = useCallback((result: AnalysisResult | null) => {
     setCompass(result?.roleFitCompass ?? null);

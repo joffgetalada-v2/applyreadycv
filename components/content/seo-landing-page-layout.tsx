@@ -9,18 +9,29 @@ import {
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
+import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { CheckerWorkspace } from "@/components/checker/checker-workspace";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
 import type { SeoLandingPage } from "@/lib/seo-landing-pages";
-import { checkerHrefForMode, type ContentCard } from "@/lib/site";
+import type { ContentCard } from "@/lib/site";
 
 export function SeoLandingPageLayout({ page }: { page: SeoLandingPage }) {
   const targetMode = page.analysisMode ?? "general";
-  const checkerHref = checkerHrefForMode(targetMode);
+  // The checker is embedded on this page (id="checker"); CTAs scroll to it
+  // instead of sending visitors to the homepage, so the page is a real tool.
+  const checkerHref = "#checker";
 
   return (
     <main>
       <section className="border-b border-slate-200 bg-white/70">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+          <Breadcrumbs
+            className="mb-6"
+            items={[
+              { name: "Home", href: "/" },
+              { name: page.title, href: page.path },
+            ]}
+          />
           <div className="grid gap-10 lg:grid-cols-[1fr_360px] lg:items-start">
             <div>
               <p className="text-sm font-semibold uppercase text-indigo-700">
@@ -75,6 +86,26 @@ export function SeoLandingPageLayout({ page }: { page: SeoLandingPage }) {
               </p>
             </aside>
           </div>
+        </div>
+      </section>
+
+      <section id="checker" className="scroll-mt-4 border-b border-slate-200 bg-white/60">
+        <div className="mx-auto max-w-[1500px] px-4 py-10 sm:px-6 lg:px-8">
+          <div className="mb-5 max-w-3xl">
+            <p className="text-sm font-semibold uppercase text-indigo-700">
+              Run the free check
+            </p>
+            <h2 className="mt-1 text-2xl font-semibold text-slate-950 sm:text-3xl">
+              Check your resume or CV on this page
+            </h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600">
+              Paste your resume text or upload a TXT, PDF, or DOCX file, then add
+              a job description for keyword matching. Everything is analyzed
+              privately in your browser — no account, upload, or stored resume
+              data.
+            </p>
+          </div>
+          <CheckerWorkspace initialMode={targetMode} />
         </div>
       </section>
 

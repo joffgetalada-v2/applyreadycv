@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Practical details a local Philippine job CV needs</title>
+  <desc id="desc">A checklist for local Philippine job CVs: contact and location, availability, scannable work history, and qualifications.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Local Job CV Essentials (PH)</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Make the practical hiring details easy for a local employer to find.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,212)">
+      <rect x="0" y="0" width="1008" height="66" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <circle cx="44" cy="33" r="19" fill="#4f46e5"/><path d="M35 33l7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="82" y="41" fill="#0f172a" font-size="22" font-weight="700">Reliable contact: phone, email, and city or region.</text>
+    </g>
+    <g transform="translate(96,292)">
+      <rect x="0" y="0" width="1008" height="66" rx="14" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <circle cx="44" cy="33" r="19" fill="#0e7490"/><path d="M35 33l7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="82" y="41" fill="#0f172a" font-size="22" font-weight="700">Availability: shift preference and start date, when relevant.</text>
+    </g>
+    <g transform="translate(96,372)">
+      <rect x="0" y="0" width="1008" height="66" rx="14" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="44" cy="33" r="19" fill="#047857"/><path d="M35 33l7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="82" y="41" fill="#0f172a" font-size="22" font-weight="700">Scannable work history: title, employer, dates, and clear bullets.</text>
+    </g>
+    <g transform="translate(96,452)">
+      <rect x="0" y="0" width="1008" height="66" rx="14" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+      <circle cx="44" cy="33" r="19" fill="#c2410c"/><path d="M35 33l7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="82" y="41" fill="#0f172a" font-size="22" font-weight="700">Qualifications: education, certifications, and licenses up front.</text>
+    </g>
+  </g>
+</svg>

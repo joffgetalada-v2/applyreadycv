@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Cover letter examples for common situations</title>
+  <desc id="desc">Four cover letter example cards for no experience, career change, remote roles, and a short application email.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Cover Letters for Real Situations</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Adapt an example that matches where you are in your job search.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,210)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="28" y="52" fill="#3730a3" font-size="23" font-weight="700">No experience</text>
+      <text x="28" y="92" fill="#334155" font-size="18">Lead with coursework, projects,</text>
+      <text x="28" y="118" fill="#334155" font-size="18">internships, and transferable skills.</text>
+    </g>
+    <g transform="translate(614,210)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="28" y="52" fill="#155e75" font-size="23" font-weight="700">Career change</text>
+      <text x="28" y="92" fill="#334155" font-size="18">Explain the pivot and connect past</text>
+      <text x="28" y="118" fill="#334155" font-size="18">work to the new target role.</text>
+    </g>
+    <g transform="translate(96,382)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="28" y="52" fill="#065f46" font-size="23" font-weight="700">Remote role</text>
+      <text x="28" y="92" fill="#334155" font-size="18">Show written communication, tools,</text>
+      <text x="28" y="118" fill="#334155" font-size="18">and independent, documented work.</text>
+    </g>
+    <g transform="translate(614,382)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+      <text x="28" y="52" fill="#c2410c" font-size="23" font-weight="700">Application email</text>
+      <text x="28" y="92" fill="#334155" font-size="18">A short 4-5 line version for sending</text>
+      <text x="28" y="118" fill="#334155" font-size="18">a resume by email or message.</text>
+    </g>
+  </g>
+</svg>

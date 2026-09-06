@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">A section order for a remote-ready CV</title>
+  <desc id="desc">A recommended remote CV structure: header with location and timezone, remote-focused summary, skills and tools, and experience with async proof.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Remote CV Template &amp; Structure</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Order the sections so remote readiness is obvious in the first screen.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,206)">
+      <rect x="0" y="0" width="470" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+      <rect x="24" y="26" width="230" height="18" rx="6" fill="#334155"/>
+      <rect x="24" y="52" width="330" height="11" rx="5" fill="#cbd5e1"/>
+      <rect x="24" y="92" width="150" height="14" rx="6" fill="#4f46e5"/>
+      <rect x="24" y="116" width="414" height="10" rx="5" fill="#e2e8f0"/>
+      <rect x="24" y="134" width="380" height="10" rx="5" fill="#e2e8f0"/>
+      <rect x="24" y="174" width="150" height="14" rx="6" fill="#0e7490"/>
+      <rect x="24" y="198" width="414" height="10" rx="5" fill="#e2e8f0"/>
+      <rect x="24" y="216" width="360" height="10" rx="5" fill="#e2e8f0"/>
+      <rect x="24" y="256" width="150" height="14" rx="6" fill="#047857"/>
+      <rect x="24" y="280" width="414" height="10" rx="5" fill="#e2e8f0"/>
+      <rect x="24" y="298" width="400" height="10" rx="5" fill="#e2e8f0"/>
+    </g>
+    <g>
+      <rect x="606" y="206" width="498" height="76" rx="12" fill="#eef2ff"/>
+      <text x="630" y="240" fill="#3730a3" font-size="19" font-weight="700">Header</text>
+      <text x="630" y="266" fill="#475569" font-size="16">Location, timezone, and links.</text>
+      <rect x="606" y="292" width="498" height="76" rx="12" fill="#ecfeff"/>
+      <text x="630" y="326" fill="#155e75" font-size="19" font-weight="700">Remote summary</text>
+      <text x="630" y="352" fill="#475569" font-size="16">Async, ownership, collaboration.</text>
+      <rect x="606" y="378" width="498" height="76" rx="12" fill="#ecfdf5"/>
+      <text x="630" y="412" fill="#065f46" font-size="19" font-weight="700">Skills &amp; tools</text>
+      <text x="630" y="438" fill="#475569" font-size="16">Slack, Notion, Jira, GitHub, Loom.</text>
+      <rect x="606" y="464" width="498" height="76" rx="12" fill="#fff7ed"/>
+      <text x="630" y="498" fill="#c2410c" font-size="19" font-weight="700">Experience</text>
+      <text x="630" y="524" fill="#475569" font-size="16">Bullets with documented outcomes.</text>
+    </g>
+  </g>
+</svg>

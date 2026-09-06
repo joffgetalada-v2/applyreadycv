@@ -1,5 +1,5 @@
 import type { ContentPage, FaqItem } from "@/lib/site";
-import type { GuidePage } from "@/lib/guides";
+import { getGuideHeroImage, type GuidePage } from "@/lib/guides";
 import { EDITORIAL_AUTHOR } from "@/lib/editorial";
 import {
   SITE_CONTACT_EMAIL,
@@ -216,6 +216,7 @@ export function articleSchema(guide: GuidePage): JsonLdData {
   const url = absoluteUrl(guide.path);
   const datePublished = guide.publishedAt ?? "2026-06-02";
   const dateModified = guide.updatedAt ?? guide.publishedAt ?? datePublished;
+  const heroImage = getGuideHeroImage(guide);
 
   return {
     "@context": "https://schema.org",
@@ -224,7 +225,7 @@ export function articleSchema(guide: GuidePage): JsonLdData {
     headline: guide.title,
     description: guide.metaDescription,
     url,
-    ...(guide.image ? { image: absoluteUrl(guide.image.src) } : {}),
+    ...(heroImage ? { image: absoluteUrl(heroImage.src) } : {}),
     inLanguage: "en",
     keywords: guide.seoKeywords.join(", "),
     datePublished,

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, FileSearch } from "lucide-react";
+import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { JsonLd } from "@/components/seo/json-ld";
 import { guidePages, guidesIndex } from "@/lib/guides";
 import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
@@ -14,19 +15,34 @@ import { contentPages } from "@/lib/site";
 
 const guideCategories = [
   {
-    title: "Resume checker basics",
+    title: "Resume writing basics",
     description:
-      "Start here for scoring, summaries, skills, contact details, accomplishments, no-experience CVs, tailoring, common mistakes, and no-sign-up review.",
+      "Start here to write a resume from scratch, then improve scoring, summaries, skills, contact details, accomplishments, action verbs, tailoring, and common mistakes.",
     slugs: [
+      "how-to-write-a-resume",
       "resume-score-checker-guide",
       "how-to-tailor-resume-to-job-description",
+      "resume-action-verbs-power-words",
       "resume-contact-information",
       "resume-accomplishment-examples",
       "resume-summary-examples",
       "resume-skills-section-guide",
       "no-experience-cv-guide",
-      "fresh-graduate-cv-philippines",
+      "why-not-getting-interviews",
       "common-cv-mistakes",
+    ],
+  },
+  {
+    title: "Cover letters, LinkedIn & interviews",
+    description:
+      "Go beyond the resume: write a cover letter, adapt situation-based examples, sharpen your LinkedIn headline, and handle the expected-salary question.",
+    slugs: [
+      "how-to-write-a-cover-letter",
+      "cover-letter-examples",
+      "resume-cover-letter-match",
+      "linkedin-headline-examples",
+      "linkedin-url-on-resume",
+      "how-to-answer-expected-salary",
     ],
   },
   {
@@ -35,6 +51,7 @@ const guideCategories = [
       "Choose the right document, format the file safely, clean up contact details, add LinkedIn carefully, and align the resume with the cover letter.",
     slugs: [
       "cv-vs-resume-difference",
+      "resume-format-chronological-functional-combination",
       "best-resume-file-format-for-ats",
       "resume-contact-information",
       "linkedin-url-on-resume",
@@ -59,6 +76,7 @@ const guideCategories = [
       "Handle career changes, employment gaps, resume length, and accomplishment evidence with clear, truthful examples.",
     slugs: [
       "career-change-resume-guide",
+      "resume-format-chronological-functional-combination",
       "employment-gap-on-resume",
       "one-page-vs-two-page-resume",
       "resume-accomplishment-examples",
@@ -195,6 +213,13 @@ export default function GuidesIndexPage() {
       <main>
         <section className="border-b border-slate-200 bg-white/70">
           <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+            <Breadcrumbs
+              className="mb-4"
+              items={[
+                { name: "Home", href: "/" },
+                { name: "Guides", href: guidesIndex.path },
+              ]}
+            />
             <p className="text-sm font-semibold uppercase text-indigo-700">
               Resume & CV Guides
             </p>

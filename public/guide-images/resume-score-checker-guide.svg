@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">How a resume score is calculated</title>
+  <desc id="desc">A resume score gauge next to the five scoring categories: ATS readability, job match, clarity, application fit, and completeness.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">What Your Resume Score Means</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">A score is a prioritized edit list, not a hiring promise.</text>
+  <g transform="translate(300,400)">
+    <path d="M -190 0 A 190 190 0 0 1 190 0" fill="none" stroke="#e2e8f0" stroke-width="34" stroke-linecap="round"/>
+    <path d="M -190 0 A 190 190 0 0 1 150 -117" fill="none" stroke="#4f46e5" stroke-width="34" stroke-linecap="round"/>
+    <text x="0" y="-18" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-size="72" font-weight="700">78</text>
+    <text x="0" y="24" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="22">out of 100</text>
+  </g>
+  <g font-family="Arial, sans-serif" transform="translate(620,196)">
+    <g transform="translate(0,0)">
+      <rect x="0" y="0" width="470" height="54" rx="12" fill="#eef2ff"/>
+      <text x="20" y="34" fill="#0f172a" font-size="22" font-weight="700">ATS readability</text>
+      <text x="450" y="34" text-anchor="end" fill="#3730a3" font-size="22" font-weight="700">25</text>
+    </g>
+    <g transform="translate(0,66)">
+      <rect x="0" y="0" width="470" height="54" rx="12" fill="#ecfeff"/>
+      <text x="20" y="34" fill="#0f172a" font-size="22" font-weight="700">Job description match</text>
+      <text x="450" y="34" text-anchor="end" fill="#0e7490" font-size="22" font-weight="700">25</text>
+    </g>
+    <g transform="translate(0,132)">
+      <rect x="0" y="0" width="470" height="54" rx="12" fill="#ecfdf5"/>
+      <text x="20" y="34" fill="#0f172a" font-size="22" font-weight="700">Clarity and achievements</text>
+      <text x="450" y="34" text-anchor="end" fill="#047857" font-size="22" font-weight="700">20</text>
+    </g>
+    <g transform="translate(0,198)">
+      <rect x="0" y="0" width="470" height="54" rx="12" fill="#fff7ed"/>
+      <text x="20" y="34" fill="#0f172a" font-size="22" font-weight="700">Application / mode fit</text>
+      <text x="450" y="34" text-anchor="end" fill="#c2410c" font-size="22" font-weight="700">20</text>
+    </g>
+    <g transform="translate(0,264)">
+      <rect x="0" y="0" width="470" height="54" rx="12" fill="#f1f5f9"/>
+      <text x="20" y="34" fill="#0f172a" font-size="22" font-weight="700">Completeness</text>
+      <text x="450" y="34" text-anchor="end" fill="#334155" font-size="22" font-weight="700">10</text>
+    </g>
+  </g>
+</svg>

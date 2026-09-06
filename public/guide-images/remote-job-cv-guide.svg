@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Signals that make a remote job CV stronger</title>
+  <desc id="desc">Four remote-readiness signals: async communication, collaboration tools, ownership, and measurable outcomes.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Show You Can Work Remotely</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Remote teams look for evidence of independent, written, well-documented work.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,214)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="28" y="58" fill="#3730a3" font-size="24" font-weight="700">Async communication</text>
+      <text x="28" y="100" fill="#334155" font-size="19">Written updates, handoffs,</text>
+      <text x="28" y="126" fill="#334155" font-size="19">documentation, status notes.</text>
+    </g>
+    <g transform="translate(614,214)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="28" y="58" fill="#155e75" font-size="24" font-weight="700">Collaboration tools</text>
+      <text x="28" y="100" fill="#334155" font-size="19">Slack, Notion, Jira, Zoom,</text>
+      <text x="28" y="126" fill="#334155" font-size="19">GitHub, Loom, Trello.</text>
+    </g>
+    <g transform="translate(96,386)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="28" y="58" fill="#065f46" font-size="24" font-weight="700">Ownership</text>
+      <text x="28" y="100" fill="#334155" font-size="19">What you owned, how you</text>
+      <text x="28" y="126" fill="#334155" font-size="19">prioritized, what changed.</text>
+    </g>
+    <g transform="translate(614,386)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+      <text x="28" y="58" fill="#c2410c" font-size="24" font-weight="700">Measurable outcomes</text>
+      <text x="28" y="100" fill="#334155" font-size="19">Response times, volume,</text>
+      <text x="28" y="126" fill="#334155" font-size="19">delivery, customer results.</text>
+    </g>
+  </g>
+</svg>

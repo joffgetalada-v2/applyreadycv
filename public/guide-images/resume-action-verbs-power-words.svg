@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Replace weak resume words with strong action verbs</title>
+  <desc id="desc">Weak, overused resume phrases on the left replaced by specific action verbs on the right.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Cut Weak Words, Use Strong Verbs</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Start bullets with a specific action, then back it with evidence.</text>
+  <g font-family="Arial, sans-serif">
+    <text x="200" y="212" text-anchor="middle" fill="#be123c" font-size="22" font-weight="700">Weak / overused</text>
+    <text x="900" y="212" text-anchor="middle" fill="#047857" font-size="22" font-weight="700">Stronger action verb</text>
+    <g>
+      <rect x="96" y="234" width="330" height="52" rx="12" fill="#fff1f2"/>
+      <text x="118" y="267" fill="#334155" font-size="21">Responsible for</text>
+      <rect x="735" y="234" width="330" height="52" rx="12" fill="#ecfdf5"/>
+      <text x="757" y="267" fill="#0f172a" font-size="21">Led, owned, ran</text>
+      <rect x="96" y="298" width="330" height="52" rx="12" fill="#fff1f2"/>
+      <text x="118" y="331" fill="#334155" font-size="21">Helped with</text>
+      <rect x="735" y="298" width="330" height="52" rx="12" fill="#ecfdf5"/>
+      <text x="757" y="331" fill="#0f172a" font-size="21">Built, resolved</text>
+      <rect x="96" y="362" width="330" height="52" rx="12" fill="#fff1f2"/>
+      <text x="118" y="395" fill="#334155" font-size="21">Worked on</text>
+      <rect x="735" y="362" width="330" height="52" rx="12" fill="#ecfdf5"/>
+      <text x="757" y="395" fill="#0f172a" font-size="21">Delivered, shipped</text>
+      <rect x="96" y="426" width="330" height="52" rx="12" fill="#fff1f2"/>
+      <text x="118" y="459" fill="#334155" font-size="21">Good at</text>
+      <rect x="735" y="426" width="330" height="52" rx="12" fill="#ecfdf5"/>
+      <text x="757" y="459" fill="#0f172a" font-size="21">Automated, improved</text>
+    </g>
+    <g stroke="#4f46e5" stroke-width="6" stroke-linecap="round" fill="none">
+      <path d="M470 260h240"/><path d="M690 248l22 12-22 12"/>
+      <path d="M470 324h240"/><path d="M690 312l22 12-22 12"/>
+      <path d="M470 388h240"/><path d="M690 376l22 12-22 12"/>
+      <path d="M470 452h240"/><path d="M690 440l22 12-22 12"/>
+    </g>
+    <rect x="96" y="500" width="969" height="40" rx="20" fill="#eef2ff"/>
+    <text x="118" y="526" fill="#3730a3" font-size="18" font-weight="700">A strong verb without evidence is still weak — pair it with scope, tools, or a result.</text>
+  </g>
+</svg>

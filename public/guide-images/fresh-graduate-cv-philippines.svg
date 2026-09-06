@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">What a fresh graduate can put on a CV</title>
+  <desc id="desc">Evidence sources for a fresh graduate CV: OJT and internships, projects, leadership and volunteering, and certifications.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Fresh Graduate CV (Philippines)</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">No work history yet? Use the proof you already have.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,214)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="26" y="46" fill="#3730a3" font-size="22" font-weight="700">OJT &amp; internships</text>
+      <text x="26" y="88" fill="#334155" font-size="18">Tasks handled, tools used,</text>
+      <text x="26" y="114" fill="#334155" font-size="18">and what you delivered.</text>
+    </g>
+    <g transform="translate(614,214)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="26" y="46" fill="#155e75" font-size="22" font-weight="700">Academic projects</text>
+      <text x="26" y="88" fill="#334155" font-size="18">Capstone, thesis, research,</text>
+      <text x="26" y="114" fill="#334155" font-size="18">and tools or methods used.</text>
+    </g>
+    <g transform="translate(96,386)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="26" y="46" fill="#065f46" font-size="22" font-weight="700">Leadership &amp; volunteering</text>
+      <text x="26" y="88" fill="#334155" font-size="18">Org roles, events organized,</text>
+      <text x="26" y="114" fill="#334155" font-size="18">community work, part-time jobs.</text>
+    </g>
+    <g transform="translate(614,386)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+      <text x="26" y="46" fill="#c2410c" font-size="22" font-weight="700">Certifications</text>
+      <text x="26" y="88" fill="#334155" font-size="18">Short courses, licenses,</text>
+      <text x="26" y="114" fill="#334155" font-size="18">and tool training completed.</text>
+    </g>
+  </g>
+</svg>

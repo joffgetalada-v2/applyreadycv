@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, ListChecks } from "lucide-react";
+import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
-import type { GuidePage } from "@/lib/guides";
+import { getGuideHeroImage, type GuidePage } from "@/lib/guides";
 import { EDITORIAL_AUTHOR } from "@/lib/editorial";
 
 function formatGuideDate(value?: string) {
@@ -27,6 +28,7 @@ function sectionId(title: string) {
 
 export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
   const updatedAt = formatGuideDate(guide.updatedAt);
+  const heroImage = getGuideHeroImage(guide);
   const sectionLinks = guide.sections.map((section) => ({
     title: section.title,
     id: sectionId(section.title),
@@ -36,12 +38,13 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
     <main>
       <section className="border-b border-slate-200 bg-white/70">
         <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
-          <Link
-            href="/guides"
-            className="text-sm font-semibold text-indigo-700 transition hover:text-indigo-900"
-          >
-            Resume & CV Guides
-          </Link>
+          <Breadcrumbs
+            items={[
+              { name: "Home", href: "/" },
+              { name: "Guides", href: "/guides" },
+              { name: guide.title, href: guide.path },
+            ]}
+          />
           <p className="mt-4 text-sm font-semibold uppercase text-indigo-700">
             {guide.eyebrow}
           </p>
@@ -70,18 +73,20 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
               Last updated {updatedAt}
             </p>
           )}
-          {guide.image && (
+          {heroImage && (
             <figure className="mt-8 overflow-hidden rounded-lg border border-slate-200 bg-white">
               <Image
-                src={guide.image.src}
-                alt={guide.image.alt}
-                width={guide.image.width}
-                height={guide.image.height}
+                src={heroImage.src}
+                alt={heroImage.alt}
+                width={heroImage.width}
+                height={heroImage.height}
+                priority
+                sizes="(max-width: 1024px) 100vw, 900px"
                 className="h-auto w-full"
-                unoptimized
+                unoptimized={heroImage.src.endsWith(".svg")}
               />
               <figcaption className="border-t border-slate-200 px-4 py-3 text-sm leading-6 text-slate-600">
-                {guide.image.caption}
+                {heroImage.caption}
               </figcaption>
             </figure>
           )}

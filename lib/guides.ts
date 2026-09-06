@@ -1,5 +1,6 @@
 import type { AnalysisMode } from "@/lib/analyzer/types";
 import type { FaqItem } from "@/lib/site";
+import { extraGuidePages } from "./guides-extra";
 
 export type GuideLink = {
   label: string;
@@ -5367,6 +5368,7 @@ const allGuidePages: GuidePage[] = [
       },
     ],
   },
+  ...extraGuidePages,
 ];
 
 const consolidatedGuideSlugs = new Set([
@@ -5381,4 +5383,199 @@ export const guidePages = allGuidePages.filter(
 
 export function getGuideBySlug(slug: string) {
   return guidePages.find((guide) => guide.slug === slug);
+}
+
+/**
+ * Hero images for guides that do not define an inline `image`. Kept as a map so
+ * illustrations can be added without editing each large guide object. Every
+ * file is a 1200x630 branded SVG in public/guide-images.
+ */
+export const supplementalGuideImages: Record<string, GuideImage> = {
+  "how-to-write-a-resume": {
+    src: "/guide-images/how-to-write-a-resume.svg",
+    alt: "Five steps to write a resume: format, header and summary, experience, skills and education, and a final check",
+    caption: "Writing a resume is a repeatable five-step process, not a talent.",
+    width: 1200,
+    height: 630,
+  },
+  "resume-format-chronological-functional-combination": {
+    src: "/guide-images/resume-format-chronological-functional-combination.svg",
+    alt: "Chronological, functional, and combination resume layouts shown side by side",
+    caption: "Chronological is the safest default; functional and combination solve specific situations.",
+    width: 1200,
+    height: 630,
+  },
+  "how-to-write-a-cover-letter": {
+    src: "/guide-images/how-to-write-a-cover-letter.svg",
+    alt: "A cover letter split into an opening hook, why-you, why-them, and a closing paragraph",
+    caption: "A strong cover letter has four short parts: hook, why you, why them, and a clear close.",
+    width: 1200,
+    height: 630,
+  },
+  "cover-letter-examples": {
+    src: "/guide-images/cover-letter-examples.svg",
+    alt: "Cover letter example cards for no experience, career change, remote roles, and application emails",
+    caption: "Adapt the cover letter example that matches your situation.",
+    width: 1200,
+    height: 630,
+  },
+  "resume-action-verbs-power-words": {
+    src: "/guide-images/resume-action-verbs-power-words.svg",
+    alt: "Weak, overused resume phrases replaced by specific action verbs",
+    caption: "Swap weak phrases like 'responsible for' for specific action verbs backed by evidence.",
+    width: 1200,
+    height: 630,
+  },
+  "linkedin-headline-examples": {
+    src: "/guide-images/linkedin-headline-examples.svg",
+    alt: "A LinkedIn headline formula of role plus specialty plus value, with example headlines",
+    caption: "Build a LinkedIn headline from role, specialty, and the value you provide.",
+    width: 1200,
+    height: 630,
+  },
+  "how-to-answer-expected-salary": {
+    src: "/guide-images/how-to-answer-expected-salary.svg",
+    alt: "Three ways to answer an expected salary question: give a researched range, defer politely, or ask their range",
+    caption: "Research first, then choose the salary response that fits the stage of the process.",
+    width: 1200,
+    height: 630,
+  },
+  "why-not-getting-interviews": {
+    src: "/guide-images/why-not-getting-interviews.svg",
+    alt: "A diagnostic list of resume reasons for not getting interviews",
+    caption: "Rule out the fixable resume reasons before you apply to more roles.",
+    width: 1200,
+    height: 630,
+  },
+  "resume-score-checker-guide": {
+    src: "/guide-images/resume-score-checker-guide.svg",
+    alt: "A resume score gauge beside the five scoring categories and their point weights",
+    caption: "The score combines five categories into a prioritized edit list, not a hiring verdict.",
+    width: 1200,
+    height: 630,
+  },
+  "resume-keywords-guide": {
+    src: "/guide-images/resume-keywords-guide.svg",
+    alt: "A job description column and a resume column with matched keywords and one missing term",
+    caption: "Compare the job description with your resume, then add only what is true.",
+    width: 1200,
+    height: 630,
+  },
+  "ats-resume-formatting-tips": {
+    src: "/guide-images/ats-resume-formatting-tips.svg",
+    alt: "A risky multi-column resume layout next to a clean single-column ATS-safe layout",
+    caption: "Simple single-column layouts extract more reliably than heavy designs.",
+    width: 1200,
+    height: 630,
+  },
+  "how-to-tailor-resume-to-job-description": {
+    src: "/guide-images/how-to-tailor-resume-to-job-description.svg",
+    alt: "Three steps to tailor a resume: read the job post, match true evidence, and rewrite bullets",
+    caption: "Tailoring maps real job requirements to real evidence, one role at a time.",
+    width: 1200,
+    height: 630,
+  },
+  "how-to-check-if-resume-is-ats-friendly": {
+    src: "/guide-images/how-to-check-if-resume-is-ats-friendly.svg",
+    alt: "A checklist of ATS-friendly checks: extractable text, standard headings, simple layout, and keyword review",
+    caption: "Run a quick self-check before you upload to an application portal.",
+    width: 1200,
+    height: 630,
+  },
+  "common-cv-mistakes": {
+    src: "/guide-images/common-cv-mistakes.svg",
+    alt: "Common CV mistakes paired with clearer fixes for summaries and achievement bullets",
+    caption: "Most CV problems are small and fixable once you can see them.",
+    width: 1200,
+    height: 630,
+  },
+  "remote-job-cv-guide": {
+    src: "/guide-images/remote-job-cv-guide.svg",
+    alt: "Four remote-readiness signals: async communication, collaboration tools, ownership, and measurable outcomes",
+    caption: "Remote teams look for evidence of independent, written, well-documented work.",
+    width: 1200,
+    height: 630,
+  },
+  "freelance-cv-checklist": {
+    src: "/guide-images/freelance-cv-checklist.svg",
+    alt: "A freelance CV checklist covering service focus, selected projects, portfolio links, and outcomes",
+    caption: "Freelance buyers want proof you can deliver a clear result.",
+    width: 1200,
+    height: 630,
+  },
+  "ats-vs-human-resume-review": {
+    src: "/guide-images/ats-vs-human-resume-review.svg",
+    alt: "Two columns comparing what ATS software checks with what a human reviewer judges",
+    caption: "Your resume has to pass a parser and persuade a person.",
+    width: 1200,
+    height: 630,
+  },
+  "bpo-resume-keywords-philippines": {
+    src: "/guide-images/bpo-resume-keywords-philippines.svg",
+    alt: "BPO resume keyword groups: support channels, tools, metrics, and skills",
+    caption: "Use BPO keywords from the job post that your real experience can support.",
+    width: 1200,
+    height: 630,
+  },
+  "virtual-assistant-resume-keywords": {
+    src: "/guide-images/virtual-assistant-resume-keywords.svg",
+    alt: "Virtual assistant resume keyword groups: admin support, tools, growth tasks, and communication",
+    caption: "Group VA keywords by service, and prove each one with a real task.",
+    width: 1200,
+    height: 630,
+  },
+  "resume-keywords-for-customer-service-jobs": {
+    src: "/guide-images/resume-keywords-for-customer-service-jobs.svg",
+    alt: "Customer service resume keyword groups: channels, systems, outcomes, and proven soft skills",
+    caption: "Pair each customer service keyword with a specific, believable example.",
+    width: 1200,
+    height: 630,
+  },
+  "customer-service-resume-keywords-philippines": {
+    src: "/guide-images/customer-service-resume-keywords-philippines.svg",
+    alt: "Customer service resume keyword groups for Philippine applicants across voice and non-voice roles",
+    caption: "Match voice and non-voice roles with the keywords local employers use.",
+    width: 1200,
+    height: 630,
+  },
+  "call-center-resume-sample-philippines": {
+    src: "/guide-images/call-center-resume-sample-philippines.svg",
+    alt: "A call center resume sample structure with a metric-driven summary and experience",
+    caption: "A clean, metric-driven structure both recruiters and ATS software can read.",
+    width: 1200,
+    height: 630,
+  },
+  "fresh-graduate-cv-philippines": {
+    src: "/guide-images/fresh-graduate-cv-philippines.svg",
+    alt: "Evidence sources for a fresh graduate CV: OJT and internships, projects, leadership, and certifications",
+    caption: "No work history yet? Use the OJT, project, and volunteer proof you already have.",
+    width: 1200,
+    height: 630,
+  },
+  "local-job-cv-philippines": {
+    src: "/guide-images/local-job-cv-philippines.svg",
+    alt: "A checklist for local Philippine job CVs: contact and location, availability, work history, and qualifications",
+    caption: "Make the practical hiring details easy for a local employer to find.",
+    width: 1200,
+    height: 630,
+  },
+  "remote-cv-template-structure": {
+    src: "/guide-images/remote-cv-template-structure.svg",
+    alt: "A remote CV section order: header with timezone, remote summary, skills and tools, and experience",
+    caption: "Order the sections so remote readiness is obvious in the first screen.",
+    width: 1200,
+    height: 630,
+  },
+  "freelance-cv-examples": {
+    src: "/guide-images/freelance-cv-examples.svg",
+    alt: "Freelance CV example cards for a virtual assistant, a designer, and a writer or marketer",
+    caption: "Lead with the service, then prove it with a selected project.",
+    width: 1200,
+    height: 630,
+  },
+};
+
+/** Resolve a guide's hero image: an inline image wins, then the supplemental map. */
+export function getGuideHeroImage(guide: GuidePage): GuideImage | undefined {
+  return guide.image ?? supplementalGuideImages[guide.slug];
 }

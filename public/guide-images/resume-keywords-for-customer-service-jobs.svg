@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Customer service resume keyword groups</title>
+  <desc id="desc">Keyword groups for customer service resumes: channels, systems, outcomes, and proven soft skills.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Customer Service Resume Keywords</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Pair each keyword with a specific example a reviewer can believe.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,214)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="26" y="46" fill="#3730a3" font-size="21" font-weight="700">Channels</text>
+      <text x="26" y="86" fill="#334155" font-size="18">phone, chat, and email support,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">order tracking, returns</text>
+    </g>
+    <g transform="translate(614,214)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="26" y="46" fill="#155e75" font-size="21" font-weight="700">Systems</text>
+      <text x="26" y="86" fill="#334155" font-size="18">Zendesk, Freshdesk, CRM,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">help desk, ticketing</text>
+    </g>
+    <g transform="translate(96,386)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="26" y="46" fill="#065f46" font-size="21" font-weight="700">Outcomes</text>
+      <text x="26" y="86" fill="#334155" font-size="18">CSAT, resolution rate,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">refunds, escalations handled</text>
+    </g>
+    <g transform="translate(614,386)">
+      <rect x="0" y="0" width="490" height="150" rx="16" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+      <text x="26" y="46" fill="#c2410c" font-size="21" font-weight="700">Proven soft skills</text>
+      <text x="26" y="86" fill="#334155" font-size="18">de-escalation, clear writing,</text>
+      <text x="26" y="112" fill="#334155" font-size="18">patience shown through results</text>
+    </g>
+  </g>
+</svg>

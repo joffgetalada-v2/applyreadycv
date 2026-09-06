@@ -351,6 +351,87 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="border-y border-slate-200 bg-white/70">
+          <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
+            <p className="text-sm font-semibold uppercase text-indigo-700">
+              How it works
+            </p>
+            <h2 className="mt-3 text-3xl font-semibold text-slate-950">
+              How ApplyReadyCV reviews your resume
+            </h2>
+            <div className="mt-5 space-y-4 text-base leading-7 text-slate-600">
+              <p>
+                Most resumes are rejected for boring, fixable reasons: a key
+                section is missing, the wording is vague, or the language does
+                not match the job posting. ApplyReadyCV was built to catch those
+                problems before you apply, using a transparent, browser-based
+                check instead of a black-box score. Your resume text is analyzed
+                locally in your browser and is never uploaded to a server or
+                saved to a resume database, so you can review an early draft
+                without giving up your privacy.
+              </p>
+              <p>
+                The checker looks at five practical areas. First,{" "}
+                <Link
+                  href="/guides/ats-resume-checker-guide"
+                  className="font-semibold text-indigo-700 hover:text-indigo-900"
+                >
+                  ATS readability
+                </Link>{" "}
+                — whether your contact details, section headings, and text can be
+                read cleanly by both software and a recruiter. Second,{" "}
+                <Link
+                  href="/guides/resume-keywords-guide"
+                  className="font-semibold text-indigo-700 hover:text-indigo-900"
+                >
+                  keyword match
+                </Link>{" "}
+                against a job description you paste, so you can see which
+                important role terms are present and which are missing. Third,
+                clarity and{" "}
+                <Link
+                  href="/guides/resume-accomplishment-examples"
+                  className="font-semibold text-indigo-700 hover:text-indigo-900"
+                >
+                  achievements
+                </Link>{" "}
+                — whether your bullets show measurable results instead of a list
+                of duties. Fourth, application fit for the kind of role you are
+                targeting. Fifth, completeness: the core sections a reviewer
+                expects to find.
+              </p>
+              <p>
+                The result is a score out of 100 with a short list of prioritized
+                fixes. Treat it as an editing guide, not a verdict. A missing
+                keyword is a prompt to review, not a command — only add terms
+                that honestly describe your experience. No checker, including this
+                one, can guarantee interviews, recruiter decisions, or that a
+                specific applicant tracking system will approve your file. What it
+                can do is turn a vague feeling that your resume is &ldquo;not
+                working&rdquo; into a concrete checklist you can act on in a few
+                minutes.
+              </p>
+              <p>
+                If you are starting from a blank page, read the{" "}
+                <Link
+                  href="/guides/how-to-write-a-resume"
+                  className="font-semibold text-indigo-700 hover:text-indigo-900"
+                >
+                  step-by-step guide to writing a resume
+                </Link>
+                , then run your draft through the checker and use the{" "}
+                <Link
+                  href="/guides/resume-score-checker-guide"
+                  className="font-semibold text-indigo-700 hover:text-indigo-900"
+                >
+                  score guide
+                </Link>{" "}
+                to decide what to fix first.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase text-indigo-700">FAQ</p>
           <h2 className="mt-3 text-3xl font-semibold text-slate-950">

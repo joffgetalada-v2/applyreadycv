@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
 import { SimplePageLayout } from "@/components/content/simple-page-layout";
 import { JsonLd } from "@/components/seo/json-ld";
+import { normalizeAdSenseClientId } from "@/lib/adsense";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import { breadcrumbSchema, webPageSchema } from "@/lib/seo/schema";
 import { SITE_LAST_UPDATED, supportPages } from "@/lib/site";
 
 const page = supportPages.cookies;
+
+// Present tense once AdSense is configured (ads live); "when enabled" otherwise.
+const adsEnabled = Boolean(
+  normalizeAdSenseClientId(process.env.NEXT_PUBLIC_GOOGLE_ADSENSE_CLIENT),
+);
 
 export const metadata: Metadata = createPageMetadata({
   title: page.title,
@@ -52,8 +58,12 @@ export default function CookiePolicyPage() {
             ],
           },
           {
-            title: "Google AdSense when enabled",
-            body: "If ApplyReadyCV is approved for Google AdSense and advertising is enabled, Google and its advertising partners may place or read cookies, use web beacons, process IP addresses, and use other identifiers to serve, limit, personalize, and measure ads. Advertising technology is not used to read resume or job-description text from the checker.",
+            title: adsEnabled
+              ? "Google AdSense advertising cookies"
+              : "Google AdSense when enabled",
+            body: adsEnabled
+              ? "ApplyReadyCV uses Google AdSense. Google and its advertising partners place or read cookies, use web beacons, process IP addresses, and use other identifiers to serve, limit, personalize, and measure ads. Advertising technology is not used to read resume or job-description text from the checker; resume analysis stays in your browser."
+              : "If ApplyReadyCV is approved for Google AdSense and advertising is enabled, Google and its advertising partners may place or read cookies, use web beacons, process IP addresses, and use other identifiers to serve, limit, personalize, and measure ads. Advertising technology is not used to read resume or job-description text from the checker.",
             links: [
               {
                 label: "How Google uses data on partner sites",
@@ -69,7 +79,9 @@ export default function CookiePolicyPage() {
           },
           {
             title: "Consent and privacy choices",
-            body: "Before personalized advertising is served where consent is required, ApplyReadyCV will use a Google-certified consent management platform for visitors in the EEA, the UK, and Switzerland. Applicable US-state privacy choices will also be configured through the advertising privacy controls. You can also manage personalized advertising through Google Ads Settings.",
+            body: adsEnabled
+              ? "For visitors in the EEA, the UK, and Switzerland, a Google-certified consent management platform requests consent before personalized advertising is served, and applicable US-state privacy choices are supported through the advertising privacy controls. You can also manage personalized advertising through Google Ads Settings."
+              : "Before personalized advertising is served where consent is required, ApplyReadyCV will use a Google-certified consent management platform for visitors in the EEA, the UK, and Switzerland. Applicable US-state privacy choices will also be configured through the advertising privacy controls. You can also manage personalized advertising through Google Ads Settings.",
             links: [
               {
                 label: "Google Ads Settings",

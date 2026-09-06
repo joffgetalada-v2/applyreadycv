@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Three resume formats compared</title>
+  <desc id="desc">Chronological, functional, and combination resume layouts shown side by side with who each suits.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Which Resume Format Fits You?</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Chronological is safest for most; the others solve specific situations.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,206)">
+      <rect x="0" y="0" width="320" height="330" rx="18" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <text x="24" y="44" fill="#3730a3" font-size="22" font-weight="700">Chronological</text>
+      <rect x="24" y="66" width="180" height="14" rx="7" fill="#c7d2fe"/>
+      <rect x="24" y="96" width="272" height="12" rx="6" fill="#e0e7ff"/>
+      <rect x="24" y="120" width="272" height="12" rx="6" fill="#e0e7ff"/>
+      <rect x="24" y="150" width="140" height="14" rx="7" fill="#c7d2fe"/>
+      <rect x="24" y="176" width="272" height="12" rx="6" fill="#e0e7ff"/>
+      <rect x="24" y="200" width="272" height="12" rx="6" fill="#e0e7ff"/>
+      <text x="24" y="264" fill="#0f172a" font-size="17">Best for a steady</text>
+      <text x="24" y="288" fill="#0f172a" font-size="17">history in one field.</text>
+    </g>
+    <g transform="translate(440,206)">
+      <rect x="0" y="0" width="320" height="330" rx="18" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <text x="24" y="44" fill="#155e75" font-size="22" font-weight="700">Functional</text>
+      <rect x="24" y="66" width="200" height="14" rx="7" fill="#a5f3fc"/>
+      <rect x="24" y="96" width="272" height="12" rx="6" fill="#cffafe"/>
+      <rect x="24" y="120" width="240" height="12" rx="6" fill="#cffafe"/>
+      <rect x="24" y="150" width="160" height="14" rx="7" fill="#a5f3fc"/>
+      <rect x="24" y="176" width="272" height="12" rx="6" fill="#cffafe"/>
+      <rect x="24" y="200" width="210" height="12" rx="6" fill="#cffafe"/>
+      <text x="24" y="264" fill="#0f172a" font-size="17">Skills-first for gaps</text>
+      <text x="24" y="288" fill="#0f172a" font-size="17">or career changes.</text>
+    </g>
+    <g transform="translate(784,206)">
+      <rect x="0" y="0" width="320" height="330" rx="18" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <text x="24" y="44" fill="#065f46" font-size="22" font-weight="700">Combination</text>
+      <rect x="24" y="66" width="180" height="14" rx="7" fill="#bbf7d0"/>
+      <rect x="24" y="96" width="272" height="12" rx="6" fill="#d1fae5"/>
+      <rect x="24" y="120" width="150" height="14" rx="7" fill="#bbf7d0"/>
+      <rect x="24" y="146" width="272" height="12" rx="6" fill="#d1fae5"/>
+      <rect x="24" y="170" width="272" height="12" rx="6" fill="#d1fae5"/>
+      <rect x="24" y="200" width="220" height="12" rx="6" fill="#d1fae5"/>
+      <text x="24" y="264" fill="#0f172a" font-size="17">Skills plus a clear</text>
+      <text x="24" y="288" fill="#0f172a" font-size="17">dated timeline.</text>
+    </g>
+  </g>
+</svg>

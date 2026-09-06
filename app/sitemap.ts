@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { guidePages } from "@/lib/guides";
+import { getGuideHeroImage, guidePages } from "@/lib/guides";
 import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
 import { SITE_LAST_UPDATED, absoluteUrl, sitemapRoutes } from "@/lib/site";
 
@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...new Set(routes)].map((route) => {
     const guide = guidesByPath.get(route);
+    const heroImage = guide ? getGuideHeroImage(guide) : undefined;
     const isMachineReadable = route === "/llms.txt" || route === "/pricing.md";
 
     return {
@@ -23,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: guide?.updatedAt
         ? new Date(guide.updatedAt)
         : siteLastModified,
-      ...(guide?.image ? { images: [absoluteUrl(guide.image.src)] } : {}),
+      ...(heroImage ? { images: [absoluteUrl(heroImage.src)] } : {}),
       changeFrequency:
         route === "/" || route === "/guides"
           ? "weekly"

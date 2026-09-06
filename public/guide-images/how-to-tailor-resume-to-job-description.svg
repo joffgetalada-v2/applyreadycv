@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Tailoring a resume to a job description</title>
+  <desc id="desc">Three steps: read the job post requirements, match true evidence, and rewrite bullets before checking.</desc>
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="58" y="54" width="1084" height="522" rx="28" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="96" y="118" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">Tailor to the Job, Honestly</text>
+  <text x="96" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="20">Map real requirements to real evidence — one role at a time.</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(96,220)">
+      <rect x="0" y="0" width="310" height="290" rx="18" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+      <circle cx="46" cy="52" r="24" fill="#4f46e5"/>
+      <text x="46" y="60" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="700">1</text>
+      <text x="88" y="60" fill="#3730a3" font-size="22" font-weight="700">Read the post</text>
+      <text x="28" y="118" fill="#0f172a" font-size="19">List repeated skills,</text>
+      <text x="28" y="146" fill="#0f172a" font-size="19">tools, and outcomes</text>
+      <text x="28" y="174" fill="#0f172a" font-size="19">the employer names.</text>
+    </g>
+    <g transform="translate(445,220)">
+      <rect x="0" y="0" width="310" height="290" rx="18" fill="#ecfeff" stroke="#a5f3fc" stroke-width="2"/>
+      <circle cx="46" cy="52" r="24" fill="#0e7490"/>
+      <text x="46" y="60" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="700">2</text>
+      <text x="88" y="60" fill="#155e75" font-size="22" font-weight="700">Match truth</text>
+      <text x="28" y="118" fill="#0f172a" font-size="19">Keep only what your</text>
+      <text x="28" y="146" fill="#0f172a" font-size="19">real experience,</text>
+      <text x="28" y="174" fill="#0f172a" font-size="19">tools, or training</text>
+      <text x="28" y="202" fill="#0f172a" font-size="19">can support.</text>
+    </g>
+    <g transform="translate(794,220)">
+      <rect x="0" y="0" width="310" height="290" rx="18" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="2"/>
+      <circle cx="46" cy="52" r="24" fill="#047857"/>
+      <text x="46" y="60" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="700">3</text>
+      <text x="88" y="60" fill="#065f46" font-size="22" font-weight="700">Rewrite</text>
+      <text x="28" y="118" fill="#0f172a" font-size="19">Put role language in</text>
+      <text x="28" y="146" fill="#0f172a" font-size="19">the summary, skills,</text>
+      <text x="28" y="174" fill="#0f172a" font-size="19">and bullets, then</text>
+      <text x="28" y="202" fill="#0f172a" font-size="19">run the checker.</text>
+    </g>
+  </g>
+</svg>
