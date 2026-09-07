@@ -48,6 +48,8 @@ export type GuidePage = {
   updatedAt?: string;
   eyebrow: string;
   intro: string;
+  /** Optional 40-55 word direct answer for featured-snippet capture. */
+  answer?: string;
   summary: string[];
   image?: GuideImage;
   sections: GuideSection[];
@@ -5670,4 +5672,29 @@ export function getGuideRelatedLinks(guide: GuidePage): GuideLink[] {
   const extra = supplementalRelatedLinks[guide.slug] ?? [];
   const seen = new Set(guide.relatedLinks.map((link) => link.href));
   return [...guide.relatedLinks, ...extra.filter((link) => !seen.has(link.href))];
+}
+
+/**
+ * Concise, self-contained direct answers for question-style guides, rendered as
+ * a lead "quick answer" block to target featured snippets. Kept as a map so it
+ * can be extended without editing each guide object.
+ */
+export const guideAnswers: Record<string, string> = {
+  "cv-vs-resume-difference":
+    "A resume is a short (usually one-page) summary of the skills and recent experience most relevant to a specific job — the norm in the US and the Philippines. A CV (curriculum vitae) is a longer, complete record of your career and academic history, standard in the UK, EU, and academia.",
+  "one-page-vs-two-page-resume":
+    "Use one page if you have under about 10 years of relevant experience, and two pages when extra roles, achievements, or technical detail genuinely support the job. Length matters less than relevance: never pad to fill a second page, and never shrink text to force everything onto one.",
+  "resume-format-chronological-functional-combination":
+    "Most job seekers should use the reverse-chronological format (most recent job first) because recruiters and ATS software expect it. Use a combination format to lead with skills while keeping a clear timeline, and be cautious with purely functional formats, which hide dates and can raise recruiter suspicion.",
+  "how-to-answer-expected-salary":
+    "Research a realistic market range first, then either give that range, politely defer until you know more about the role, or ask for the employer's budgeted range. On a required application field, enter a researched range or your target figure rather than a single fixed, non-negotiable number.",
+  "why-not-getting-interviews":
+    "If applications get no response, check the resume first: is it tailored to each job, readable by ATS software, using the posting's keywords, and showing measurable achievements instead of duties? Role fit and application volume matter too, but these fixable resume issues are the most common cause worth ruling out.",
+  "best-resume-file-format-for-ats":
+    "Submit a PDF unless the posting or application form specifically asks for a Word (.docx) file. Both are readable by modern ATS software; a text-based PDF preserves your layout while some older systems parse .docx more reliably — so always follow the employer's stated instruction first.",
+};
+
+/** Resolve a guide's featured-snippet answer: inline field wins, then the map. */
+export function getGuideAnswer(guide: GuidePage): string | undefined {
+  return guide.answer ?? guideAnswers[guide.slug];
 }

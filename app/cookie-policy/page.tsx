@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SimplePageLayout } from "@/components/content/simple-page-layout";
 import { JsonLd } from "@/components/seo/json-ld";
 import { normalizeAdSenseClientId } from "@/lib/adsense";
+import { hasAnyAffiliateTools } from "@/lib/monetization";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import { breadcrumbSchema, webPageSchema } from "@/lib/seo/schema";
 import { SITE_LAST_UPDATED, supportPages } from "@/lib/site";
@@ -91,6 +92,17 @@ export default function CookiePolicyPage() {
               { label: "Read the full privacy policy", href: "/privacy" },
             ],
           },
+          ...(hasAnyAffiliateTools
+            ? [
+                {
+                  title: "Affiliate links",
+                  body: "Some pages include affiliate links to third-party tools. If you follow one, the destination site may set its own cookies to attribute a referral. ApplyReadyCV does not receive your resume or job-description text through these links, and affiliate relationships never affect the checker's score or our guidance.",
+                  links: [
+                    { label: "Read the full disclosure", href: "/disclosure" },
+                  ],
+                },
+              ]
+            : []),
           {
             title: "Policy changes",
             body: "This policy will be updated when a material analytics, advertising, consent, or storage feature changes. The updated date at the top identifies the current version.",

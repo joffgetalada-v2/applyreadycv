@@ -2,12 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, ListChecks } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { RecommendedTools } from "@/components/monetization/recommended-tools";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
 import {
+  getGuideAnswer,
   getGuideHeroImage,
   getGuideRelatedLinks,
   type GuidePage,
 } from "@/lib/guides";
+import { affiliateContextForGuide } from "@/lib/monetization";
 import { EDITORIAL_AUTHOR } from "@/lib/editorial";
 
 function formatGuideDate(value?: string) {
@@ -34,6 +37,7 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
   const updatedAt = formatGuideDate(guide.updatedAt);
   const heroImage = getGuideHeroImage(guide);
   const relatedLinks = getGuideRelatedLinks(guide);
+  const quickAnswer = getGuideAnswer(guide);
   const sectionLinks = guide.sections.map((section) => ({
     title: section.title,
     id: sectionId(section.title),
@@ -100,6 +104,17 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
 
       <section className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:px-8">
         <article className="min-w-0 space-y-10">
+          {quickAnswer && (
+            <div className="rounded-lg border border-slate-200 border-l-4 border-l-indigo-500 bg-white p-5">
+              <p className="text-xs font-semibold uppercase tracking-wide text-indigo-700">
+                Quick answer
+              </p>
+              <p className="mt-2 text-base leading-7 text-slate-700">
+                {quickAnswer}
+              </p>
+            </div>
+          )}
+
           <div className="grid gap-4 md:grid-cols-3">
             {guide.summary.map((item) => (
               <div
@@ -291,6 +306,8 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
               ))}
             </div>
           </div>
+
+          <RecommendedTools context={affiliateContextForGuide(guide.slug)} />
 
           <div className="rounded-lg border border-slate-200 bg-white p-5">
             <p className="text-sm font-semibold text-slate-950">

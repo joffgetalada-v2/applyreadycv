@@ -1,5 +1,6 @@
 import type { LucideIcon } from "lucide-react";
 import type { AnalysisMode } from "@/lib/analyzer/types";
+import { hasDigitalProducts } from "@/lib/monetization";
 
 export const SITE_NAME = "ApplyReadyCV";
 export const SITE_HOST = "applyreadycv.com";
@@ -156,6 +157,9 @@ export const footerGroups: FooterGroup[] = [
       { href: "/remote-cv-checker", label: "Remote CV Checker" },
       { href: "/freelance-cv-checker", label: "Freelance CV Checker" },
       { href: "/local-job-cv-checker", label: "Local Job CV Checker" },
+      ...(hasDigitalProducts
+        ? [{ href: "/templates", label: "Resume Templates" }]
+        : []),
     ],
   },
   {
@@ -179,6 +183,7 @@ export const footerGroups: FooterGroup[] = [
       { href: "/contact", label: "Contact" },
       { href: "/privacy", label: "Privacy Policy" },
       { href: "/cookie-policy", label: "Cookie Policy" },
+      { href: "/disclosure", label: "Disclosure" },
       { href: "/terms", label: "Terms & Disclaimer" },
       { href: "/support", label: "Support ApplyReadyCV" },
     ],
