@@ -3,7 +3,11 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, ListChecks } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
-import { getGuideHeroImage, type GuidePage } from "@/lib/guides";
+import {
+  getGuideHeroImage,
+  getGuideRelatedLinks,
+  type GuidePage,
+} from "@/lib/guides";
 import { EDITORIAL_AUTHOR } from "@/lib/editorial";
 
 function formatGuideDate(value?: string) {
@@ -29,6 +33,7 @@ function sectionId(title: string) {
 export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
   const updatedAt = formatGuideDate(guide.updatedAt);
   const heroImage = getGuideHeroImage(guide);
+  const relatedLinks = getGuideRelatedLinks(guide);
   const sectionLinks = guide.sections.map((section) => ({
     title: section.title,
     id: sectionId(section.title),
@@ -270,7 +275,7 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
               Related resources
             </h2>
             <div className="mt-4 grid gap-4">
-              {guide.relatedLinks.map((link) => (
+              {relatedLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}

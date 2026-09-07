@@ -1,11 +1,14 @@
+import Link from "next/link";
 import {
   AlertTriangle,
+  ArrowRight,
   CheckCircle2,
   ClipboardList,
   Compass,
   Copy,
   RotateCcw,
   Target,
+  Wrench,
 } from "lucide-react";
 import type {
   AnalysisMode,
@@ -14,6 +17,39 @@ import type {
   RoleSuggestion,
 } from "@/lib/analyzer/types";
 import { ScoreMeter } from "@/components/checker/score-meter";
+
+// Route the user from their weakest scoring category to the guide that fixes it.
+const categoryGuide: Record<string, { href: string; label: string }> = {
+  atsReadability: {
+    href: "/guides/ats-resume-formatting-tips",
+    label: "ATS Resume Formatting Tips",
+  },
+  jobMatch: {
+    href: "/guides/resume-keywords-guide",
+    label: "Resume Keywords Guide",
+  },
+  clarityAchievements: {
+    href: "/guides/resume-accomplishment-examples",
+    label: "Resume Accomplishment Examples",
+  },
+  completeness: {
+    href: "/guides/how-to-write-a-resume",
+    label: "How to Write a Resume",
+  },
+};
+
+const modeFitGuide: Record<AnalysisMode, { href: string; label: string }> = {
+  general: { href: "/guides/how-to-write-a-resume", label: "How to Write a Resume" },
+  remote: { href: "/guides/remote-job-cv-guide", label: "Remote Job CV Guide" },
+  freelance: {
+    href: "/guides/freelance-cv-checklist",
+    label: "Freelance CV Checklist",
+  },
+  local: {
+    href: "/guides/local-job-cv-philippines",
+    label: "Local Job CV (Philippines)",
+  },
+};
 
 type ReportCardProps = {
   mode: AnalysisMode;
@@ -78,6 +114,24 @@ export function ReportCard({
   onCopy,
   onStartOver,
 }: ReportCardProps) {
+  const weakest = categoryRows.reduce(
+    (worst, category) => {
+      const ratio = result.categories[category.key] / category.max;
+      return ratio < worst.ratio
+        ? { key: category.key as string, label: category.label, ratio }
+        : worst;
+    },
+    { key: "", label: "", ratio: Number.POSITIVE_INFINITY },
+  );
+  const weakestGuide =
+    weakest.key === "modeFit"
+      ? modeFitGuide[mode]
+      : categoryGuide[weakest.key] ?? categoryGuide.completeness;
+  const weakestLabel =
+    weakest.key === "modeFit" && mode === "general"
+      ? "Application fit"
+      : weakest.label;
+
   return (
     <section
       aria-labelledby="report-heading"
@@ -101,6 +155,35 @@ export function ReportCard({
           <p className="mt-3 text-sm leading-6 text-slate-600">{result.summary}</p>
         </div>
       </div>
+
+      {weakestGuide && (
+        <div className="border-b border-slate-200 p-5">
+          <Link
+            href={weakestGuide.href}
+            className="group flex flex-col gap-3 rounded-lg border border-indigo-200 bg-indigo-50/60 p-4 transition hover:border-indigo-300 hover:bg-indigo-50 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <span className="flex items-start gap-3">
+              <Wrench
+                className="mt-0.5 h-5 w-5 shrink-0 text-indigo-700"
+                aria-hidden="true"
+              />
+              <span>
+                <span className="block text-sm font-semibold text-slate-950">
+                  Fix this first: {weakestLabel}
+                </span>
+                <span className="mt-1 block text-sm leading-6 text-slate-600">
+                  Your lowest-scoring area. Read {weakestGuide.label} for
+                  practical, honest ways to improve it, then re-run the check.
+                </span>
+              </span>
+            </span>
+            <span className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-lg bg-indigo-700 px-3.5 py-2 text-sm font-semibold text-white transition group-hover:bg-indigo-800 sm:self-auto">
+              Read the guide
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </span>
+          </Link>
+        </div>
+      )}
 
       <div className="grid gap-6 p-5 xl:grid-cols-[0.92fr_1.08fr]">
         <div className="space-y-6">

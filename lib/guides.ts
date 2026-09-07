@@ -5579,3 +5579,95 @@ export const supplementalGuideImages: Record<string, GuideImage> = {
 export function getGuideHeroImage(guide: GuidePage): GuideImage | undefined {
   return guide.image ?? supplementalGuideImages[guide.slug];
 }
+
+// Reusable link objects for the newest guides, so older guides can link back to
+// them (reciprocal internal linking / topic clusters) without editing each
+// large guide object. Merged into the sidebar in guide-article-layout.
+const NEW_GUIDE_LINKS = {
+  writeResume: {
+    label: "How to Write a Resume",
+    href: "/guides/how-to-write-a-resume",
+    description: "The full step-by-step process from a blank page to a final check.",
+  },
+  formats: {
+    label: "Resume Format Guide",
+    href: "/guides/resume-format-chronological-functional-combination",
+    description: "Chronological vs functional vs combination — which layout to use.",
+  },
+  writeCover: {
+    label: "How to Write a Cover Letter",
+    href: "/guides/how-to-write-a-cover-letter",
+    description: "A simple structure plus an honest example you can adapt.",
+  },
+  coverExamples: {
+    label: "Cover Letter Examples",
+    href: "/guides/cover-letter-examples",
+    description: "Situation-based examples for no experience, career change, and remote roles.",
+  },
+  actionVerbs: {
+    label: "Resume Action Verbs & Power Words",
+    href: "/guides/resume-action-verbs-power-words",
+    description: "Strong verbs to use and weak words to cut, paired with evidence.",
+  },
+  linkedinHeadline: {
+    label: "LinkedIn Headline Examples",
+    href: "/guides/linkedin-headline-examples",
+    description: "Copy-ready headline formulas by role and job-search status.",
+  },
+  expectedSalary: {
+    label: "How to Answer Expected Salary",
+    href: "/guides/how-to-answer-expected-salary",
+    description: "Safe ways to respond on application forms and in email.",
+  },
+  whyNoInterviews: {
+    label: "Why You're Not Getting Interviews",
+    href: "/guides/why-not-getting-interviews",
+    description: "A resume diagnostic for when applications get no response.",
+  },
+} as const satisfies Record<string, GuideLink>;
+
+/**
+ * Extra contextual links from established guides to the newer cluster guides.
+ * Keyed by the OLDER guide's slug. Appended (deduped) to that guide's own
+ * relatedLinks in the article sidebar so the new guides earn inbound links.
+ */
+export const supplementalRelatedLinks: Record<string, GuideLink[]> = {
+  "resume-summary-examples": [
+    NEW_GUIDE_LINKS.writeResume,
+    NEW_GUIDE_LINKS.actionVerbs,
+    NEW_GUIDE_LINKS.linkedinHeadline,
+  ],
+  "resume-accomplishment-examples": [
+    NEW_GUIDE_LINKS.actionVerbs,
+    NEW_GUIDE_LINKS.writeResume,
+  ],
+  "resume-skills-section-guide": [NEW_GUIDE_LINKS.actionVerbs],
+  "resume-contact-information": [NEW_GUIDE_LINKS.writeResume],
+  "cv-vs-resume-difference": [NEW_GUIDE_LINKS.writeResume, NEW_GUIDE_LINKS.formats],
+  "no-experience-cv-guide": [NEW_GUIDE_LINKS.writeResume, NEW_GUIDE_LINKS.writeCover],
+  "linkedin-url-on-resume": [NEW_GUIDE_LINKS.linkedinHeadline],
+  "resume-cover-letter-match": [
+    NEW_GUIDE_LINKS.writeCover,
+    NEW_GUIDE_LINKS.coverExamples,
+    NEW_GUIDE_LINKS.expectedSalary,
+  ],
+  "career-change-resume-guide": [
+    NEW_GUIDE_LINKS.formats,
+    NEW_GUIDE_LINKS.coverExamples,
+  ],
+  "employment-gap-on-resume": [NEW_GUIDE_LINKS.formats],
+  "one-page-vs-two-page-resume": [NEW_GUIDE_LINKS.formats],
+  "how-to-check-if-resume-is-ats-friendly": [NEW_GUIDE_LINKS.formats],
+  "common-cv-mistakes": [NEW_GUIDE_LINKS.whyNoInterviews],
+  "ats-vs-human-resume-review": [NEW_GUIDE_LINKS.whyNoInterviews],
+  "how-to-tailor-resume-to-job-description": [NEW_GUIDE_LINKS.whyNoInterviews],
+  "resume-score-checker-guide": [NEW_GUIDE_LINKS.whyNoInterviews],
+  "bpo-resume-keywords-philippines": [NEW_GUIDE_LINKS.expectedSalary],
+};
+
+/** A guide's own relatedLinks plus any supplemental links, deduped by href. */
+export function getGuideRelatedLinks(guide: GuidePage): GuideLink[] {
+  const extra = supplementalRelatedLinks[guide.slug] ?? [];
+  const seen = new Set(guide.relatedLinks.map((link) => link.href));
+  return [...guide.relatedLinks, ...extra.filter((link) => !seen.has(link.href))];
+}

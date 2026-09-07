@@ -76,6 +76,21 @@ const intentLinks = [
 
 const popularGuides = [
   {
+    title: "How to write a resume",
+    href: "/guides/how-to-write-a-resume",
+    body: "The full step-by-step process from a blank page to a checked, ready draft.",
+  },
+  {
+    title: "Best resume format",
+    href: "/guides/resume-format-chronological-functional-combination",
+    body: "Chronological vs functional vs combination — choose the right layout for your situation.",
+  },
+  {
+    title: "Why you're not getting interviews",
+    href: "/guides/why-not-getting-interviews",
+    body: "A resume diagnostic for when applications get no response, with the fixes to check first.",
+  },
+  {
     title: "ATS resume checker guide",
     href: "/guides/ats-resume-checker-guide",
     body: "Learn how ATS-style checks work, what scores can show, and where their limits are.",
@@ -86,19 +101,9 @@ const popularGuides = [
     body: "Use job-description keywords naturally without adding unsupported claims.",
   },
   {
-    title: "Remote resume keywords",
-    href: "/guides/remote-resume-keywords",
-    body: "Find remote job terms for async communication, tools, documentation, and ownership.",
-  },
-  {
     title: "Local job CV Philippines",
     href: "/guides/local-job-cv-philippines",
     body: "Review contact details, availability, local keywords, and fresh graduate evidence.",
-  },
-  {
-    title: "Freelance CV checklist",
-    href: "/guides/freelance-cv-checklist",
-    body: "Build a client-ready profile with service focus, project proof, and outcomes.",
   },
 ];
 
@@ -229,7 +234,7 @@ export default function Home() {
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
-              <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-5">
+              <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
                 {popularGuides.map((item) => (
                   <Link
                     key={item.href}

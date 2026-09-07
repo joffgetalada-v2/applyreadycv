@@ -16,6 +16,7 @@ import { ScoreMeter } from "@/components/checker/score-meter";
 import { analyzeResume } from "@/lib/analyzer/analyzeResume";
 import { extractResumeText } from "@/lib/analyzer/textExtraction";
 import type { AnalysisMode, AnalysisResult } from "@/lib/analyzer/types";
+import { SITE_URL } from "@/lib/site";
 
 export type CheckerInputSnapshot = {
   hasResumeText: boolean;
@@ -33,6 +34,7 @@ type ResumeCheckerProps = {
 
 function recommendationsText(result: AnalysisResult) {
   return [
+    `Checked free at ${SITE_URL}`,
     `ApplyReadyCV score: ${result.score}/100 - ${result.label}`,
     result.summary,
     "",
@@ -59,6 +61,8 @@ function recommendationsText(result: AnalysisResult) {
     result.roleFitCompass.nextBestAction,
     "",
     "Disclaimer: This tool cannot guarantee interviews or ATS approval. It checks readability, relevance, completeness, and common application issues.",
+    "",
+    `Run your own free, private resume check at ${SITE_URL}`,
   ].join("\n");
 }
 

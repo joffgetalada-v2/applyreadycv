@@ -1,12 +1,15 @@
 import type { MetadataRoute } from "next";
 import { getGuideHeroImage, guidePages } from "@/lib/guides";
 import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
-import { SITE_LAST_UPDATED, absoluteUrl, sitemapRoutes } from "@/lib/site";
+import { absoluteUrl, sitemapRoutes } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteLastModified = new Date(SITE_LAST_UPDATED);
+  // Build/deploy time, so lastmod advances automatically on every deploy
+  // instead of being frozen to a hardcoded constant.
+  const siteLastModified = new Date();
   const guidesByPath = new Map(guidePages.map((guide) => [guide.path, guide]));
   const routes = [
+    "/",
     ...sitemapRoutes,
     ...canonicalSeoLandingPageList.map((page) => page.path),
     ...guidePages.map((guide) => guide.path),
