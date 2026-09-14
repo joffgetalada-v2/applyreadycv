@@ -35,7 +35,7 @@ export const extraGuidePages: GuidePage[] = [
         "body": [
           "Before you write a single line, decide how the page will be organized. The format controls what a recruiter sees first and how easily applicant tracking software can read your history. Three layouts cover almost every situation: reverse-chronological, functional, and combination.",
           "The reverse-chronological format lists your most recent job first and works backward. It is the most familiar to recruiters and the safest for ATS parsing, so most people should use it. The functional format leads with skills and downplays dates, which can help career changers or people with gaps, but it sometimes raises questions and can confuse parsing software. The combination format keeps a skills-focused top section and a dated work history below, giving you flexibility without hiding your timeline.",
-          "If you are unsure, start with reverse-chronological and change it only if your situation truly needs something else. Our guide on resume format types compares each layout in more depth, but the table below gives you a quick way to decide."
+          "If you are unsure, start with reverse-chronological and change it only if your situation truly needs something else. [Our guide on resume format types](/guides/resume-format-chronological-functional-combination) compares each layout in more depth, but the table below gives you a quick way to decide."
         ],
         "bullets": [
           "Save and send as a PDF unless the posting specifically asks for .docx.",
@@ -76,7 +76,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "Write a contact header recruiters can actually use",
         "body": [
           "The top of your resume is not the place to be creative. Include your name, a phone number, a professional email address, your city and country or region, and a link to your LinkedIn profile or portfolio. That is enough for a recruiter to identify you and reach out quickly.",
-          "Leave off your full street address, date of birth, marital status, and a photo unless a specific market or employer clearly requires them. Use an email that is some version of your real name rather than a nickname from years ago, and if you add a LinkedIn URL, shorten it so it is clean and readable. Our resume contact information guide and the guide on adding a LinkedIn URL cover the details.",
+          "Leave off your full street address, date of birth, marital status, and a photo unless a specific market or employer clearly requires them. Use an email that is some version of your real name rather than a nickname from years ago, and if you add a LinkedIn URL, shorten it so it is clean and readable. [Our resume contact information guide](/guides/resume-contact-information) and [the guide on adding a LinkedIn URL](/guides/linkedin-url-on-resume) cover the details.",
           "Keep this section compact. It should sit at the very top, take only a line or two, and never push your experience below the fold on the first page."
         ],
         "bullets": [
@@ -92,7 +92,7 @@ export const extraGuidePages: GuidePage[] = [
         "body": [
           "A summary is two to four sentences under your header that tell the reader who you are professionally and what you are targeting. It is optional, but it helps when a recruiter skims the top third of the page in only a few seconds.",
           "Keep it specific. Name your role or field, your years or type of experience, one or two genuine strengths, and the kind of work you want. Avoid empty phrases such as hardworking team player seeking growth, because they describe almost everyone and prove nothing. Concrete details do more work in less space.",
-          "If you are early in your career, a summary can still work by focusing on your field of study, your strongest skills, and the type of role you are pursuing. Our resume summary examples guide shows strong openings for support, admin, virtual assistant, and entry-level applicants."
+          "If you are early in your career, a summary can still work by focusing on your field of study, your strongest skills, and the type of role you are pursuing. [Our resume summary examples guide](/guides/resume-summary-examples) shows strong openings for support, admin, virtual assistant, and entry-level applicants."
         ],
         "bullets": [
           "Include: your role or field, experience level, one or two key skills, and your target.",
@@ -105,7 +105,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "Build the experience section with achievement bullets",
         "body": [
           "This is the part recruiters read most closely, so give it the most care. For each job, list your title, the employer, the location, and the dates. Then add three to six bullets that show what you did and what changed because of your work.",
-          "Start each bullet with a specific action verb, name the work plainly, and add evidence you can defend. Numbers help when they are true, but scope, frequency, tools, and outcomes count too. Never invent a metric, because a recruiter can ask about any line during an interview. Our resume action verbs guide and the accomplishment examples guide give you language and before-and-after models to work from.",
+          "Start each bullet with a specific action verb, name the work plainly, and add evidence you can defend. Numbers help when they are true, but scope, frequency, tools, and outcomes count too. Never invent a metric, because a recruiter can ask about any line during an interview. [Our resume action verbs guide](/guides/resume-action-verbs-power-words) and [the accomplishment examples guide](/guides/resume-accomplishment-examples) give you language and before-and-after models to work from.",
           "The difference between a duty and an achievement is usually one added detail. The examples below are not templates to copy word for word; they show how an ordinary responsibility becomes stronger when you add truthful scope or a result."
         ],
         "bullets": [
@@ -145,8 +145,8 @@ export const extraGuidePages: GuidePage[] = [
       {
         "title": "Add a skills section and education",
         "body": [
-          "Your skills section should list the tools, technical abilities, and role-specific capabilities you can genuinely back up. Match them to the job description without copying it word for word, and group them into categories if you have many. Soft skills are fine here, but they land harder when your experience bullets already demonstrate them. The resume skills section guide shows how to turn posting language into a focused list.",
-          "For education, include your degree or program, the institution, and the graduation year or expected date. Fresh graduates can place education higher on the page and add relevant coursework, honors, or projects, which is exactly what our fresh graduate CV guide recommends. Experienced candidates keep this section short and near the bottom.",
+          "Your skills section should list the tools, technical abilities, and role-specific capabilities you can genuinely back up. Match them to the job description without copying it word for word, and group them into categories if you have many. Soft skills are fine here, but they land harder when your experience bullets already demonstrate them. [The resume skills section guide](/guides/resume-skills-section-guide) shows how to turn posting language into a focused list.",
+          "For education, include your degree or program, the institution, and the graduation year or expected date. Fresh graduates can place education higher on the page and add relevant coursework, honors, or projects, which is exactly what [our fresh graduate CV guide](/guides/fresh-graduate-cv-philippines) recommends. Experienced candidates keep this section short and near the bottom.",
           "If you hold certifications or licenses that matter for the role, such as a CPA, an NC II, or a Google certificate, add a short section for them. List only what is current and relevant to the job you want."
         ],
         "bullets": [
@@ -160,7 +160,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "Run a final ATS and keyword check before you send",
         "body": [
           "A finished draft is not the same as a ready application. Read it once for accuracy, once for clarity, and once for how well it fits the specific job. Fix typos, inconsistent verb tenses, and dates that do not line up, since small errors quietly undermine an otherwise strong resume.",
-          "Then compare your resume against the job description. The strongest keywords are the skills and tools that appear in the posting and truthfully match your experience. Place them naturally in your summary, skills, and bullets rather than in a hidden list. Our resume keywords guide and the guide on tailoring a resume to a job description explain how to do this without stuffing.",
+          "Then compare your resume against the job description. The strongest keywords are the skills and tools that appear in the posting and truthfully match your experience. Place them naturally in your summary, skills, and bullets rather than in a hidden list. [Our resume keywords guide](/guides/resume-keywords-guide) and [the guide on tailoring a resume to a job description](/guides/how-to-tailor-resume-to-job-description) explain how to do this without stuffing.",
           "Finally, run it through a checker. ApplyReadyCV reviews readability, keywords, achievements, and completeness right in your browser, so nothing is uploaded anywhere. Treat the report as an editing aid, not a promise: no tool can guarantee interviews, recruiter decisions, or automatic ATS approval."
         ],
         "bullets": [
@@ -596,7 +596,7 @@ export const extraGuidePages: GuidePage[] = [
         "body": [
           "The middle of the letter is where most applicants blur into each other, because they describe themselves without ever mentioning the employer. Strong letters answer two linked questions in plain sentences: why does your background fit this role (why you), and why do you want this specific company or team (why them). The second question is what makes the letter feel written for one job rather than pasted into fifty.",
           "Follow that with an evidence paragraph. Pick one or two proof points from your resume and expand them with brief context and a result. A simple pattern is situation, action, result: what the task was, what you did, and what changed. Numbers help, but honest, specific detail works even without them. The goal is to make the reviewer trust the claim, not to impress with buzzwords.",
-          "Keep both paragraphs tied to the posting. If the job stresses documentation and reducing repeat questions, your evidence should show exactly that, not a general list of everything you have ever done. Choosing the right proof is the same skill as tailoring a resume, and our guide on how to write a resume covers how to pick achievements that match a job description."
+          "Keep both paragraphs tied to the posting. If the job stresses documentation and reducing repeat questions, your evidence should show exactly that, not a general list of everything you have ever done. Choosing the right proof is the same skill as tailoring a resume, and [our guide on how to write a resume](/guides/how-to-write-a-resume) covers how to pick achievements that match a job description."
         ],
         "bullets": [
           "Why you: match your top skills and results to the posted responsibilities.",
@@ -722,7 +722,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "How to use these cover letter examples",
         "body": [
           "A cover letter example is most useful as a model, not a fill-in-the-blank form. Hiring teams read many letters, and a letter that still contains phrases like \"I am a hard-working team player passionate about your industry\" reads as recycled. The examples below are written so you can see how a specific, human letter is built, then rewrite each line with your own experience.",
-          "Every strong letter does roughly the same job in three or four short paragraphs: it names the role, connects your most relevant experience to what the job needs, and closes with a polite, low-pressure invitation to talk. If you want the full reasoning behind that structure, our how-to-write-a-cover-letter guide walks through each part; this page focuses on finished examples you can adapt.",
+          "Every strong letter does roughly the same job in three or four short paragraphs: it names the role, connects your most relevant experience to what the job needs, and closes with a polite, low-pressure invitation to talk. If you want the full reasoning behind that structure, [our how-to-write-a-cover-letter guide](/guides/how-to-write-a-cover-letter) walks through each part; this page focuses on finished examples you can adapt.",
           "As you read, notice what the examples never do. They do not promise the reader an outcome, invent metrics, or claim to be the perfect candidate. They stay accurate and specific, which is what makes them believable and what keeps you comfortable if a detail comes up in the interview."
         ],
         "bullets": [
@@ -779,7 +779,7 @@ export const extraGuidePages: GuidePage[] = [
       {
         "title": "Example 1: Fresh graduate or no-experience cover letter",
         "body": [
-          "This example works when you are applying for a first role and cannot point to full-time jobs yet. The goal is to show effort and reliability from whatever you have done, without apologizing. If your resume still feels thin, our no-experience CV guide covers how to fill it with coursework, projects, and volunteer work.",
+          "This example works when you are applying for a first role and cannot point to full-time jobs yet. The goal is to show effort and reliability from whatever you have done, without apologizing. If your resume still feels thin, [our no-experience CV guide](/guides/no-experience-cv-guide) covers how to fill it with coursework, projects, and volunteer work.",
           "Dear Hiring Manager,",
           "I am writing to apply for the Customer Support Associate role at [Company]. I recently completed my degree in Business Administration at [University], and I am looking for a first role where I can build a career in customer service.",
           "While I am new to full-time work, I have supported real people under pressure. As a volunteer at our university help desk, I answered enrollment and scheduling questions for about 30 students a day during peak registration weeks, and I learned to stay calm, listen fully, and confirm the next step before ending a conversation.",
@@ -791,7 +791,7 @@ export const extraGuidePages: GuidePage[] = [
       {
         "title": "Example 2: Career change cover letter",
         "body": [
-          "When you are switching fields, the reader's first question is whether your old experience is relevant. Answer it directly: name the skills that carry over and show one piece of proof that you are already learning the new field. Do not spend paragraphs justifying why you are leaving your current work. Our career-change resume guide shows how to reframe past roles the same way.",
+          "When you are switching fields, the reader's first question is whether your old experience is relevant. Answer it directly: name the skills that carry over and show one piece of proof that you are already learning the new field. Do not spend paragraphs justifying why you are leaving your current work. [Our career-change resume guide](/guides/career-change-resume-guide) shows how to reframe past roles the same way.",
           "Dear [Hiring Manager Name],",
           "I am applying for the Junior Data Analyst position at [Company]. For the past six years I have worked in retail management, and I am now moving into analytics on purpose, bringing the parts of that experience that transfer directly.",
           "Running a store meant reading numbers every day. I tracked sales, staffing, and inventory, and I used those figures to set schedules and reorder stock. Over the last year I taught myself SQL and spreadsheet analysis in the evenings, and I rebuilt one of my old store reports as a small dashboard so I could practice on data I already understood.",
@@ -803,7 +803,7 @@ export const extraGuidePages: GuidePage[] = [
       {
         "title": "Example 3: Remote role cover letter",
         "body": [
-          "Remote employers screen for habits an office cannot supply: clear written communication, reliable availability, and a workspace that actually functions. Name those directly. This matters for global and Philippine applicants supporting teams overseas, where time-zone overlap and a stable internet setup are real hiring factors. Our remote job CV guide expands on the same signals in resume form.",
+          "Remote employers screen for habits an office cannot supply: clear written communication, reliable availability, and a workspace that actually functions. Name those directly. This matters for global and Philippine applicants supporting teams overseas, where time-zone overlap and a stable internet setup are real hiring factors. [Our remote job CV guide](/guides/remote-job-cv-guide) expands on the same signals in resume form.",
           "Dear Hiring Team,",
           "I am writing to apply for the Remote Executive Assistant role at [Company]. I have three years of administrative experience, two of them fully remote, supporting a manager in a different time zone.",
           "Working remotely taught me to communicate clearly in writing and to protect other people's time. I kept a shared inbox and calendar for a US-based executive while I was based in Manila, flagged urgent items within agreed hours, and sent short end-of-day summaries so nothing waited on a reply overnight. I am comfortable with Google Workspace, Slack, and scheduling tools, and I have a quiet home setup with backup internet.",
@@ -1066,7 +1066,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "Pair every verb with evidence",
         "body": [
           "A strong verb opens a bullet, but it cannot carry the whole line by itself. \"Led a project\" and \"managed inventory\" still leave the reader asking how big, how often, or with what result. The reliable pattern is verb plus scope plus result: start with the action, add how much or for whom, then show what changed or shipped. You do not need a percentage for every bullet -- frequency, team size, tools, deadlines, or volume are all defensible evidence when exact metrics are not available.",
-          "This is where verbs and accomplishments meet. Our guide on resume accomplishment examples walks through turning plain duties into truthful result bullets, and the same discipline applies here: never inflate the verb to compensate for missing proof. If you supported work rather than led it, keep \"supported\" and let the scope do the lifting. The table below shows how a bare verb becomes a complete, credible bullet."
+          "This is where verbs and accomplishments meet. [Our guide on resume accomplishment examples](/guides/resume-accomplishment-examples) walks through turning plain duties into truthful result bullets, and the same discipline applies here: never inflate the verb to compensate for missing proof. If you supported work rather than led it, keep \"supported\" and let the scope do the lifting. The table below shows how a bare verb becomes a complete, credible bullet."
         ],
         "bullets": [
           "Use the pattern: action verb, then scope, then result or context.",
@@ -1118,7 +1118,7 @@ export const extraGuidePages: GuidePage[] = [
       {
         "title": "Check your verbs before you apply",
         "body": [
-          "A single strong bullet can still be wrong for the resume as a whole. After rewriting your openers, read each experience section top to bottom and ask three questions: does every bullet lead with a real action, do the verbs repeat too much, and does each line reach a result or scope? The strongest verbs early in a resume also feed a better professional summary -- our guide on resume summary examples shows how to open with specific, defensible language rather than generic claims.",
+          "A single strong bullet can still be wrong for the resume as a whole. After rewriting your openers, read each experience section top to bottom and ask three questions: does every bullet lead with a real action, do the verbs repeat too much, and does each line reach a result or scope? The strongest verbs early in a resume also feed a better professional summary -- [our guide on resume summary examples](/guides/resume-summary-examples) shows how to open with specific, defensible language rather than generic claims.",
           "Run your draft through ApplyReadyCV to see where action language is thin, passive, or repetitive; the review happens locally in your browser and points you to the lines worth another pass. If you want to understand what an automated system reads and weights, the ATS resume checker guide explains how action language fits alongside keywords, formatting, and completeness. The tool narrows your attention, but the final judgment -- which verb is accurate and which result you can defend -- is always yours."
         ],
         "bullets": [
@@ -1335,7 +1335,7 @@ export const extraGuidePages: GuidePage[] = [
         "body": [
           "Your headline should reflect where you are in your search, not just your job title. Someone actively looking wants to signal availability and direction; someone employed but open wants to stay discoverable without broadcasting a search to their current employer. The examples here cover four common situations.",
           "For active seekers, naming target roles and availability helps recruiters match you. LinkedIn also has a separate Open to Work setting that can add a badge or share your search privately with recruiters, which is different from what you type in the headline itself. For career changers, a short from-to phrase plus a credential or portfolio makes your direction obvious so readers do not assume your old title is your goal.",
-          "Fresh graduates often feel they have nothing to put in a headline, but your degree, a couple of skills, and a genuine willingness to learn are enough to start. If you are still building experience, our guide on how to write a resume pairs well with this, since the same honest, specific language works in both places."
+          "Fresh graduates often feel they have nothing to put in a headline, but your degree, a couple of skills, and a genuine willingness to learn are enough to start. If you are still building experience, [our guide on how to write a resume](/guides/how-to-write-a-resume) pairs well with this, since the same honest, specific language works in both places."
         ],
         "bullets": [
           "Open to work: Open to Customer Support Roles | Voice and Email | 3 Years in BPO | Available Immediately",
@@ -1362,8 +1362,8 @@ export const extraGuidePages: GuidePage[] = [
       {
         "title": "Keep your headline, resume, and profile in sync",
         "body": [
-          "A headline is one signal in a larger picture. When a recruiter clicks through, they compare your headline to your About section, your experience, and often the resume you submitted. If those tell the same story, you look focused; if they conflict, you look uncertain. Before you finalize a headline, glance at your resume summary and make sure the direction matches. Our guide on resume summary examples can help you phrase that opening line so it echoes your headline naturally.",
-          "It is also worth deciding whether to list your profile on your resume at all, and in what form. If your profile is current and consistent, adding a clean link is usually a plus; if it is outdated, fix it first. Our guide on adding a LinkedIn URL on your resume walks through that decision and how to tidy the public URL.",
+          "A headline is one signal in a larger picture. When a recruiter clicks through, they compare your headline to your About section, your experience, and often the resume you submitted. If those tell the same story, you look focused; if they conflict, you look uncertain. Before you finalize a headline, glance at your resume summary and make sure the direction matches. [Our guide on resume summary examples](/guides/resume-summary-examples) can help you phrase that opening line so it echoes your headline naturally.",
+          "It is also worth deciding whether to list your profile on your resume at all, and in what form. If your profile is current and consistent, adding a clean link is usually a plus; if it is outdated, fix it first. [Our guide on adding a LinkedIn URL on your resume](/guides/linkedin-url-on-resume) walks through that decision and how to tidy the public URL.",
           "Once your resume reflects the same role, skills, and direction as your headline, run it through ApplyReadyCV. The checker reviews readability, keywords, achievements, completeness, and job fit in your browser, so you can confirm the story a recruiter sees on LinkedIn is backed by the evidence in the document you actually send."
         ],
         "bullets": [
@@ -1574,7 +1574,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "Mistakes that quietly hurt you",
         "body": [
           "The most common error is guessing without research, which leaves you unable to explain your number if asked. The second is committing to a single exact figure very early, before you know the responsibilities or benefits, which removes your room to negotiate. The third is jumping far above a posted band with no justification, which can filter you out before a human weighs your experience.",
-          "Your salary answer does not stand on its own. If applications keep stalling long before compensation ever comes up, the problem may sit earlier in the funnel; our guide on why you might not be getting interviews walks through those causes. And when you do get space to add context, a short, tailored cover letter is a better place to frame your flexibility than the salary box itself, as covered in our guide on how to write a cover letter.",
+          "Your salary answer does not stand on its own. If applications keep stalling long before compensation ever comes up, the problem may sit earlier in the funnel; [our guide on why you might not be getting interviews](/guides/why-not-getting-interviews) walks through those causes. And when you do get space to add context, a short, tailored cover letter is a better place to frame your flexibility than the salary box itself, as covered in [our guide on how to write a cover letter](/guides/how-to-write-a-cover-letter).",
           "Above all, keep every claim honest. Do not inflate your current pay if a form asks for it, and never present an invented market figure as fact. Quote the band your research supports, say clearly that it is a range, and let the conversation about the full package do the rest."
         ],
         "bullets": [
@@ -1687,7 +1687,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "Reason 1: the resume is not tailored to the role",
         "body": [
           "The most common fixable reason is a single generic resume sent to every posting. Employers, and the software they use, look for evidence that matches this job, and a resume aimed at everyone matches no one strongly. Tailoring does not mean rewriting from scratch each time - it means aligning your summary, skills, and top bullets with the specific title, tools, and responsibilities named in each post.",
-          "Read the job description and mark the recurring terms: the exact title, the must-have tools, and the responsibilities that repeat. Then make sure those truthful matches appear in your resume where the evidence genuinely supports them. Our guide on how to tailor a resume to a job description walks through this line by line, so you spend minutes per application rather than starting over."
+          "Read the job description and mark the recurring terms: the exact title, the must-have tools, and the responsibilities that repeat. Then make sure those truthful matches appear in your resume where the evidence genuinely supports them. [Our guide on how to tailor a resume to a job description](/guides/how-to-tailor-resume-to-job-description) walks through this line by line, so you spend minutes per application rather than starting over."
         ],
         "bullets": [
           "Mirror the exact job title where it accurately describes you",
@@ -1714,7 +1714,7 @@ export const extraGuidePages: GuidePage[] = [
         "title": "Reason 3: missing keywords and weak achievements",
         "body": [
           "Two resume problems often travel together: the language does not match the role, and the bullets describe duties instead of results. Keyword overlap helps your resume surface in searches and signals fit, while measurable achievements give a human a concrete reason to call. A resume can be perfectly formatted and still read as forgettable if every line starts with \"Responsible for.\"",
-          "Add the role's real terms where they truthfully apply - in the summary, the skills list, and your experience - without stuffing or claiming things you cannot back up. Then upgrade duties into outcomes with numbers: volume handled, percentages moved, time saved, quality maintained. The resume keywords guide covers placement, and the contrast below shows the difference a rewrite makes."
+          "Add the role's real terms where they truthfully apply - in the summary, the skills list, and your experience - without stuffing or claiming things you cannot back up. Then upgrade duties into outcomes with numbers: volume handled, percentages moved, time saved, quality maintained. [The resume keywords guide](/guides/resume-keywords-guide) covers placement, and the contrast below shows the difference a rewrite makes."
         ],
         "tables": [
           {

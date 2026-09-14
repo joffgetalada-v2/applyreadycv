@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, ListChecks } from "lucide-react";
@@ -31,6 +32,36 @@ function sectionId(title: string) {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
+}
+
+const INLINE_LINK = /\[([^\]]+)\]\((\/[^)\s]+)\)/g;
+
+// Render paragraph text, turning inline [label](/internal-path) markers into
+// real internal links so guide cross-references are clickable.
+function renderInlineLinks(text: string): ReactNode[] {
+  const parts: ReactNode[] = [];
+  let lastIndex = 0;
+  let key = 0;
+  for (const match of text.matchAll(INLINE_LINK)) {
+    const index = match.index ?? 0;
+    if (index > lastIndex) {
+      parts.push(text.slice(lastIndex, index));
+    }
+    parts.push(
+      <Link
+        key={`lnk-${key++}`}
+        href={match[2]}
+        className="font-medium text-indigo-700 underline decoration-indigo-300 underline-offset-2 transition hover:text-indigo-900"
+      >
+        {match[1]}
+      </Link>,
+    );
+    lastIndex = index + match[0].length;
+  }
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+  return parts.length > 0 ? parts : [text];
 }
 
 export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
@@ -164,7 +195,7 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
               </div>
               <div className="space-y-4 text-base leading-7 text-slate-600">
                 {section.body.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
+                  <p key={paragraph}>{renderInlineLinks(paragraph)}</p>
                 ))}
               </div>
               {section.image && (

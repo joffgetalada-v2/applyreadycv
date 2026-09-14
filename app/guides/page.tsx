@@ -4,6 +4,11 @@ import { ArrowRight, BookOpen, CheckCircle2, FileSearch } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { JsonLd } from "@/components/seo/json-ld";
 import { guidePages, guidesIndex } from "@/lib/guides";
+import {
+  hasRoleKeywordPages,
+  roleKeywordPages,
+  roleKeywordsIndex,
+} from "@/lib/role-keyword-pages";
 import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import {
@@ -286,6 +291,34 @@ export default function GuidesIndexPage() {
               ))}
             </div>
           </section>
+
+          {hasRoleKeywordPages && (
+            <section className="mt-10 rounded-lg border border-indigo-100 bg-indigo-50/40 p-6">
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="max-w-2xl">
+                  <h2 className="text-2xl font-semibold text-slate-950">
+                    Resume keywords by job role
+                  </h2>
+                  <p className="mt-2 text-sm leading-6 text-slate-600">
+                    See the exact keywords, tools, and proof signals that matter
+                    for specific roles like{" "}
+                    {roleKeywordPages
+                      .slice(0, 4)
+                      .map((page) => page.name)
+                      .join(", ")}
+                    , then check your resume against them.
+                  </p>
+                </div>
+                <Link
+                  href={roleKeywordsIndex.path}
+                  className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-indigo-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-800"
+                >
+                  Browse role keywords
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </section>
+          )}
 
           <section className="mt-12 space-y-8">
             {guideCategories.map((category) => (

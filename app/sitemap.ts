@@ -1,5 +1,10 @@
 import type { MetadataRoute } from "next";
 import { getGuideHeroImage, guidePages } from "@/lib/guides";
+import {
+  hasRoleKeywordPages,
+  roleKeywordPages,
+  roleKeywordsIndex,
+} from "@/lib/role-keyword-pages";
 import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
 import { absoluteUrl, sitemapRoutes } from "@/lib/site";
 
@@ -13,6 +18,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...sitemapRoutes,
     ...canonicalSeoLandingPageList.map((page) => page.path),
     ...guidePages.map((guide) => guide.path),
+    ...(hasRoleKeywordPages
+      ? [roleKeywordsIndex.path, ...roleKeywordPages.map((page) => page.path)]
+      : []),
     "/llms.txt",
     "/pricing.md",
   ];
