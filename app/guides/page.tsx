@@ -20,6 +20,11 @@ import { contentPages } from "@/lib/site";
 
 const guideCategories = [
   {
+    title: "Applying by email and finding an internship",
+    description: "Adapt a student resume and write the message that goes with your application.",
+    slugs: ["ojt-resume-sample-philippines", "how-to-email-a-resume"],
+  },
+  {
     title: "Resume writing basics",
     description:
       "Start here to write a resume from scratch, then improve scoring, summaries, skills, contact details, accomplishments, action verbs, tailoring, and common mistakes.",
@@ -53,14 +58,11 @@ const guideCategories = [
   {
     title: "Application documents and profiles",
     description:
-      "Choose the right document, format the file safely, clean up contact details, add LinkedIn carefully, and align the resume with the cover letter.",
+      "Choose between a CV and a resume, pick a layout and save the right file type.",
     slugs: [
       "cv-vs-resume-difference",
       "resume-format-chronological-functional-combination",
       "best-resume-file-format-for-ats",
-      "resume-contact-information",
-      "linkedin-url-on-resume",
-      "resume-cover-letter-match",
     ],
   },
   {
@@ -69,7 +71,6 @@ const guideCategories = [
       "Understand ATS-style checks, formatting risks, score limits, and how software review differs from human review.",
     slugs: [
       "ats-resume-checker-guide",
-      "best-resume-file-format-for-ats",
       "ats-resume-formatting-tips",
       "how-to-check-if-resume-is-ats-friendly",
       "ats-vs-human-resume-review",
@@ -78,13 +79,11 @@ const guideCategories = [
   {
     title: "Career decisions and proof",
     description:
-      "Handle career changes, employment gaps, resume length, and accomplishment evidence with clear, truthful examples.",
+      "Handle career changes, employment gaps and resume length with clear examples.",
     slugs: [
       "career-change-resume-guide",
-      "resume-format-chronological-functional-combination",
       "employment-gap-on-resume",
       "one-page-vs-two-page-resume",
-      "resume-accomplishment-examples",
     ],
   },
   {
@@ -122,14 +121,11 @@ const guideCategories = [
   {
     title: "Philippines and local applications",
     description:
-      "Improve local job, BPO, support, admin, fresh graduate, and Philippine application signals.",
+      "Review a call center sample and prepare a local application after graduation.",
     slugs: [
       "local-job-cv-philippines",
-      "bpo-resume-keywords-philippines",
-      "customer-service-resume-keywords-philippines",
       "call-center-resume-sample-philippines",
       "fresh-graduate-cv-philippines",
-      "no-experience-cv-guide",
     ],
   },
   {
@@ -138,9 +134,6 @@ const guideCategories = [
       "Learn from before-and-after examples and concrete editing decisions.",
     slugs: [
       "cv-case-study-fix-weak-resume",
-      "freelance-cv-examples",
-      "resume-summary-examples",
-      "resume-skills-section-guide",
     ],
   },
 ];
@@ -187,6 +180,8 @@ export const metadata: Metadata = createPageMetadata({
 
 export default function GuidesIndexPage() {
   const guideBySlug = new Map(guidePages.map((guide) => [guide.slug, guide]));
+  const listed = new Set(guideCategories.flatMap((category) => category.slugs));
+  const additional = guidePages.filter((guide) => !listed.has(guide.slug));
 
   return (
     <>
@@ -321,6 +316,14 @@ export default function GuidesIndexPage() {
           )}
 
           <section className="mt-12 space-y-8">
+            {additional.length > 0 && (
+              <div>
+                <h2 className="mb-4 text-2xl font-semibold text-slate-950">More guides</h2>
+                <div className="grid gap-5 lg:grid-cols-3">
+                  {additional.map((guide) => <GuideCard key={guide.slug} guide={guide} />)}
+                </div>
+              </div>
+            )}
             {guideCategories.map((category) => (
               <div key={category.title}>
                 <div className="mb-4 max-w-3xl">
@@ -345,22 +348,6 @@ export default function GuidesIndexPage() {
             ))}
           </section>
 
-          <section className="mt-12">
-            <div className="mb-5 max-w-3xl">
-              <h2 className="text-2xl font-semibold text-slate-950">
-                All resume and CV guides
-              </h2>
-              <p className="mt-2 text-sm leading-6 text-slate-600">
-                Every published guide is listed here so no article is orphaned
-                from the hub.
-              </p>
-            </div>
-            <div className="grid gap-5 lg:grid-cols-3">
-              {guidePages.map((guide) => (
-                <GuideCard key={guide.slug} guide={guide} />
-              ))}
-            </div>
-          </section>
         </section>
       </main>
     </>

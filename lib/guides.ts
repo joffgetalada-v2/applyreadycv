@@ -1,6 +1,7 @@
 import type { AnalysisMode } from "@/lib/analyzer/types";
 import type { FaqItem } from "@/lib/site";
 import { extraGuidePages } from "./guides-extra";
+import { applicationGuides } from "./application-guides";
 
 export type GuideLink = {
   label: string;
@@ -5371,6 +5372,7 @@ const allGuidePages: GuidePage[] = [
     ],
   },
   ...extraGuidePages,
+  ...applicationGuides,
 ];
 
 const consolidatedGuideSlugs = new Set([
@@ -5634,6 +5636,12 @@ const NEW_GUIDE_LINKS = {
  * relatedLinks in the article sidebar so the new guides earn inbound links.
  */
 export const supplementalRelatedLinks: Record<string, GuideLink[]> = {
+  "fresh-graduate-cv-philippines": [
+    { label: "OJT resume sample", href: "/guides/ojt-resume-sample-philippines", description: "Adapt a student project for a placement application." },
+  ],
+  "how-to-write-a-cover-letter": [
+    { label: "How to email a resume", href: "/guides/how-to-email-a-resume", description: "Choose a subject line and introduce your attachments." },
+  ],
   "resume-summary-examples": [
     NEW_GUIDE_LINKS.writeResume,
     NEW_GUIDE_LINKS.actionVerbs,
