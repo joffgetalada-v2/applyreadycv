@@ -5651,10 +5651,16 @@ export const supplementalRelatedLinks: Record<string, GuideLink[]> = {
     NEW_GUIDE_LINKS.actionVerbs,
     NEW_GUIDE_LINKS.writeResume,
   ],
-  "resume-skills-section-guide": [NEW_GUIDE_LINKS.actionVerbs],
+  "resume-skills-section-guide": [
+    NEW_GUIDE_LINKS.actionVerbs,
+    { label: "Listing certifications", href: "/guides/certifications-on-resume", description: "Separate training and scheduled exams from active credentials." },
+  ],
   "resume-contact-information": [NEW_GUIDE_LINKS.writeResume],
   "cv-vs-resume-difference": [NEW_GUIDE_LINKS.writeResume, NEW_GUIDE_LINKS.formats],
-  "no-experience-cv-guide": [NEW_GUIDE_LINKS.writeResume, NEW_GUIDE_LINKS.writeCover],
+  "no-experience-cv-guide": [
+    NEW_GUIDE_LINKS.writeResume, NEW_GUIDE_LINKS.writeCover,
+    { label: "Projects on a resume", href: "/guides/projects-on-resume", description: "Describe your part in a team assignment." },
+  ],
   "linkedin-url-on-resume": [NEW_GUIDE_LINKS.linkedinHeadline],
   "resume-cover-letter-match": [
     NEW_GUIDE_LINKS.writeCover,

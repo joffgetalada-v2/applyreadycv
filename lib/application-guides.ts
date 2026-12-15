@@ -10,6 +10,149 @@ const resumeSource = {
 
 export const applicationGuides: GuidePage[] = [
   {
+    slug: "certifications-on-resume",
+    path: "/guides/certifications-on-resume",
+    title: "How to list certifications on a resume, including exams in progress",
+    metadataTitle: "Certifications on a Resume With Status Examples | ApplyReadyCV",
+    metaDescription: "See where to list a certification, how to label a scheduled exam or expired credential, and how to check that an employer can open your verification link.",
+    seoKeywords: ["certifications on resume", "certification in progress resume"],
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    eyebrow: "Qualifications",
+    intro: "A course completion email, an exam booking and an active credential can all mention the same technology. Before putting them on your resume, check which document confirms what you have earned. A reader should be able to tell your current status from a single line.",
+    image: {
+      src: "/guide-images/certifications-on-resume.jpg", width: 1200, height: 630,
+      alt: "A person taking handwritten notes beside a laptop",
+      caption: "Check the credential name, issuer and dates against your official record. Photo from Unsplash.",
+    },
+    summary: ["Copy the name from the issuer’s record.", "Separate preparation from earned credentials.", "Test public verification links before applying."],
+    sections: [
+      {
+        title: "Choose a heading that describes what you earned",
+        body: [
+          "Start with the organization that issued the credential. A training provider may teach a course for another company's exam. Check who awarded the qualification and use that organization on the certification line. Credit the course provider separately if the training adds useful context.",
+          "If the vacancy names a credential you hold as a requirement, make it easy to find near the top of the resume. For a supporting qualification, a short Certifications section near Education works well. Keep workshops, attendance certificates and independent study under Training when they describe a learning activity.",
+        ],
+      },
+      {
+        title: "Rewrite a helpdesk applicant’s qualifications",
+        body: [
+          "Consider Jo, a fictional applicant for an [IT support role](/resume-keywords/it-support-helpdesk). Jo's draft says “AWS, networking, security certified.” The records show one earned certification, one completed networking course and one booked exam. A recruiter reading the draft could reasonably think all three credentials are active.",
+          "Here is how Jo can separate the records. The dates are illustrative. Use the validity information shown by your own issuer.",
+        ],
+        tables: [{
+          title: "Jo’s revised resume entries",
+          columns: ["Evidence", "Section", "Suggested line"],
+          rows: [
+            ["Active issuer record", "Certifications", "AWS Certified Cloud Practitioner | Amazon Web Services | Earned May 2025 | Valid through May 2028"],
+            ["Class completion record", "Training", "Network troubleshooting workshop | Example Training Center | Completed August 2026"],
+            ["Booking confirmation", "Professional development", "CompTIA Security+ exam scheduled for February 2027"],
+          ],
+        }],
+      },
+      {
+        title: "Handle a pending result or an expired credential",
+        body: [
+          "When you have taken the exam and are awaiting the result, replace the booking line with “Exam taken December 2026, result pending.” If you are still deciding when to take it, describe the study you have actually completed. A practice test score does not establish a certification.",
+          "For an expired credential, ask whether the history helps explain earlier work. If it does, write the full name followed by “Held 2021 to 2024, expired.” Otherwise, use the space for a recent example of applying the skill. When a position requires a current credential, an expired one cannot establish that you meet the requirement.",
+        ],
+      },
+      {
+        title: "Verify the link and show the skill in use",
+        body: [
+          "Use the public sharing option in the issuer’s portal. Open the link while signed out and check that the displayed name, title and status match your resume. If the link opens your private dashboard, replace it with the correct public record or leave it out. Keep account numbers and exam booking codes private.",
+          "Give the qualification context in your [skills section](/guides/resume-skills-section-guide) or work history. Jo could describe a troubleshooting lab by naming the symptom, the diagnostic step and how connectivity was restored. That gives an interviewer a useful question beyond the exam date.",
+        ],
+      },
+    ],
+    cta: { label: "Review my qualifications", href: "/#checker", mode: "general" },
+    relatedLinks: [
+      { label: "Projects on a resume", href: "/guides/projects-on-resume", description: "Turn training exercises into examples of applied skills." },
+      { label: "Resume keyword checker", href: "/resume-keyword-checker", description: "Compare the exact credential wording against the job post." },
+    ],
+    faq: [
+      { question: "Should I add a badge image?", answer: "A plain text line keeps the name and status readable when someone copies the resume. Add a verification link if it helps the employer confirm the award." },
+      { question: "What if my certification has no expiry date?", answer: "Include the issue date. Leave the renewal field off unless the issuer specifies one. Check each credential separately because renewal rules vary." },
+    ],
+    sources: [
+      { publisher: "Microsoft Learn", label: "Sharing and validating Microsoft Credentials", href: "https://learn.microsoft.com/en-us/credentials/certifications/cred-share-validate" },
+      { publisher: "Amazon Web Services", label: "AWS recertification", href: "https://aws.amazon.com/certification/recertification/" },
+      { publisher: "Unsplash", label: "Study photo", href: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173" }],
+  },
+  {
+    slug: "projects-on-resume",
+    path: "/guides/projects-on-resume",
+    title: "How to put projects on a resume when the work was shared",
+    metadataTitle: "How to List Projects on a Resume With Examples | ApplyReadyCV",
+    metaDescription: "Turn a group assignment, personal build or freelance project into a resume entry. See a worked software example and choose what to link in your portfolio.",
+    seoKeywords: ["projects on a resume", "group project resume examples"],
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    eyebrow: "Project experience",
+    intro: "Your team built a booking site. You wrote the check that stops two people reserving the same room. That single check gives you a stronger interview story than a list of everything the team built.",
+    image: {
+      src: "/guide-images/projects-on-resume.jpg", width: 1200, height: 630,
+      alt: "Close view of color highlighted code on a monitor",
+      caption: "A small piece of code can illustrate an important decision. Photo from Unsplash.",
+    },
+    summary: ["Choose work that demonstrates a task in the vacancy.", "Give the team context in one line.", "Describe what you personally delivered and how you checked it."],
+    sections: [
+      {
+        title: "Decide where the project belongs",
+        body: [
+          "If the project is your strongest evidence for a first job, put Selected Projects near the top, just after your education or short introduction. If you completed the work as part of a paid position, keep it under that job so the reader can see who employed you and when.",
+          "Give each entry a recognizable name, a date and a short description of your role. For a student team, identify the class or capstone. For an independent build, say it was personal. For freelance work, describe the service and include the client name only when you have permission.",
+        ],
+      },
+      {
+        title: "Build an entry from a real decision",
+        body: [
+          "In this fictional example, Sam is applying for a junior developer position. Four students built a prototype for campus room bookings. Sam owned the database rule and wrote tests. A teammate built the calendar. Here is the entry Sam could defend in an interview.",
+          "Campus room booking prototype | Database contributor, four-person capstone | March to May 2026",
+        ],
+        bullets: [
+          "Added a PostgreSQL uniqueness constraint on room ID and fixed time slot to prevent duplicate reservations.",
+          "Wrote integration tests for duplicate requests, adjacent slots and simultaneous bookings in different rooms.",
+          "Documented how to reproduce a booking conflict using two browser sessions so teammates could check the error message.",
+        ],
+      },
+      {
+        title: "Choose the detail that fits the opening",
+        body: [
+          "For a [software development application](/resume-keywords/software-development), Sam should lead with the database rule. For a [QA position](/resume-keywords/qa-software-testing), the three test cases deserve the first line. Both versions use the same work. Neither needs an invented claim about campus adoption.",
+        ],
+        tables: [{
+          title: "Three ways to replace a vague project description",
+          columns: ["Context", "First draft", "More specific wording"],
+          rows: [
+            ["Coursework", "Worked on a team app", "Tested that a canceled booking freed its slot for the next student."],
+            ["Personal project", "Built a dashboard", "Grouped monthly expenses by category and checked the totals against a sample bank statement."],
+            ["Freelance assignment", "Redesigned a website", "Rebuilt the mobile booking form and documented how the owner can edit appointment types."],
+          ],
+        }],
+      },
+      {
+        title: "Make the supporting link useful",
+        body: [
+          "Open your link in a private window. A reviewer should be able to find the result without requesting access or installing a development environment. Put a screenshot, one example input and its expected output near the beginning of the README. Explain your part before listing installation steps.",
+          "If the original work is confidential, use a permitted description or an independent demonstration with fictional data. Leave out private repositories and client records. Finally, read the entry without the link. It should still explain the problem, your action and the evidence that it worked.",
+        ],
+      },
+    ],
+    cta: { label: "Check my project descriptions", href: "/#checker", mode: "general" },
+    relatedLinks: [
+      { label: "Resume accomplishment examples", href: "/guides/resume-accomplishment-examples", description: "Explain results when you have no sales or traffic figures." },
+      { label: "Resume keyword checker", href: "/resume-keyword-checker", description: "Compare your project wording with a vacancy." },
+    ],
+    faq: [
+      { question: "Can I list an unfinished project?", answer: "Yes. Label it in progress and describe the portion you can demonstrate today. Leave planned features out of the completed work." },
+      { question: "What if every project uses the same tools?", answer: "Keep the examples that show different decisions. A database design and a debugging investigation can demonstrate different skills even if both used SQL." },
+    ],
+    sources: [resumeSource,
+      { publisher: "GitHub Docs", label: "About the repository README file", href: "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes" },
+      { publisher: "Unsplash", label: "Code photo", href: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6" }],
+  },
+  {
     path: ojt,
     slug: ojt.slice(8),
     title: "OJT resume sample for students in the Philippines",

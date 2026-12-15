@@ -30,6 +30,8 @@ const guideCategories = [
       "Start here to write a resume from scratch, then improve scoring, summaries, skills, contact details, accomplishments, action verbs, tailoring, and common mistakes.",
     slugs: [
       "how-to-write-a-resume",
+      "projects-on-resume",
+      "certifications-on-resume",
       "resume-score-checker-guide",
       "how-to-tailor-resume-to-job-description",
       "resume-action-verbs-power-words",
