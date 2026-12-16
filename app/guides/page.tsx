@@ -84,6 +84,7 @@ const guideCategories = [
       "Handle career changes, employment gaps and resume length with clear examples.",
     slugs: [
       "career-change-resume-guide",
+      "bpo-to-va-resume",
       "employment-gap-on-resume",
       "one-page-vs-two-page-resume",
     ],
@@ -116,6 +117,7 @@ const guideCategories = [
       "Build a client-ready profile with service focus, portfolio proof, selected projects, and outcomes.",
     slugs: [
       "freelance-cv-checklist",
+      "virtual-assistant-portfolio",
       "freelance-cv-vs-traditional-resume",
       "freelance-cv-examples",
     ],

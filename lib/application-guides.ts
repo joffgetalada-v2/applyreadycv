@@ -10,6 +10,150 @@ const resumeSource = {
 
 export const applicationGuides: GuidePage[] = [
   {
+    slug: "bpo-to-va-resume",
+    path: "/guides/bpo-to-va-resume",
+    title: "From BPO to virtual assistant with a before-and-after resume rewrite",
+    metadataTitle: "BPO to Virtual Assistant Resume Example | ApplyReadyCV",
+    metaDescription: "Rewrite a Philippine call center resume for a virtual assistant job. Compare three bullet edits, a sample summary and a way to handle missing scheduling experience.",
+    seoKeywords: ["BPO to VA resume Philippines", "call center to virtual assistant", "customer support VA resume"],
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    eyebrow: "Career change",
+    intro: "If you have worked in a business process outsourcing (BPO) team, you may already know how to keep a customer request moving across shifts. That skill can be useful to a small business owner who needs a virtual assistant to monitor outstanding orders.",
+    image: {
+      src: "/guide-images/bpo-to-va-resume.jpg", width: 1200, height: 630,
+      alt: "Two colleagues discussing work across a table with an open laptop",
+      caption: "Explain your handoff so a reader outside the contact center can follow it. Photo from Unsplash.",
+    },
+    summary: ["Keep your official job title.", "Translate internal shorthand into client tasks.", "Identify any duties you still need to practice."],
+    sections: [
+      {
+        title: "Choose a specific VA vacancy",
+        body: [
+          "Consider this fictional job post for a small online shop. “We need a part-time assistant to answer order emails, maintain a shared order tracker, arrange supplier calls and send a daily list of unresolved issues.”",
+          "Bea, a customer service representative in Quezon City, handled delivery questions by phone and sent follow-up emails. She updated a customer relationship management system and handed unresolved cases to the next shift. She has never managed a supplier calendar.",
+          "The overlap is strongest in the customer follow-up and open-case work. Bea can show how she kept records current and explain her scheduling experience separately. The [customer support role guide](/resume-keywords/customer-support) can help you identify similar tasks in your own work history.",
+        ],
+      },
+      {
+        title: "Rewrite three lines from the experience section",
+        body: [
+          "Bea keeps “Customer Service Representative” beside her employer and dates. She moves the strongest example for this shop to the first bullet. Each rewrite below assumes she actually performed the tasks described.",
+        ],
+        tables: [{
+          title: "From contact center shorthand to a client task",
+          columns: ["Original bullet", "Rewritten bullet", "What the shop learns"],
+          rows: [
+            ["Handled inbound calls.", "Checked order histories during delivery inquiries and emailed customers the agreed next steps after each call.", "Bea can carry a conversation from phone to email."],
+            ["Updated CRM and did ACW.", "Recorded the delivery issue, last contact and promised callback date in the customer record after each call.", "She knows which details a tracker needs."],
+            ["Endorsed cases to the next shift.", "Prepared a shift handoff listing unresolved orders, the team responsible and the next customer update due.", "She can explain what still needs attention."],
+          ],
+        }],
+      },
+      {
+        title: "Write a summary that sets the right expectations",
+        body: [
+          "Bea’s old summary read “Hardworking BPO professional looking for a new opportunity.” Here is a version tailored to the fictional shop.",
+          "“Customer service representative moving into virtual assistance for online shops. Experienced in delivery inquiries, written follow-ups and customer record updates. Prepared shift handoffs so teammates could see which orders needed action and when customers expected a reply.”",
+          "Notice that the summary makes no claim about managing an executive inbox. If your own experience was voice-only, describe how you documented calls. Include a separate writing sample so the client can evaluate your email style.",
+        ],
+      },
+      {
+        title: "Address the scheduling gap with a practice task",
+        body: [
+          "Bea can create a sample supplier calendar using invented names. She can start with two overlapping requests, propose alternative slots and draft a confirmation with the date and time zone. She should label it as a practice exercise under Projects and leave it out of her former job duties.",
+          "Before applying, compare the draft against the [virtual assistant role examples](/resume-keywords/virtual-assistant). Check that every tool named in the summary has a matching example. If the employer asks for a particular ecommerce platform you have never used, describe the system you actually used and what you did in it.",
+        ],
+      },
+    ],
+    cta: { label: "Check my remote work resume", href: "/?mode=remote#checker", mode: "remote" },
+    relatedLinks: [
+      { label: "First VA portfolio", href: "/guides/virtual-assistant-portfolio", description: "Build a fictional inbox exercise for a prospective client." },
+      { label: "Remote CV checker", href: "/remote-cv-checker", description: "Review written communication and independent work examples." },
+    ],
+    faq: [
+      { question: "Should I remove my call center metrics?", answer: "Keep a verified result you can explain in plain language. If you mention a quality rating, explain what the review measured and which period it covered." },
+      { question: "Can I put virtual assistant in my headline?", answer: "Yes, if the wording makes your target clear. “Customer support specialist seeking virtual assistant work” keeps the distinction between your current experience and your next role visible." },
+    ],
+    sources: [
+      { publisher: "O*NET OnLine", label: "Customer service representative tasks", href: "https://www.onetonline.org/link/summary/43-4051.00" },
+      { publisher: "O*NET OnLine", label: "Administrative assistant tasks", href: "https://www.onetonline.org/link/summary/43-6014.00" },
+      resumeSource,
+      { publisher: "Unsplash", label: "Workplace discussion photograph", href: "https://images.unsplash.com/photo-1551836022-d5d88e9218df" },
+    ],
+  },
+  {
+    slug: "virtual-assistant-portfolio",
+    path: "/guides/virtual-assistant-portfolio",
+    title: "Build your first virtual assistant portfolio with a sample inbox",
+    metadataTitle: "Virtual Assistant Portfolio With No Experience | ApplyReadyCV",
+    metaDescription: "Create a virtual assistant portfolio before your first client. Work through three fictional emails, a priority tracker, a draft reply and a handoff note.",
+    seoKeywords: ["virtual assistant portfolio with no experience", "VA portfolio sample", "inbox management sample"],
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    eyebrow: "Freelance work samples",
+    intro: "A client who hands you an inbox wants to know which emails you can handle alone and when you will ask for help. You can demonstrate both decisions in a single page, even if you have never had a paying client.",
+    image: {
+      src: "/guide-images/virtual-assistant-portfolio.jpg", width: 1200, height: 630,
+      alt: "Laptop and external monitor on a desk beside a window",
+      caption: "Keep the sample brief and your decisions together so a client can review them in one sitting. Photo from Unsplash.",
+    },
+    summary: ["Pick a task that appears in a real vacancy.", "Label practice work clearly.", "Show the decision, the reply and the remaining action."],
+    sections: [
+      {
+        title: "Give the exercise a clear brief",
+        body: [
+          "Start a blank document and title it “Inbox management practice sample for a tutoring business.” Add a sentence explaining that all messages are fictional. This lets a prospective client evaluate your judgment without wondering whether you shared another business’s correspondence.",
+          "Imagine it is Monday at 9 a.m. in Manila. A tutor starts teaching at 10 a.m. You can resend existing invitations and acknowledge requests. Only the tutor can approve a refund or confirm a new lesson time. Your task is to prepare the inbox before the first lesson.",
+        ],
+      },
+      {
+        title: "Turn three messages into an action tracker",
+        body: [
+          "In this exercise the refund request arrived first. You still handle the missing invitation first because the student needs access in less than an hour. Record a reason for the change in order so the tutor can check your thinking.",
+        ],
+        tables: [{
+          title: "Monday inbox review, Manila time",
+          columns: ["Message", "Action", "Next check"],
+          rows: [
+            ["8:50 a.m. Student cannot find the 10 a.m. lesson link.", "Check the sender against the booking and resend the invitation to the registered address.", "Check for delivery problems at 9:30 a.m."],
+            ["8:10 a.m. Parent requests a refund for a missed lesson.", "Acknowledge receipt and send the tutor the lesson date and booking reference.", "Tutor decides whether the refund is approved."],
+            ["8:35 a.m. Student asks to move Friday’s class.", "Look up open slots and ask which times work for the student.", "Leave the original booking in place until the tutor confirms."],
+          ],
+        }],
+      },
+      {
+        title: "Include a reply the client can read",
+        body: [
+          "A tracker says you can write to customers. A sample reply shows your tone. For the refund request, try this draft.",
+          "“Hi Rae, I’ve received your request about Saturday’s lesson and sent the booking details to the tutor for review. I’ll check back with the tutor this afternoon and update you by 4 p.m. Manila time, even if the decision is still pending. Thanks, Ana.”",
+          "Add that 4 p.m. commitment to your tracker. Then write the handoff note the tutor would see at 9:15. “I resent the 10 a.m. invitation. Please review Saturday’s refund request by 3:30 so I can update Rae at 4. Friday’s booking is unchanged while I collect alternatives.”",
+        ],
+      },
+      {
+        title: "Share the sample and make it easy to find",
+        body: [
+          "Export a PDF or create a dedicated view-only link. Check the link in a signed-out browser and read the table on your phone. If the columns are cramped, give each message a short block with its action and next check. Keep unrelated documents outside the shared folder.",
+          "Use a descriptive link in your [freelance CV](/guides/freelance-cv-checklist). “Practice sample for inbox triage and customer replies” tells a client what will open. Compare your example with the [virtual assistant role page](/resume-keywords/virtual-assistant) and choose a second sample only if it demonstrates a different service.",
+        ],
+      },
+    ],
+    cta: { label: "Review my freelance CV", href: "/?mode=freelance#checker", mode: "freelance" },
+    relatedLinks: [
+      { label: "Freelance CV checker", href: "/freelance-cv-checker", description: "Review how you present services and project evidence." },
+      { label: "From BPO to VA", href: "/guides/bpo-to-va-resume", description: "Connect customer support experience to a VA vacancy." },
+    ],
+    faq: [
+      { question: "Can I use screenshots from my former workplace?", answer: "Create a fresh example with fictional details. A screenshot can expose internal links, customer names and private notes even when the message body is blurred." },
+      { question: "Do I need a portfolio website?", answer: "A readable document is enough for this exercise. Follow the client's instructions if the application requires a specific platform or file type." },
+    ],
+    sources: [
+      { publisher: "O*NET OnLine", label: "Administrative assistant tasks", href: "https://www.onetonline.org/link/summary/43-6014.00" },
+      { publisher: "Google Drive Help", label: "Share files and set permissions", href: "https://support.google.com/drive/answer/2494822?hl=en" },
+      { publisher: "Unsplash", label: "Workspace photograph", href: "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5" },
+    ],
+  },
+  {
     slug: "certifications-on-resume",
     path: "/guides/certifications-on-resume",
     title: "How to list certifications on a resume, including exams in progress",

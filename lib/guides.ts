@@ -5678,7 +5678,13 @@ export const supplementalRelatedLinks: Record<string, GuideLink[]> = {
   "ats-vs-human-resume-review": [NEW_GUIDE_LINKS.whyNoInterviews],
   "how-to-tailor-resume-to-job-description": [NEW_GUIDE_LINKS.whyNoInterviews],
   "resume-score-checker-guide": [NEW_GUIDE_LINKS.whyNoInterviews],
-  "bpo-resume-keywords-philippines": [NEW_GUIDE_LINKS.expectedSalary],
+  "bpo-resume-keywords-philippines": [
+    NEW_GUIDE_LINKS.expectedSalary,
+    { label: "BPO to VA resume rewrite", href: "/guides/bpo-to-va-resume", description: "Translate contact center duties into client support examples." },
+  ],
+  "virtual-assistant-resume-keywords": [
+    { label: "Your first VA portfolio", href: "/guides/virtual-assistant-portfolio", description: "Demonstrate inbox management with a practice assignment." },
+  ],
 };
 
 /** A guide's own relatedLinks plus any supplemental links, deduped by href. */
