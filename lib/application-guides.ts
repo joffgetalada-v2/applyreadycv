@@ -10,6 +10,154 @@ const resumeSource = {
 
 export const applicationGuides: GuidePage[] = [
   {
+    slug: "job-application-follow-up-email",
+    path: "/guides/job-application-follow-up-email",
+    title: "How to follow up on a job application by email",
+    metadataTitle: "Job Application Follow-Up Email Examples | ApplyReadyCV",
+    metaDescription: "Decide when to follow up after applying for a job. Adapt two short email examples for a missed hiring update or an application with no reply.",
+    seoKeywords: ["job application follow-up email", "how to follow up after applying", "application status email sample"],
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    eyebrow: "Application email",
+    intro: "Open your application receipt before starting a follow-up email. One sentence about a closing date, a review window or a contact address can change when you write and where the message should go.",
+    image: {
+      src: "/guide-images/job-application-follow-up-email.jpg", width: 1200, height: 630,
+      alt: "Hands typing on a laptop keyboard by a window",
+      caption: "Keep your original application open while checking the job title and reference number. Photo from Unsplash.",
+    },
+    summary: ["Use the employer’s timeline first.", "Identify the application by role, date and vacancy number.", "Ask one question the recipient can answer quickly."],
+    sections: [
+      {
+        title: "Choose a date and a contact",
+        body: [
+          "Start with the job advertisement and confirmation message. A closing date tells you when applications stop. A promised update tells you when the team expects to respond. Those dates can be weeks apart.",
+          "The timing below is a practical starting point for a first inquiry. Follow the employer’s communication instructions whenever they give you a specific process.",
+        ],
+        tables: [{
+          title: "What the last message tells you",
+          columns: ["Last message", "Next step", "Reason"],
+          rows: [
+            ["“We will update you by Friday.”", "Allow Friday to pass. Check your inbox and portal again on the next business day.", "The team still has the full day to respond."],
+            ["Automated receipt with no timeline", "If the vacancy has closed, consider one inquiry after about a working week using a listed hiring contact.", "An automated receipt already confirms submission."],
+            ["“Please check the portal only.”", "Use the portal and check whether any tasks are pending.", "The employer has specified how to obtain updates."],
+          ],
+        }],
+      },
+      {
+        title: "Example email after a promised update",
+        body: [
+          "In this fictional example, Nina submitted an application on March 2. A recruiter said the team expected to send an update by March 13. Nina checks the portal on March 16 and replies to the recruiter’s original thread.",
+          "Hello Carlo, thank you for letting me know about the March 13 review timeline for the Operations Assistant position (OA-41). I’m still interested in the role, particularly the work coordinating supplier deliveries. Is there an updated timeline for the next step? Best wishes, Nina Santos",
+          "Nina can leave the original subject in place because it already identifies the position. She skips a second copy of the resume. The recruiter has the application and only needs to answer the timing question.",
+        ],
+      },
+      {
+        title: "Example email when you only have a receipt",
+        body: [
+          "If the receipt comes from an unmonitored address, check the posting for an inbox that accepts recruitment questions. Start a new thread there if inquiries are welcome.",
+          "Subject | Application update for Operations Assistant, OA-41, Nina Santos",
+          "Hello Hiring Team, I applied for the Operations Assistant position on March 2 through your careers page. I’m interested in bringing my experience tracking supplier orders to the team. Could you share when you expect to invite applicants for interviews? Thank you, Nina Santos",
+          "Choose a detail from the specific vacancy. For an [operations application](/resume-keywords/operations), that could be order tracking or shift coordination. Keep the wording consistent with the experience in your [original application email](/guides/how-to-email-a-resume).",
+        ],
+      },
+      {
+        title: "Record the reply and decide when to stop",
+        body: [
+          "Add the date, contact and any new deadline to your application tracker. If the recruiter says the role is on hold, ask whether they would welcome an update later only if you have a reason to stay in touch.",
+          "If a single status inquiry gets no response, continue applying elsewhere. Avoid sending the same question through several channels. A missing document or a genuine offer deadline is a separate reason to write. State exactly what changed and the date that matters.",
+        ],
+      },
+    ],
+    cta: { label: "Review my next application", href: "/#checker", mode: "general" },
+    relatedLinks: [
+      { label: "Why applications get no response", href: "/guides/why-not-getting-interviews", description: "Check for patterns across several applications." },
+      { label: "Resume keyword checker", href: "/resume-keyword-checker", description: "Compare your next draft with the job post." },
+    ],
+    faq: [
+      { question: "What if I never received a confirmation?", answer: "Check spam and the portal’s submitted applications list. If the status is unclear, ask the listed support contact whether the application arrived before submitting a duplicate." },
+      { question: "Should I send this after an interview?", answer: "After meeting the team, refer to the conversation and any next steps they discussed. A thank-you message and a later status request serve different purposes." },
+    ],
+    sources: [
+      { publisher: "UC Santa Barbara Career Services", label: "Following up on job applications", href: "https://career.ucsb.edu/get-hired/job-search-strategies/always-follow-up" },
+      { publisher: "Purdue OWL", label: "Email etiquette", href: "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html" },
+      { publisher: "Unsplash", label: "Laptop photograph", href: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d" },
+    ],
+  },
+  {
+    slug: "how-to-ask-for-a-job-reference",
+    path: "/guides/how-to-ask-for-a-job-reference",
+    title: "How to ask for a job reference from a supervisor or teacher",
+    metadataTitle: "How to Ask for a Job Reference by Email | ApplyReadyCV",
+    metaDescription: "Choose someone who can describe your work, ask permission with a sample email and prepare a short reference brief for a first job or career change.",
+    seoKeywords: ["how to ask for a job reference", "reference request email", "professional references for first job"],
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    eyebrow: "Job references",
+    intro: "Before you choose a reference, picture the call. If a recruiter asks how you handled a mistake, who could describe a specific moment they saw you catch one? That person is a good place to start.",
+    image: {
+      src: "/guide-images/how-to-ask-for-a-job-reference.jpg", width: 1200, height: 630,
+      alt: "Colleagues working together around a table with open laptops",
+      caption: "Think of someone who saw how you worked with the team. Photo from Unsplash.",
+    },
+    summary: ["Check which kinds of references the employer accepts.", "Ask before sharing anyone’s contact details.", "Send a short reminder of the work you did together."],
+    sections: [
+      {
+        title: "Choose someone who saw the work",
+        body: [
+          "Read the request closely. A professional reference may involve a phone call or questionnaire. A letter of recommendation requires a written document. Confirm which one the employer wants, when it is due and whether they require a direct supervisor.",
+          "Imagine that Luis is applying for a first [IT helpdesk job](/resume-keywords/it-support-helpdesk). The employer accepts an internship supervisor or instructor and wants one reference. Luis considers three people from his last semester.",
+        ],
+        tables: [{
+          title: "Who could answer a question about troubleshooting?",
+          columns: ["Possible reference", "What they observed", "Decision"],
+          rows: [
+            ["Internship supervisor", "Watched Luis diagnose a printer issue and explain the fix to a staff member.", "Ask first. She saw both the technical work and the customer conversation."],
+            ["Networking instructor", "Reviewed his lab notes and testing sequence.", "A useful backup for questions about his diagnostic method."],
+            ["Department chair", "Met him at an awards event.", "Limited firsthand knowledge of his work."],
+          ],
+        }],
+      },
+      {
+        title: "Send a request that leaves room to decline",
+        body: [
+          "Here is the message Luis sends in this fictional example. He includes the submission deadline and distinguishes it from the possible call date.",
+          "Subject | Reference request for an IT support application from Luis Reyes",
+          "Hello Ms. Cruz, I worked with you on the campus support desk from June through August. Would you feel comfortable giving me a positive reference for a helpdesk assistant role? The employer has asked for a contact by Friday and may call next week about troubleshooting and customer communication.",
+          "I can send the posting and my current resume. If you’re available, which work email and phone number would you prefer me to share? I understand if your schedule or office policy prevents you from doing this. Thank you for considering it, Luis.",
+          "For a teacher, replace the placement dates with the course, term and assignment. Mention a specific piece of feedback so they can place your work.",
+        ],
+      },
+      {
+        title: "Make the next email useful",
+        body: [
+          "After his supervisor agrees, Luis sends his resume and a link to the vacancy. He adds one reminder. “During registration week I checked the print queue, spotted a paused job and wrote the restart steps for the next shift.” The supervisor can use her own recollection and judgment.",
+          "Check your dates and job title against your resume. If you have revised your [project descriptions](/guides/projects-on-resume), make sure the boundary between your contribution and the team's work is still clear. Share the agreed contact details through the employer’s requested channel and keep them off public portfolio pages.",
+        ],
+      },
+      {
+        title: "What to do if the deadline is close",
+        body: [
+          "If your first choice has not answered, send a brief reminder and ask your backup while there is still time. Silence leaves permission unresolved. If the employer requires a supervisor and only your instructor is available, ask the recruiter whether an academic contact will work before entering their details.",
+          "Thank the person after the check and let them know when the process ends. Ask again before using their details for a different employer.",
+        ],
+      },
+    ],
+    cta: { label: "Check the resume I’ll send my reference", href: "/#checker", mode: "general" },
+    relatedLinks: [
+      { label: "First job CV guide", href: "/guides/no-experience-cv-guide", description: "Find examples from school and volunteer work." },
+      { label: "Resume checker", href: "/resume-checker", description: "Review the draft before sharing it." },
+    ],
+    faq: [
+      { question: "Can I ask a former coworker?", answer: "If the employer accepts peers, choose someone who worked closely with you. Describe the relationship accurately on the reference form." },
+      { question: "What if my current employer does not know I am looking?", answer: "Tell the recruiter when contact would be acceptable and ask whether a former supervisor can provide a reference at this stage." },
+    ],
+    sources: [
+      { publisher: "Boston College Career Center", label: "Interviewing and gathering references", href: "https://www.bc.edu/bc-web/offices/studentaffairs/sites/careers/prepare/interviewing.html" },
+      { publisher: "National Careers Service", label: "CV sections and references", href: "https://nationalcareers.service.gov.uk/careers-advice/cv-sections" },
+      { publisher: "Unsplash", label: "Team photograph", href: "https://images.unsplash.com/photo-1521737711867-e3b97375f902" },
+    ],
+  },
+  {
     slug: "bpo-to-va-resume",
     path: "/guides/bpo-to-va-resume",
     title: "From BPO to virtual assistant with a before-and-after resume rewrite",

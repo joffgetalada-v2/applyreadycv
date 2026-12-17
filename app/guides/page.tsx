@@ -20,9 +20,14 @@ import { contentPages } from "@/lib/site";
 
 const guideCategories = [
   {
-    title: "Applying by email and finding an internship",
-    description: "Adapt a student resume and write the message that goes with your application.",
-    slugs: ["ojt-resume-sample-philippines", "how-to-email-a-resume"],
+    title: "Internships, application emails and references",
+    description: "Prepare a student resume, ask for a reference and follow up after applying.",
+    slugs: [
+      "ojt-resume-sample-philippines",
+      "how-to-email-a-resume",
+      "how-to-ask-for-a-job-reference",
+      "job-application-follow-up-email",
+    ],
   },
   {
     title: "Resume writing basics",

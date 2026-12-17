@@ -5655,7 +5655,13 @@ export const supplementalRelatedLinks: Record<string, GuideLink[]> = {
     NEW_GUIDE_LINKS.actionVerbs,
     { label: "Listing certifications", href: "/guides/certifications-on-resume", description: "Separate training and scheduled exams from active credentials." },
   ],
-  "resume-contact-information": [NEW_GUIDE_LINKS.writeResume],
+  "resume-contact-information": [
+    NEW_GUIDE_LINKS.writeResume,
+    { label: "Asking for a job reference", href: "/guides/how-to-ask-for-a-job-reference", description: "Get permission before sharing contact details." },
+  ],
+  "how-to-email-a-resume": [
+    { label: "Application follow-up emails", href: "/guides/job-application-follow-up-email", description: "Decide when and how to check on a submitted application." },
+  ],
   "cv-vs-resume-difference": [NEW_GUIDE_LINKS.writeResume, NEW_GUIDE_LINKS.formats],
   "no-experience-cv-guide": [
     NEW_GUIDE_LINKS.writeResume, NEW_GUIDE_LINKS.writeCover,
