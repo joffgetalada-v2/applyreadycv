@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, FileSearch } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { ResumeTemplateCallout } from "@/components/monetization/resume-template-callout";
 import { JsonLd } from "@/components/seo/json-ld";
 import { guidePages, guidesIndex } from "@/lib/guides";
 import {
@@ -295,6 +296,8 @@ export default function GuidesIndexPage() {
               ))}
             </div>
           </section>
+
+          <ResumeTemplateCallout className="mt-10" />
 
           {hasRoleKeywordPages && (
             <section className="mt-10 rounded-lg border border-indigo-100 bg-indigo-50/40 p-6">

@@ -10,7 +10,7 @@ import { digitalProducts, hasDigitalProducts } from "@/lib/monetization";
 const PATH = "/templates";
 const TITLE = "Resume & Cover Letter Templates";
 const DESCRIPTION =
-  "Optional, ready-to-edit resume and cover letter templates and toolkits. The ApplyReadyCV checker stays free — these are an add-on if you'd rather start from a proven template.";
+  "Optional, ready-to-edit resume and cover letter templates and toolkits. The ApplyReadyCV checker stays free — these are an add-on if you'd prefer a structured starting point.";
 
 export const metadata: Metadata = createPageMetadata({
   title: `${TITLE} | ApplyReadyCV`,
@@ -78,7 +78,13 @@ export default function TemplatesPage() {
         </section>
 
         <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="grid gap-5 md:grid-cols-2">
+          <div
+            className={
+              digitalProducts.length === 1
+                ? "grid max-w-2xl gap-5"
+                : "grid gap-5 md:grid-cols-2"
+            }
+          >
             {digitalProducts.map((product) => (
               <article
                 key={product.href}
@@ -122,7 +128,7 @@ export default function TemplatesPage() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-lg bg-indigo-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-800 focus:outline-none focus:ring-2 focus:ring-indigo-700 focus:ring-offset-2"
                   >
-                    Get it
+                    View product
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                 </div>
@@ -131,9 +137,10 @@ export default function TemplatesPage() {
           </div>
 
           <p className="mt-8 max-w-3xl text-sm leading-6 text-slate-500">
-            Checkout and downloads are handled by our payment provider. The free
-            ApplyReadyCV checker does not require any purchase, and templates
-            cannot guarantee interviews or ATS approval.
+            Checkout and downloads are handled externally by Payhip. Resume and
+            job-description text are not passed to Payhip by ApplyReadyCV.
+            The free ApplyReadyCV checker does not require any purchase, and
+            templates cannot guarantee interviews or ATS approval.
           </p>
         </section>
       </main>

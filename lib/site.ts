@@ -144,6 +144,7 @@ export const primaryNav: NavItem[] = [
   { href: "/freelance-cv-checker", label: "Freelance" },
   { href: "/local-job-cv-checker", label: "Local" },
   { href: "/guides", label: "Guides" },
+  ...(hasDigitalProducts ? [{ href: "/templates", label: "Templates" }] : []),
 ];
 
 export const footerGroups: FooterGroup[] = [

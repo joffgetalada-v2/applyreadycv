@@ -17,7 +17,7 @@ const homepageFaq = [
   {
     question: "Is ApplyReadyCV free?",
     answer:
-      "Yes. The checker does not require payment, an account, or email. Pages may include clearly separated advertising to support hosting, but ads do not affect the score or recommendations.",
+      "Yes. The checker does not require payment, an account, or email. Paid resume templates are completely optional. Pages may include clearly separated advertising to support hosting, but ads do not affect the score or recommendations.",
   },
   {
     question: "Does the checker upload my resume?",

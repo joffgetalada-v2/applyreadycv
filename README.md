@@ -33,7 +33,7 @@ npm run build
 
 ## Privacy-first Note
 
-- No account, login, ads, payments, affiliate links, or database.
+- No account, login, payment or database is required by the free checker.
 - Resume text is analyzed locally in the browser with deterministic rules.
 - `.txt`, `.pdf`, and `.docx` files are read locally in the browser.
 - Older `.doc` files and Google Docs should be exported as `.docx`, `.pdf`, or `.txt` before upload.
@@ -42,7 +42,7 @@ npm run build
 
 ## Monetization Note
 
-No Google AdSense script, ad placeholders, affiliate links, or paid products are included yet. The site is structured with useful content pages and policy pages so monetization can be considered later after an appropriate hosting plan and policy review.
+Optional resume and cover letter templates are available on `/templates`, with external checkout and downloads on Payhip. The free checker and guides do not require purchases. No resume or job-description text is shared through the product links. Affiliate tools remain unconfigured; advertising configuration is independent of template sales.
 
 ## Current Limitations
 
