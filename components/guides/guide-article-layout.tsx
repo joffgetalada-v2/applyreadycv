@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, ListChecks } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { RecommendedTools } from "@/components/monetization/recommended-tools";
+import { ResumeTemplateCallout } from "@/components/monetization/resume-template-callout";
 import { TrackedCheckerLink } from "@/components/analytics/tracked-checker-link";
 import {
   getGuideAnswer,
@@ -13,6 +14,20 @@ import {
 } from "@/lib/guides";
 import { affiliateContextForGuide } from "@/lib/monetization";
 import { EDITORIAL_AUTHOR } from "@/lib/editorial";
+
+const resumeTemplateGuideSlugs = new Set([
+  "ats-resume-checker-guide",
+  "ats-resume-formatting-tips",
+  "how-to-check-if-resume-is-ats-friendly",
+  "how-to-write-a-resume",
+  "resume-format-chronological-functional-combination",
+  "no-experience-cv-guide",
+  "fresh-graduate-cv-philippines",
+  "career-change-resume-guide",
+  "how-to-write-a-cover-letter",
+  "cover-letter-examples",
+  "resume-cover-letter-match",
+]);
 
 function formatGuideDate(value?: string) {
   if (!value) {
@@ -315,6 +330,8 @@ export function GuideArticleLayout({ guide }: { guide: GuidePage }) {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </TrackedCheckerLink>
           </div>
+
+          {resumeTemplateGuideSlugs.has(guide.slug) && <ResumeTemplateCallout />}
 
           <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
             <h2 className="text-lg font-semibold text-slate-950">

@@ -1,3 +1,4 @@
+import { digitalProducts, hasDigitalProducts } from "@/lib/monetization";
 import { SITE_LAST_UPDATED, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -40,6 +41,13 @@ Last updated: ${SITE_LAST_UPDATED}
 ## Paid plans
 
 There are no paid plans in the current free version.
+${hasDigitalProducts ? `
+## Optional digital products (not required for the checker)
+
+${digitalProducts.map((product) => `- Optional one-time download: ${product.title} — ${product.price ?? "see product page"}`).join("\n")}
+- Browse: ${SITE_URL}/templates
+- External checkout and downloads; purchases never alter checker scores.
+` : ""}
 `;
 
   return new Response(text, {

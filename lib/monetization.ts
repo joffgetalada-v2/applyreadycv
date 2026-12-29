@@ -1,9 +1,8 @@
 /**
  * Monetization configuration for ApplyReadyCV.
  *
- * Everything here is OFF by default. Nothing renders on the site until you fill
- * these in, so it is safe to ship before you have accounts set up. To turn a
- * feature on, add your real values below and redeploy. All links are public
+ * Optional features render only when configured below. To enable or update a
+ * feature, add your real values and redeploy. All links are public
  * (Ko-fi username, affiliate/checkout URLs), so keeping them in this file is fine.
  *
  * Guiding rules (keep the honest, privacy-first brand intact):
@@ -38,7 +37,22 @@ export type DigitalProduct = {
 };
 
 // Add products here to activate the /templates page + its nav/sitemap entries.
-export const digitalProducts: DigitalProduct[] = [];
+export const digitalProducts: DigitalProduct[] = [
+  {
+    title: "ATS-Friendly Resume Template Bundle",
+    description:
+      "Choose a clean, single-column starting point for an entry-level, experienced, or career-change resume. Edit it with your own information using a Word-compatible editor.",
+    price: "$9 USD",
+    href: "https://payhip.com/b/gslX3",
+    badge: "One-time purchase",
+    includes: [
+      "8 editable DOCX files: 3 resume layouts and a matching cover letter in both A4 and US Letter sizes",
+      "2-page quick-start guide and ATS checklist",
+      "Fictional filled resume example (PDF)",
+      "Instant ZIP download with a personal-use license",
+    ],
+  },
+];
 export const hasDigitalProducts = digitalProducts.length > 0;
 
 // --- Affiliate "Recommended tools" -----------------------------------------

@@ -1,4 +1,5 @@
 import { guidePages } from "@/lib/guides";
+import { hasDigitalProducts } from "@/lib/monetization";
 import { canonicalSeoLandingPageList } from "@/lib/seo-landing-pages";
 import {
   SITE_LAST_UPDATED,
@@ -20,6 +21,9 @@ export function GET() {
     [contentPages.freelance.path, contentPages.freelance.title],
     [contentPages.local.path, contentPages.local.title],
     ["/guides", "Resume and CV guides"],
+    ...(hasDigitalProducts
+      ? [["/templates", "Optional paid resume and cover letter templates"]]
+      : []),
     ["/privacy", "Privacy policy"],
     ["/terms", "Terms and disclaimer"],
   ];

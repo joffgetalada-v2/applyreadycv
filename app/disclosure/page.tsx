@@ -59,7 +59,8 @@ export default function DisclosurePage() {
           },
           {
             title: "Optional templates and toolkits",
-            body: "We may offer optional paid resume and cover letter templates. These are an add-on for people who prefer a ready-made starting point. Buying them is never required to use the checker or read any guide, and no template can guarantee interviews or ATS approval.",
+            body: "We offer optional paid resume and cover letter templates for people who prefer a ready-made starting point. Checkout and downloads take place externally on Payhip, and no resume or job-description text is passed there by ApplyReadyCV. Buying templates is never required to use the checker or read any guide, and no template can guarantee interviews or ATS approval.",
+            links: [{ label: "Browse optional resume templates", href: "/templates" }],
           },
           {
             title: "Affiliate links",
