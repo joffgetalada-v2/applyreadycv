@@ -166,9 +166,7 @@ export function analyzeResume({
   ).length;
 
   const jobKeywords = hasJobDescription ? extractMeaningfulKeywords(jobText, 20) : [];
-  const matchedKeywords = jobKeywords
-    .filter((keyword) => keywordAppears(resumeText, keyword))
-    .slice(0, 12);
+  const matchedKeywords = jobKeywords.filter((keyword) => keywordAppears(resumeText, keyword));
   const missingKeywords = jobKeywords
     .filter((keyword) => !keywordAppears(resumeText, keyword))
     .slice(0, 12);
@@ -323,7 +321,7 @@ export function analyzeResume({
         ? topFixes
         : ["Review the report details and tailor the strongest points to the target role."],
     missingKeywords,
-    matchedKeywords,
+    matchedKeywords: matchedKeywords.slice(0, 12),
     modeSpecificSuggestions,
     warnings,
   };
