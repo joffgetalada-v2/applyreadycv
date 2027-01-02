@@ -26,6 +26,7 @@ export type CheckerInputSnapshot = {
 };
 
 type ResumeCheckerProps = {
+  compactMobile?: boolean;
   mode: AnalysisMode;
   onModeChange: (mode: AnalysisMode) => void;
   onInputSnapshotChange?: (snapshot: CheckerInputSnapshot) => void;
@@ -86,6 +87,7 @@ function scoreBand(score: number) {
 }
 
 export function ResumeChecker({
+  compactMobile = false,
   mode,
   onModeChange,
   onInputSnapshotChange,
@@ -232,26 +234,27 @@ export function ResumeChecker({
   }
 
   return (
-    <section id="checker" aria-labelledby="checker-heading">
+    <section id="checker" aria-labelledby="checker-heading" className={compactMobile ? "max-sm:scroll-mt-36" : undefined}>
       <div className="rounded-lg border border-slate-200 bg-white shadow-sm">
-        <div className="border-b border-slate-200 bg-gradient-to-r from-white via-indigo-50/60 to-blue-50/70 p-5">
+        <div className={`border-b border-slate-200 bg-gradient-to-r from-white via-indigo-50/60 to-blue-50/70 p-5 ${compactMobile ? "max-sm:p-4" : ""}`}>
           <div className="flex flex-col gap-5 md:flex-row md:items-start md:justify-between">
             <div>
-              <p className="text-sm font-semibold uppercase text-indigo-700">
+              <p className={`text-sm font-semibold uppercase text-indigo-700 ${compactMobile ? "max-sm:hidden" : ""}`}>
                 CV Readiness Workspace
               </p>
               <h2
                 id="checker-heading"
-                className="mt-2 text-3xl font-semibold text-slate-950"
+                className={`mt-2 text-3xl font-semibold text-slate-950 ${compactMobile ? "max-sm:mt-0 max-sm:text-xl" : ""}`}
               >
-                Audit your CV before you apply.
+                {compactMobile && <span className="sm:hidden">Free resume checker</span>}
+                <span className={compactMobile ? "max-sm:hidden" : undefined}>Audit your CV before you apply.</span>
               </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600">
+              <p className={`mt-3 max-w-2xl text-sm leading-6 text-slate-600 ${compactMobile ? "max-sm:hidden" : ""}`}>
                 Pick an application path, add your CV text, and optionally paste a
                 job post. The analysis runs locally with transparent scoring.
               </p>
             </div>
-            <div className="rounded-lg border border-indigo-100 bg-white/80 p-4">
+            <div className={`rounded-lg border border-indigo-100 bg-white/80 p-4 ${compactMobile ? "max-sm:hidden" : ""}`}>
               <div className="flex items-center gap-2 text-sm font-semibold text-slate-950">
                 <Sparkles className="h-4 w-4 text-indigo-700" aria-hidden="true" />
                 Current mode
@@ -266,8 +269,9 @@ export function ResumeChecker({
           </div>
         </div>
 
-        <div className="p-5">
+        <div className={compactMobile ? "p-4 sm:p-5" : "p-5"}>
           <ModeSelector
+            compactMobile={compactMobile}
             value={mode}
             onChange={(nextMode) => {
               onModeChange(nextMode);
@@ -275,6 +279,11 @@ export function ResumeChecker({
             }}
           />
 
+          {compactMobile && (
+            <p className="mt-2 text-sm text-slate-600 sm:hidden">
+              {selectedMode.detail}
+            </p>
+          )}
           <div className="mt-5 grid gap-5 xl:grid-cols-[0.92fr_1.08fr]">
             <div className="space-y-5">
               <div>

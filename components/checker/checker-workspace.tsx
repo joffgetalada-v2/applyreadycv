@@ -22,8 +22,10 @@ const initialSnapshot: CheckerInputSnapshot = {
 
 export function CheckerWorkspace({
   initialMode = DEFAULT_ANALYSIS_MODE,
+  compactMobile = false,
 }: {
   initialMode?: AnalysisMode;
+  compactMobile?: boolean;
 } = {}) {
   const [mode, setMode] = useState<AnalysisMode>(initialMode);
   const [snapshot, setSnapshot] = useState<CheckerInputSnapshot>(initialSnapshot);
@@ -48,6 +50,7 @@ export function CheckerWorkspace({
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(720px,1fr)_370px]">
       <ResumeChecker
+        compactMobile={compactMobile}
         mode={mode}
         onModeChange={setMode}
         onInputSnapshotChange={setSnapshot}

@@ -142,21 +142,24 @@ export default function Home() {
       />
       <main>
         <section className="border-b border-slate-200 bg-white/70">
-          <div className="mx-auto max-w-[1500px] px-4 py-8 sm:px-6 lg:px-8">
-            <div className="mb-6 rounded-lg border border-slate-200 bg-white p-5">
-              <p className="inline-flex items-center gap-2 rounded-md border border-indigo-100 bg-indigo-50 px-3 py-1 text-sm font-semibold text-indigo-800">
+          <div className="mx-auto max-w-[1500px] px-4 py-4 sm:px-6 sm:py-8 lg:px-8">
+            <div className="mb-4 sm:mb-6 sm:rounded-lg sm:border sm:border-slate-200 sm:bg-white sm:p-5">
+              <p className="hidden items-center gap-2 rounded-md border border-indigo-100 bg-indigo-50 px-3 py-1 text-sm font-semibold text-indigo-800 sm:inline-flex">
                 <Radar className="h-4 w-4" aria-hidden="true" />
                 Privacy-first CV readiness dashboard
               </p>
-              <h1 className="mt-4 max-w-4xl text-4xl font-semibold leading-tight text-slate-950 sm:text-5xl">
+              <h1 className="max-w-4xl text-2xl font-semibold leading-tight text-slate-950 sm:mt-4 sm:text-5xl">
                 Free resume and CV feedback before you apply.
               </h1>
-              <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
+              <p className="mt-2 text-sm leading-5 text-slate-600 sm:hidden">
+                Check your resume privately in your browser. No account required.
+              </p>
+              <p className="mt-5 hidden max-w-3xl text-lg leading-8 text-slate-600 sm:block">
                 Check ATS readability, job-description keywords, achievements,
                 completeness, and job fit in your browser. No account and no
                 stored resume content.
               </p>
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-6 hidden gap-3 sm:flex">
                 <TrackedCheckerLink
                   href="#checker"
                   sourceType="homepage"
@@ -179,7 +182,7 @@ export default function Home() {
             </div>
 
             <div className="mb-6">
-              <CheckerWorkspace />
+              <CheckerWorkspace compactMobile />
             </div>
 
             <div className="mb-6">
