@@ -1,5 +1,10 @@
 import type { AnalysisMode, ModeProfile } from "./types";
 
+export const JOB_DESCRIPTION_PROMPT =
+  "Paste the target job description so the report can compare role keywords.";
+export const LOCAL_POSTING_PROMPT =
+  "Use local industry keywords from the posting, especially for support, admin, retail, healthcare, or IT roles.";
+
 export const MODE_PROFILES: Record<AnalysisMode, ModeProfile> = {
   general: {
     name: "General Application",
@@ -21,7 +26,7 @@ export const MODE_PROFILES: Record<AnalysisMode, ModeProfile> = {
     ],
     suggestions: [
       "Use clear section headings for contact details, experience, skills, and education.",
-      "Paste the target job description so the report can compare role keywords.",
+      JOB_DESCRIPTION_PROMPT,
       "Show measurable evidence with scope, volume, speed, quality, or outcomes.",
       "Add only keywords that truthfully match your experience, tools, education, or projects.",
     ],
@@ -129,7 +134,7 @@ export const MODE_PROFILES: Record<AnalysisMode, ModeProfile> = {
       "Include location, availability, and contact details where local hiring teams expect them.",
       "Place certifications, education, or role-specific licenses near related experience.",
       "Make employment history easy to scan with dates, employers, locations, and roles.",
-      "Use local industry keywords from the posting, especially for support, admin, retail, healthcare, or IT roles.",
+      LOCAL_POSTING_PROMPT,
     ],
   },
 };

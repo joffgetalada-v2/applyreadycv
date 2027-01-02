@@ -2,7 +2,7 @@ export type AnalysisMode = "general" | "remote" | "freelance" | "local";
 
 export type AnalysisCategories = {
   atsReadability: number;
-  jobMatch: number;
+  jobMatch: number | null;
   clarityAchievements: number;
   modeFit: number;
   completeness: number;

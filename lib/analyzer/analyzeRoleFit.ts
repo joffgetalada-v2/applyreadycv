@@ -465,7 +465,7 @@ export function analyzeRoleFit(
 
   return {
     targetFitLevel,
-    targetFitLabel: getTargetFitLabel(targetFitLevel),
+    targetFitLabel: hasJobDescription ? getTargetFitLabel(targetFitLevel) : "CV only",
     targetFitSummary: buildSummary({
       level: targetFitLevel,
       resumeTop,
@@ -488,6 +488,10 @@ export function analyzeRoleFit(
     stretchRoleFamilies,
     lessAlignedRoles,
     missingProofForTarget,
-    nextBestAction: nextActionForLevel(targetFitLevel, resumeTop, jobTop),
+    nextBestAction: hasJobDescription
+      ? nextActionForLevel(targetFitLevel, resumeTop, jobTop)
+      : hasResumeRoleEvidence
+        ? `Highlight a ${resumeTop.family.name} task you handled. Describe what you did, which tools you used and what changed.`
+        : "Add a project or work example that shows your responsibilities, skills and results.",
   };
 }

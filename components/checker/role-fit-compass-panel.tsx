@@ -71,7 +71,7 @@ export function RoleFitCompassPanel({
               Role Fit Compass
             </p>
             <h2 className="mt-2 text-xl font-semibold text-slate-950">
-              {compass ? "Target-role decision aid" : "Preview before analysis"}
+              {compass ? (hasJobDescription ? "Target-role decision aid" : "Roles suggested by your CV") : "Preview before analysis"}
             </h2>
           </div>
           <span className="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-600">
@@ -80,7 +80,7 @@ export function RoleFitCompassPanel({
         </div>
 
         {compass ? (
-          <CompassResults compass={compass} />
+          <CompassResults compass={compass} hasJobDescription={hasJobDescription} />
         ) : (
           <CompassPreview
             hasResumeText={hasResumeText}
@@ -177,7 +177,10 @@ function CompassPreview({
   );
 }
 
-function CompassResults({ compass }: { compass: RoleFitCompass }) {
+function CompassResults({ compass, hasJobDescription }: {
+  compass: RoleFitCompass;
+  hasJobDescription: boolean;
+}) {
   return (
     <div className="mt-5 space-y-5">
       <div>
@@ -194,7 +197,9 @@ function CompassResults({ compass }: { compass: RoleFitCompass }) {
       </div>
 
       <SignalBox title="CV signals" items={compass.detectedResumeSignals} />
-      <SignalBox title="Target signals" items={compass.detectedJobSignals} />
+      {hasJobDescription && (
+        <SignalBox title="Target signals" items={compass.detectedJobSignals} />
+      )}
 
       <SuggestionList
         title="Best aligned roles"
@@ -210,7 +215,7 @@ function CompassResults({ compass }: { compass: RoleFitCompass }) {
         />
       )}
 
-      <MissingProof items={compass.missingProofForTarget} />
+      {hasJobDescription && <MissingProof items={compass.missingProofForTarget} />}
 
       {compass.lessAlignedRoles.length > 0 && (
         <SuggestionList

@@ -41,10 +41,9 @@ function recommendationsText(result: AnalysisResult) {
     "Top recommended fixes:",
     ...result.topFixes.map((fix, index) => `${index + 1}. ${fix}`),
     "",
-    "Missing keywords:",
-    result.missingKeywords.length > 0
-      ? result.missingKeywords.join(", ")
-      : "None detected.",
+    ...(result.categories.jobMatch === null
+      ? []
+      : ["Missing keywords:", result.missingKeywords.join(", ") || "None detected."]),
     "",
     "Application guidance:",
     ...result.modeSpecificSuggestions.map((suggestion) => `- ${suggestion}`),

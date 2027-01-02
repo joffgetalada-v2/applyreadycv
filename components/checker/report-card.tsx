@@ -116,7 +116,9 @@ export function ReportCard({
 }: ReportCardProps) {
   const weakest = categoryRows.reduce(
     (worst, category) => {
-      const ratio = result.categories[category.key] / category.max;
+      const points = result.categories[category.key];
+      if (points === null) return worst;
+      const ratio = points / category.max;
       return ratio < worst.ratio
         ? { key: category.key as string, label: category.label, ratio }
         : worst;
@@ -194,6 +196,14 @@ export function ReportCard({
             <div className="mt-4 space-y-4">
               {categoryRows.map((category) => {
                 const value = result.categories[category.key];
+                if (value === null) {
+                  return (
+                    <div key={category.key} className="flex justify-between gap-4 text-sm">
+                      <span className="font-medium text-slate-700">{category.label}</span>
+                      <span className="text-slate-600">Not assessed</span>
+                    </div>
+                  );
+                }
                 const percent = Math.round((value / category.max) * 100);
 
                 return (
@@ -224,10 +234,16 @@ export function ReportCard({
             <h4 id="keyword-results" className="text-sm font-semibold text-slate-950">
               Job keywords
             </h4>
-            <div className="mt-3 grid gap-3">
-              <KeywordGroup title="Matched" items={result.matchedKeywords} />
-              <KeywordGroup title="Missing" items={result.missingKeywords} />
-            </div>
+            {result.categories.jobMatch === null ? (
+              <p className="mt-3 text-sm text-slate-600">
+                Add a job description to compare keywords.
+              </p>
+            ) : (
+              <div className="mt-3 grid gap-3">
+                <KeywordGroup title="Matched" items={result.matchedKeywords} />
+                <KeywordGroup title="Missing" items={result.missingKeywords} />
+              </div>
+            )}
           </section>
         </div>
 

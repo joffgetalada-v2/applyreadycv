@@ -2,6 +2,8 @@ import {
   ACTION_VERBS,
   GENERIC_PHRASES,
   MODE_PROFILES,
+  JOB_DESCRIPTION_PROMPT,
+  LOCAL_POSTING_PROMPT,
   extractMeaningfulKeywords,
   keywordAppears,
   normalizeText,
@@ -15,7 +17,7 @@ type AnalyzeResumeInput = {
   jobDescription?: string;
 };
 
-const CATEGORY_MAX: AnalysisCategories = {
+const CATEGORY_MAX: Record<keyof AnalysisCategories, number> = {
   atsReadability: 25,
   jobMatch: 25,
   clarityAchievements: 20,
@@ -89,7 +91,8 @@ function buildSummary(score: number, mode: AnalysisMode, hasJobDescription: bool
       : `${MODE_PROFILES[mode].name.toLowerCase()} application`;
 
   if (score >= 85) {
-    return `Your CV is in strong shape for a ${applicationType}. Review the keyword and application-fit suggestions before sending it.`;
+    const suggestions = hasJobDescription ? "keyword and application-fit" : "application-fit";
+    return `Your CV is in strong shape for a ${applicationType}. Review the ${suggestions} suggestions before sending it.`;
   }
 
   if (score >= 70) {
@@ -97,7 +100,9 @@ function buildSummary(score: number, mode: AnalysisMode, hasJobDescription: bool
   }
 
   if (score >= 50) {
-    return `Your CV has useful material, but it needs clearer evidence, stronger structure, and ${hasJobDescription ? "better keyword alignment" : "a job post comparison"} before it is ready.`;
+    return hasJobDescription
+      ? "Your CV has useful material, but it needs clearer evidence, stronger structure, and better keyword alignment before it is ready."
+      : "Your CV has useful material, but it needs clearer evidence and stronger structure before it is ready.";
   }
 
   return `Your CV needs more complete content and clearer application fit before it will be easy for hiring teams to assess.`;
@@ -182,13 +187,11 @@ export function analyzeResume({
   atsReadability += actionVerbCount >= 6 ? 3 : actionVerbCount >= 3 ? 1 : 0;
   atsReadability += formattingWarning ? 0 : 3;
 
-  let jobMatch = 0;
+  let jobMatch: number | null = null;
   if (hasJobDescription) {
     const keywordRatio =
       jobKeywords.length > 0 ? matchedKeywords.length / jobKeywords.length : 0;
-    jobMatch = clampScore(keywordRatio * 23 + (matchedKeywords.length >= 5 ? 2 : 0), 25);
-  } else {
-    jobMatch = wordCount >= 250 ? 10 : 7;
+    jobMatch = clampScore(keywordRatio * 23 + (matchedKeywords.length >= 5 ? 2 : 0), CATEGORY_MAX.jobMatch);
   }
 
   let clarityAchievements = 0;
@@ -210,7 +213,7 @@ export function analyzeResume({
 
   const categories: AnalysisCategories = {
     atsReadability: clampScore(atsReadability, CATEGORY_MAX.atsReadability),
-    jobMatch: clampScore(jobMatch, CATEGORY_MAX.jobMatch),
+    jobMatch,
     clarityAchievements: clampScore(
       clarityAchievements,
       CATEGORY_MAX.clarityAchievements,
@@ -218,7 +221,16 @@ export function analyzeResume({
     modeFit,
     completeness: clampScore(completeness, CATEGORY_MAX.completeness),
   };
-  const score = Object.values(categories).reduce((total, value) => total + value, 0);
+  let earned = 0;
+  let possible = 0;
+  for (const key of Object.keys(CATEGORY_MAX) as (keyof AnalysisCategories)[]) {
+    const points = categories[key];
+    if (points === null) continue;
+    earned += points;
+    possible += CATEGORY_MAX[key];
+  }
+  const score = Math.round((earned * 100) / possible);
+  const summary = buildSummary(score, mode, hasJobDescription);
 
   const warnings: string[] = [];
   if (wordCount < 140) {
@@ -236,9 +248,6 @@ export function analyzeResume({
   if (!hasEducation) {
     warnings.push("Education or certification details were not clearly detected.");
   }
-  if (!hasJobDescription) {
-    warnings.push("No job description provided; keyword matching is limited.");
-  }
   if (formattingWarning) {
     warnings.push("Possible formatting or text extraction issues were detected.");
   }
@@ -255,9 +264,6 @@ export function analyzeResume({
     !hasSkills ? "Add a skills section with tools, systems, and role-relevant capabilities." : "",
     measurableLines.length < 2
       ? "Turn responsibilities into measurable achievements with numbers, scope, or outcomes."
-      : "",
-    !hasJobDescription
-      ? "Paste the job description to compare your CV against the actual role keywords."
       : "",
     missingKeywords.length > 0
       ? `Consider adding truthful evidence for missing keywords such as ${missingKeywords
@@ -289,7 +295,10 @@ export function analyzeResume({
   ]);
 
   const modeSpecificSuggestions = unique([
-    ...modeProfile.suggestions,
+    ...modeProfile.suggestions.filter(
+      (suggestion) => hasJobDescription ||
+        (suggestion !== JOB_DESCRIPTION_PROMPT && suggestion !== LOCAL_POSTING_PROMPT),
+    ),
     modeMatches.length > 0
       ? `Detected ${modeProfile.shortName.toLowerCase()} signals: ${modeMatches
           .slice(0, 5)
@@ -300,7 +309,9 @@ export function analyzeResume({
   return {
     score,
     label: scoreLabel(score),
-    summary: buildSummary(score, mode, hasJobDescription),
+    summary: hasJobDescription
+      ? summary
+      : `${summary} Job match was not assessed because no job description was provided. You earned ${earned} of ${possible} points across the other four categories, scaled proportionally to ${score}/100.`,
     categories,
     roleFitCompass: analyzeRoleFit(resumeText, jobDescription, mode),
     strengths:
