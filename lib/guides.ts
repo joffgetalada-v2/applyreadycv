@@ -5636,6 +5636,18 @@ const NEW_GUIDE_LINKS = {
  * relatedLinks in the article sidebar so the new guides earn inbound links.
  */
 export const supplementalRelatedLinks: Record<string, GuideLink[]> = {
+  "freelance-cv-examples": [
+    { label: "Graphic design resume keywords", href: "/resume-keywords/graphic-design-creative", description: "Show what you designed, who used it and how you handled revisions." },
+  ],
+  "resume-keywords-for-customer-service-jobs": [
+    { label: "Customer support bullet examples", href: "/resume-keywords/customer-support", description: "Turn ticket handling and escalations into specific resume bullets." },
+  ],
+  "remote-job-cv-guide": [
+    { label: "Project management keywords", href: "/resume-keywords/project-management", description: "Show how you tracked deadlines and coordinated a distributed team." },
+  ],
+  "resume-keywords-guide": [
+    { label: "Resume keywords by job role", href: "/resume-keywords", description: "Choose a role to see relevant tools and examples of how to describe your work." },
+  ],
   "fresh-graduate-cv-philippines": [
     { label: "OJT resume sample", href: "/guides/ojt-resume-sample-philippines", description: "Adapt a student project for a placement application." },
   ],

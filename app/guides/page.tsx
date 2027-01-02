@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, CheckCircle2, FileSearch } from "lucide-react";
+import { ArrowRight, BookOpen, FileSearch } from "lucide-react";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { ResumeTemplateCallout } from "@/components/monetization/resume-template-callout";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -188,6 +188,10 @@ export const metadata: Metadata = createPageMetadata({
   keywords: guidesIndex.seoKeywords,
 });
 
+function topicId(title: string) {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+}
+
 export default function GuidesIndexPage() {
   const guideBySlug = new Map(guidePages.map((guide) => [guide.slug, guide]));
   const listed = new Set(guideCategories.flatMap((category) => category.slugs));
@@ -237,40 +241,23 @@ export default function GuidesIndexPage() {
               Practical guides for better job applications.
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-              Start with ATS readiness, resume summaries, skills sections,
-              accomplishment bullets, contact details, LinkedIn profile links,
-              file formats, cover letter alignment, career changes, employment
-              gaps, no-experience CVs, formatting, resume keywords, freelance
-              applications, remote job CV preparation, and before-and-after CV
-              examples. Each guide is written to help you improve a real
-              application and then check it with ApplyReadyCV.
+              Choose a topic to jump straight to examples and checklists.
             </p>
+            <nav aria-label="Guide topics" className="mt-5 flex flex-wrap gap-2">
+              {guideCategories.map(({ title }) => (
+                <a
+                  key={title}
+                  href={`#${topicId(title)}`}
+                  className="rounded-lg border border-indigo-200 bg-white px-3 py-2 text-sm font-semibold text-indigo-800 hover:bg-indigo-50 focus-visible:outline-2"
+                >
+                  {title}
+                </a>
+              ))}
+            </nav>
           </div>
         </section>
 
-        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="grid gap-5 md:grid-cols-3">
-            {[
-              "Use clear formatting that works for people and software.",
-              "Match job description keywords without stuffing.",
-              "Improve summaries, skills, contact details, and entry-level proof.",
-              "Handle career changes, employment gaps, and resume length.",
-              "Align resume, LinkedIn, file format, and cover letter decisions.",
-              "Learn from concrete before-and-after CV examples.",
-              "Turn each guide into action with the free checker.",
-            ].map((item) => (
-              <div
-                key={item}
-                className="rounded-lg border border-slate-200 bg-white p-5"
-              >
-                <CheckCircle2
-                  className="h-5 w-5 text-emerald-700"
-                  aria-hidden="true"
-                />
-                <p className="mt-3 text-sm leading-6 text-slate-700">{item}</p>
-              </div>
-            ))}
-          </div>
+        <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6 lg:px-8">
 
           <section className="mt-10">
             <div className="mb-5 flex items-center gap-3">
@@ -337,7 +324,7 @@ export default function GuidesIndexPage() {
               </div>
             )}
             {guideCategories.map((category) => (
-              <div key={category.title}>
+              <div key={category.title} id={topicId(category.title)} className="scroll-mt-24">
                 <div className="mb-4 max-w-3xl">
                   <h2 className="text-2xl font-semibold text-slate-950">
                     {category.title}

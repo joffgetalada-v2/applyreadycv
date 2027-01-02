@@ -32,7 +32,7 @@ const homepageFaq = [
   {
     question: "Which application modes are supported?",
     answer:
-      "The checker supports remote job, freelance or gig, and local job application modes.",
+      "Choose General for a broad review, or select Remote, Freelance or Local for more specific feedback.",
   },
 ];
 
@@ -179,6 +179,10 @@ export default function Home() {
             </div>
 
             <div className="mb-6">
+              <CheckerWorkspace />
+            </div>
+
+            <div className="mb-6">
               <div className="mb-3 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
                 <div>
                   <p className="text-sm font-semibold uppercase text-indigo-700">
@@ -253,8 +257,6 @@ export default function Home() {
                 ))}
               </div>
             </div>
-
-            <CheckerWorkspace />
           </div>
         </section>
 
